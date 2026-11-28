@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-11-28T19:58:42.038Z",
+  "attemptedAt": "2026-11-28T19:59:24.664Z",
   "lastSuccessfulAt": "2026-11-28T19:58:42.038Z",
   "nextExpectedAt": "2026-11-29T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-11-28T19:58:42.038Z",
   "status": "delayed",
   "latest": [
     {
@@ -53,7 +55,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un-zh",
@@ -116,6 +119,17 @@
         "summary": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，联合国气候谈判无果而终，古特雷斯警告科学不容置疑；地球正在变热，饥饿正在蔓延，联合国警告：16个地区面临严重粮食危机；声援巴勒斯坦人民国际日，秘书长呼吁落实合法自决权、推进两国方案。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "6f05855d5092c6d33b43b1cd359347ae0b2e6691d40eb76a83127737b07adcc6",
+        "count": 1,
+        "lastAttemptAt": "2026-11-28T19:58:42.038Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "unsupported-attribution",
+          "fields": []
+        }
       }
     },
     {
@@ -166,7 +180,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "ecb",
@@ -205,7 +220,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -220,29 +236,36 @@
       "fetchedAt": "2026-11-28T19:58:42.038Z",
       "id": "98d9e788824d7e49548c",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
       "analysisLevels": [
-        "公司"
+        "宏观"
       ],
       "eventTypes": [
-        "公司经营"
+        "地缘风险"
       ],
-      "impactChannels": [],
+      "impactChannels": [
+        "供需"
+      ],
       "regions": [
         "全球"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "公司经营|argentinasbidtos|2026-11-28",
-      "detailStatus": "professional",
+      "detailStatus": "so-what",
       "facts": [
-        "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+        "阿根廷试图阻止福克兰群岛的石油钻探请求被驳回。",
+        "一家英以合资企业计划启动石油和天然气勘探。",
+        "阿根廷的阻止行动是基于对该地区主权的主张。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若勘探成功，相关能源公司可能获得新增储备",
+        "若地区紧张升级，项目可能面临暂停或额外成本"
+      ],
       "article": {
         "status": "summary",
         "text": "Argentina's bid to stop Falklands oil drilling rejected\nA joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
@@ -258,21 +281,243 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Argentina's bid to stop Falklands oil drilling rejected",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-11-28T18:01:05.000Z",
         "sourceHash": "94bd2c6472bb69e743c96be93d74a65c9c8218409712f67d6dd5c7016c6ac739",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-11-28T19:58:42.038Z",
-        "title": "Argentina's bid to stop Falklands oil drilling rejected",
-        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-11-28T19:59:24.664Z",
+        "title": "阿根廷阻止福克兰油气钻探的请求被驳回",
+        "summary": "阿根廷试图阻止在福克兰群岛进行的油气钻探，但其请求被否决。与此同时，英国和以色列公司组成的合资企业计划启动油气勘探，阿根廷称此举涉及其主权主张。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "阿根廷的阻止福克兰油气钻探的请求被驳回。",
+            "quote": "Argentina's bid to stop Falklands oil drilling rejected"
+          },
+          {
+            "text": "一家由英国和以色列公司组成的合资企业计划开始进行油气勘探。",
+            "quote": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it"
+          },
+          {
+            "text": "阿根廷试图阻止该勘探，理由是维护其主权主张。",
+            "quote": "for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-11-28T19:59:24.664Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "94bd2c6472bb69e743c96be93d74a65c9c8218409712f67d6dd5c7016c6ac739",
+        "count": 1,
+        "lastAttemptAt": "2026-11-28T19:58:42.038Z"
+      },
+      "titleZh": "阿根廷阻止福克兰油气勘探的请求被驳回",
+      "summaryZh": "阿根廷试图以主权争议阻止英以合资企业在福克兰群岛开展油气勘探的行动被否决。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "阿根廷试图阻止福克兰群岛的石油钻探请求被驳回。",
+              "evidence": "Argentina's bid to stop Falklands oil drilling rejected"
+            },
+            {
+              "text": "一家英以合资企业计划启动石油和天然气勘探。",
+              "evidence": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it"
+            },
+            {
+              "text": "阿根廷的阻止行动是基于对该地区主权的主张。",
+              "evidence": "for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "福克兰群岛/英国/以色列",
+            "triggerEvidence": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it",
+            "path": [
+              "阿根廷阻止请求被驳回",
+              "英以合资企业启动勘探",
+              "油气项目推进"
+            ],
+            "invalidation": "若项目因政治冲突被迫中止"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "94bd2c6472bb69e743c96be93d74a65c9c8218409712f67d6dd5c7016c6ac739",
+        "originalTitle": "Argentina's bid to stop Falklands oil drilling rejected",
+        "reviewedAt": "2026-11-28T19:58:42.038Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "98d9e788824d7e49548c",
+          "title": "阿根廷阻止福克兰油气勘探的请求被驳回",
+          "summary": "阿根廷试图以主权争议阻止英以合资企业在福克兰群岛开展油气勘探的行动被否决。",
+          "excerpt": "阿根廷的阻止行动是基于对该地区主权的主张，但联合企业仍将启动勘探。",
+          "sourceName": "BBC News · 世界",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-11-28T18:01:05.000Z",
+          "region": "全球",
+          "topic": "地缘政治与能源",
+          "termIds": [],
+          "facts": [
+            "阿根廷试图阻止福克兰群岛的石油钻探请求被驳回。",
+            "一家英以合资企业计划启动石油和天然气勘探。",
+            "阿根廷的阻止行动是基于对该地区主权的主张。"
+          ],
+          "consensus": [
+            "暂无公开的市场共识"
+          ],
+          "inference": [
+            "若勘探成功，相关能源公司可能获得新增储备",
+            "若地区紧张升级，项目可能面临暂停或额外成本"
+          ],
+          "risks": [
+            "地区主权争议升级导致项目被迫中止",
+            "国际制裁或贸易限制影响合资企业的融资",
+            "油价波动削弱项目经济性"
+          ],
+          "causalChain": [
+            {
+              "title": "阿根廷阻止请求被驳回",
+              "explanation": "阿根廷以主权争议提出阻止油气勘探的请求，但未获批准。",
+              "condition": "阿根廷未能提供法律或国际仲裁支持"
+            },
+            {
+              "title": "英以合资企业启动勘探",
+              "explanation": "合资企业依据批准继续在福克兰进行油气勘探。",
+              "condition": "项目获得所在国及国际监管机构的许可"
+            },
+            {
+              "title": "油气项目推进",
+              "explanation": "勘探成功后，可能进入开发阶段，带来投资回报。",
+              "condition": "勘探结果显示商业可采储量"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "在一场邻里争执中，邻居A想阻止B在自家后院挖井，法院裁定B可以继续挖井。",
+            "explanation": "类似情形中，法律裁决允许资源开发即使存在领土争议，但若邻里关系恶化，挖井活动仍可能被迫停止。"
+          },
+          "why": {
+            "cause": "阿根廷的主权主张未获国际支持",
+            "mechanisms": [
+              "项目获得批准后继续推进",
+              "能源公司依赖法律确定性进行投资"
+            ],
+            "result": "短期内油气勘探活动将继续，长期受地区政治风险影响"
+          },
+          "focus": [
+            "能源投资前景",
+            "地区政治风险",
+            "油价波动"
+          ],
+          "marketBet": [
+            "若勘探成功，能源板块可能受益",
+            "若政治紧张升级，相关资产可能出现分化"
+          ],
+          "expectationGap": "来源未提供市场对该项目成功概率的共识，故无法比较实际预期与先前预期的差异。",
+          "counterView": "有观点认为即使项目获批，主权争议仍可能导致长期运营成本上升，削弱项目吸引力。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "能源公司股价可能因项目启动而出现波动",
+              "why": "项目获批意味着潜在新增储备，提升公司估值预期",
+              "invalidation": "若地区冲突升级导致项目被迫停工，股价波动将转为下行",
+              "condition": "若地区冲突升级导致项目被迫停工，股价波动将转为下行"
+            }
+          ],
+          "surface": "阿根廷阻止福克兰油气勘探的请求被驳回",
+          "next": [
+            "阿根廷阻止请求被驳回",
+            "英以合资企业启动勘探",
+            "油气项目推进"
+          ],
+          "condition": [
+            "阿根廷未能提供法律或国际仲裁支持",
+            "项目获得所在国及国际监管机构的许可",
+            "勘探结果显示商业可采储量"
+          ]
+        },
+        "watchItems": [
+          "福克兰地区的实际勘探进度报告",
+          "阿根廷政府的后续外交行动",
+          "国际能源市场油价走势"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "94bd2c6472bb69e743c96be93d74a65c9c8218409712f67d6dd5c7016c6ac739",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-11-28T19:59:24.664Z",
+        "state": "approved"
       }
     },
     {
@@ -322,21 +567,39 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Dozens killed in Myanmar military strikes on wedding venue and school",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-11-28T16:53:20.000Z",
         "sourceHash": "290da74f0ff911db0bb26eac467b02735112c0d5e24b1b9bc612d1f2f35a507e",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-11-28T19:58:42.038Z",
-        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-        "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-11-28T19:59:24.664Z",
+        "title": "缅甸军方空袭婚礼场所和学校致数十人死亡",
+        "summary": "近期，缅甸军政府的空袭在婚礼场所和学校等地造成数十名平民死亡，死亡人数遍及全国。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "空袭在婚礼场所和学校导致数十人死亡。",
+            "quote": "Dozens killed in Myanmar military strikes on wedding venue and school"
+          },
+          {
+            "text": "缅甸军政府的空袭已在全国造成数十名平民死亡。",
+            "quote": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in"
+          },
+          {
+            "text": "这些死亡事件发生在最近几天内。",
+            "quote": "civilians across the South East Asian nation in recent days."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-11-28T19:59:24.664Z"
       }
     },
     {
@@ -785,7 +1048,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -908,7 +1172,7 @@
         "reader": "cnfin-body",
         "sha256": "b8531b8b55702b53d33a8283fc30b163ef3d5f0e2ffb1810f431a67d244b1eca",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261128/4501774_1.html",
-        "checkedAt": "2026-11-28T19:58:42.038Z"
+        "checkedAt": "2026-11-28T19:59:24.664Z"
       },
       "id": "9e211665f0a4e6c86edb",
       "verificationStatus": "verified",
@@ -1016,7 +1280,7 @@
         "reader": "cnfin-body",
         "sha256": "e92a417fcaf13f410c563c0f362e0bc4a79660e043df8d1ce5b290c5b92b2122",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261128/4501772_1.html",
-        "checkedAt": "2026-11-28T19:58:42.038Z"
+        "checkedAt": "2026-11-28T19:59:24.664Z"
       },
       "id": "c63396b79f120cc6847c",
       "verificationStatus": "verified",
@@ -2677,7 +2941,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -3203,7 +3468,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -3450,7 +3716,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -3647,7 +3914,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -4486,7 +4754,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -4536,7 +4805,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -4586,7 +4856,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -4636,7 +4907,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnfin",
@@ -5525,7 +5797,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -6047,57 +6320,79 @@
       "error": "The encoded data was not valid for encoding utf-8"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 17
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "4772fbb007837b7b00c8",
+      "selectedPublishedAt": "2026-11-28T12:00:00.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 11,
-      "originalSummaries": 11,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "unsupported-attribution": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 11,
-      "failed": 2,
-      "successRate": 0.8461538461538461
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 26,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 26,
-      "successRate": null
+      "skipped": 24,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 46,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 29,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 46,
-      "successRate": null
+      "skipped": 27,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
