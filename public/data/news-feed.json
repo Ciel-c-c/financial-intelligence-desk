@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-11-29T20:29:00.870Z",
+  "attemptedAt": "2026-11-29T20:29:37.864Z",
   "lastSuccessfulAt": "2026-11-29T20:29:00.870Z",
   "nextExpectedAt": "2026-11-30T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-11-29T20:29:00.870Z",
   "status": "delayed",
   "latest": [
     {
@@ -53,7 +55,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -103,7 +106,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -154,11 +158,27 @@
       },
       "queue": {
         "firstSeenAt": "2026-11-29T20:29:00.870Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-11-29T20:29:37.864Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "0293f3006ee1b791482a0422652a152ac982c55ccc38957693d4dec630597c0a",
+        "count": 1,
+        "lastAttemptAt": "2026-11-29T20:29:00.870Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "marketSignals"
+          ]
+        }
       }
     },
     {
@@ -174,25 +194,37 @@
       "fetchedAt": "2026-11-29T20:29:00.870Z",
       "id": "4d83d3e10d863310efd4",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
-      "eventTypes": [],
+      "analysisLevels": [
+        "宏观",
+        "行业"
+      ],
+      "eventTypes": [
+        "监管",
+        "地缘风险"
+      ],
       "impactChannels": [],
       "regions": [
-        "全球"
+        "美国"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|musksspacexdenie|2026-11-29",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts."
+        "SpaceX否认《华盛顿邮报》关于伊朗使用Starlink针对美军的报道",
+        "SpaceX要求《华盛顿邮报》撤回该报道",
+        "该报道指称伊朗利用Starlink对美军进行行动",
+        "此事发生在对SpaceX合同的审查日益加强之际"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若报道属实，可能引发美国监管机构对Starlink服务的进一步审查",
+        "若报道被证伪，可能减轻对SpaceX合同的政治风险"
+      ],
       "article": {
         "status": "summary",
         "text": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction\nElon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
@@ -208,7 +240,259 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-11-29T20:29:37.864Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+        "sourceUrl": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+        "publishedAt": "2026-11-29T20:10:34.000Z",
+        "sourceHash": "7c746a31a57048f0bc84aa3b25bcf35761035be31f2e5385608eabf2e15ec26a",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-11-29T20:29:37.864Z",
+        "title": "SpaceX否认伊朗使用Starlink并要求《华盛顿邮报》撤回",
+        "summary": "埃隆·马斯克旗下的SpaceX公开否认《华盛顿邮报》称伊朗使用其Starlink卫星网络对抗美军的报道，并要求该报撤回相关报道，声明此事正值其合同审查力度加大的时期。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "SpaceX否认《华盛顿邮报》关于伊朗使用Starlink对抗美军的报道。",
+            "quote": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
+          },
+          {
+            "text": "SpaceX要求《华盛顿邮报》撤回该报道。",
+            "quote": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as"
+          },
+          {
+            "text": "此否认发生在对其合同审查力度加大的背景下。",
+            "quote": "'s alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "7c746a31a57048f0bc84aa3b25bcf35761035be31f2e5385608eabf2e15ec26a",
+        "count": 1,
+        "lastAttemptAt": "2026-11-29T20:29:00.870Z"
+      },
+      "titleZh": "SpaceX否认《华盛顿邮报》关于伊朗使用Starlink针对美军的报道",
+      "summaryZh": "SpaceX对《华盛顿邮报》指称伊朗利用其Starlink卫星互联网系统针对美军的报道提出否认，并要求媒体撤回，正值其在美国的政府合同审查力度加大之际。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "SpaceX否认《华盛顿邮报》关于伊朗使用Starlink针对美军的报道",
+              "evidence": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
+            },
+            {
+              "text": "SpaceX要求《华盛顿邮报》撤回该报道",
+              "evidence": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as"
+            },
+            {
+              "text": "该报道指称伊朗利用Starlink对美军进行行动",
+              "evidence": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as"
+            },
+            {
+              "text": "此事发生在对SpaceX合同的审查日益加强之际",
+              "evidence": "'s alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts."
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "美国",
+            "triggerEvidence": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as",
+            "path": [
+              "媒体报道指称伊朗使用Starlink",
+              "SpaceX否认并要求撤回",
+              "监管审查加剧"
+            ],
+            "invalidation": "若后续独立调查证实指控不实，则投资者风险评估下降"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [
+          {
+            "asset": "SpaceX相关股票或ETF",
+            "direction": "中性",
+            "reason": "当前信息不确定，短期内缺乏明确方向",
+            "condition": "无进一步官方调查结果",
+            "invalidation": "若监管机构发布正式审查通告，则可能转为下行",
+            "timeframe": "短期"
+          }
+        ],
+        "sourceBodyHash": "7c746a31a57048f0bc84aa3b25bcf35761035be31f2e5385608eabf2e15ec26a",
+        "originalTitle": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+        "reviewedAt": "2026-11-29T20:29:00.870Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "4d83d3e10d863310efd4",
+          "title": "SpaceX否认《华盛顿邮报》关于伊朗使用Starlink针对美军的报道",
+          "summary": "SpaceX对《华盛顿邮报》指称伊朗利用其Starlink卫星互联网系统针对美军的报道提出否认，并要求媒体撤回，正值其在美国的政府合同审查力度加大之际。",
+          "excerpt": "SpaceX否认伊朗使用Starlink针对美军的指控，并要求《华盛顿邮报》撤回报道，背景是对其政府合同的审查日益加强。",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+          "publishedAt": "2026-11-29T20:10:34.000Z",
+          "region": "美股",
+          "topic": "企业声誉与政府合同风险",
+          "termIds": [],
+          "facts": [
+            "SpaceX否认《华盛顿邮报》关于伊朗使用Starlink针对美军的报道",
+            "SpaceX要求《华盛顿邮报》撤回该报道",
+            "该报道指称伊朗利用Starlink对美军进行行动",
+            "此事发生在对SpaceX合同的审查日益加强之际"
+          ],
+          "consensus": [
+            "暂无公开的行业或市场共识"
+          ],
+          "inference": [
+            "若报道属实，可能引发美国监管机构对Starlink服务的进一步审查",
+            "若报道被证伪，可能减轻对SpaceX合同的政治风险"
+          ],
+          "risks": [
+            "报道真实性未被独立证实，信息不确定性高",
+            "美国政府对涉外技术供应的监管政策可能收紧",
+            "对SpaceX现有及潜在政府合同的审查力度可能上升"
+          ],
+          "causalChain": [
+            {
+              "title": "媒体报道指称伊朗使用Starlink",
+              "explanation": "《华盛顿邮报》发布文章称伊朗利用Starlink对美军进行行动",
+              "condition": "报道已公开发布"
+            },
+            {
+              "title": "SpaceX公开否认并要求撤回",
+              "explanation": "SpaceX声明该报道不实并要求媒体撤回",
+              "condition": "SpaceX对报道作出官方回应"
+            },
+            {
+              "title": "合同审查力度加大",
+              "explanation": "在报道背景下，美国对SpaceX的政府合同审查趋于严格",
+              "condition": "监管机构关注技术供应链安全"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "企业被指控产品被用于不当用途，如汽车被指用于非法赛车",
+            "explanation": "类似情形下，企业需快速澄清事实以防止监管介入和品牌受损，但若指控被证实，监管处罚和合同风险会显著上升"
+          },
+          "why": {
+            "cause": "媒体指称涉及国家安全的技术被用于军事行动",
+            "mechanisms": [
+              "公众与监管机构对技术供应链安全的关注度提升",
+              "政府可能重新评估与供应商的合规性和风险",
+              "企业声誉受损可能影响投资者信心"
+            ],
+            "result": "可能导致SpaceX的政府合同审查加剧，进而影响其收入预期和股价波动"
+          },
+          "focus": [
+            "监管审查",
+            "企业声誉",
+            "政府合同"
+          ],
+          "marketBet": [
+            "监管审查力度可能上升",
+            "投资者对SpaceX的风险溢价可能扩大",
+            "短期内相关股价可能出现波动"
+          ],
+          "expectationGap": "源文未提供市场对该事件的具体预期，故无法比较实际与先前预期的差异。",
+          "counterView": "若后续证实报道不实，监管关注可能快速降温，合同审查力度或保持原水平。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "投资者对SpaceX及其关联公司的风险评估可能上调，导致持股价值波动",
+              "why": "监管审查加剧和声誉争议会提升不确定性，影响资本市场对公司的定价",
+              "invalidation": "若后续独立调查证实伊朗未使用Starlink，则监管关注和风险溢价可能下降",
+              "condition": "若后续独立调查证实伊朗未使用Starlink，则监管关注和风险溢价可能下降"
+            }
+          ],
+          "surface": "SpaceX否认《华盛顿邮报》关于伊朗使用Starlink针对美军的报道",
+          "next": [
+            "媒体报道指称伊朗使用Starlink",
+            "SpaceX公开否认并要求撤回",
+            "合同审查力度加大"
+          ],
+          "condition": [
+            "报道已公开发布",
+            "SpaceX对报道作出官方回应",
+            "监管机构关注技术供应链安全"
+          ]
+        },
+        "watchItems": [
+          "美国国防部或其他监管机构是否发布针对Starlink的正式审查通告",
+          "《华盛顿邮报》是否更新或撤回原报道",
+          "SpaceX后续是否公布与美国政府的新合同或合同变更"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "7c746a31a57048f0bc84aa3b25bcf35761035be31f2e5385608eabf2e15ec26a",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-11-29T20:29:37.864Z",
+        "state": "approved"
       }
     },
     {
@@ -359,7 +643,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -545,7 +830,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -755,7 +1041,7 @@
         "reader": "cnfin-body",
         "sha256": "962feb7627d98baaebd9653f10ad9a876e615ef701a65c26458d3a7a9eb3acfc",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261129/4501864_1.html",
-        "checkedAt": "2026-11-29T20:29:00.870Z"
+        "checkedAt": "2026-11-29T20:29:37.864Z"
       },
       "id": "396b2220f2540e9f089a",
       "verificationStatus": "verified",
@@ -833,7 +1119,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -915,7 +1202,7 @@
         "reader": "cnfin-body",
         "sha256": "f0ff3930913b9659fa808f9f4ed88bb228cdd97d9c56016c0aade25621256d23",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261129/4501859_1.html",
-        "checkedAt": "2026-11-29T20:29:00.870Z"
+        "checkedAt": "2026-11-29T20:29:37.864Z"
       },
       "id": "e9ad41837836ae6d8a0d",
       "verificationStatus": "verified",
@@ -3580,7 +3867,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -3671,7 +3959,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -3721,7 +4010,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un-zh",
@@ -4130,7 +4420,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnfin",
@@ -6251,7 +6542,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     }
   ],
   "sourceHealth": [
@@ -6336,57 +6628,81 @@
       "error": "The encoded data was not valid for encoding utf-8"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 13
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "76e3605e113bfa2a551a",
+      "selectedPublishedAt": "2026-11-29T13:00:01.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 12,
-      "originalSummaries": 12,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 10,
+      "rejectionReasons": {
+        "summary-audit": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "numbers": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 11,
-      "failed": 2,
-      "successRate": 0.8461538461538461
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 25,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 25,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 23,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 44,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 29,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 44,
-      "successRate": null
+      "skipped": 27,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
