@@ -1,16 +1,8 @@
 {
   "schemaVersion": 1,
   "reviewVersion": "edge-audit-v4",
-  "attemptedAt": "2026-11-28T19:59:24.664Z",
+  "attemptedAt": "2026-11-29T07:22:38.082Z",
   "scheduledCycles": [
-    {
-      "attemptedAt": "2026-11-27T21:14:51.609Z",
-      "passed": false,
-      "publisher": 0,
-      "translated": 1,
-      "deep": 0,
-      "requests": 0
-    },
     {
       "attemptedAt": "2026-11-28T07:44:05.595Z",
       "passed": false,
@@ -26,14 +18,22 @@
       "translated": 1,
       "deep": 0,
       "requests": 0
+    },
+    {
+      "attemptedAt": "2026-11-29T07:22:38.082Z",
+      "passed": true,
+      "publisher": 1,
+      "translated": 2,
+      "deep": 1,
+      "requests": 0
     }
   ],
   "status": "pending",
   "current": {
     "publisher": 1,
-    "translated": 3,
+    "translated": 2,
     "deep": 1,
-    "requests": 10,
+    "requests": 0,
     "bounded": true,
     "passed": true
   },
