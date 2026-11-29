@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-11-29T07:22:38.082Z",
+  "attemptedAt": "2026-11-29T07:23:13.567Z",
   "lastSuccessfulAt": "2026-11-29T07:22:38.082Z",
   "nextExpectedAt": "2026-11-29T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-11-29T07:22:38.082Z",
   "status": "delayed",
   "latest": [
     {
@@ -52,21 +54,48 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Israeli leadership rivals to hold critical talks to break election deadlock",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-11-29T07:19:21.000Z",
         "sourceHash": "c6f7145388a38722af0938c0efb732b8378f9bab532c86a4335b7d7b06077178",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-11-29T07:22:38.082Z",
-        "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-        "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-11-29T07:23:13.567Z",
+        "title": "以色列领导人对手将举行关键会谈以打破选举僵局",
+        "summary": "以色列的政治对手计划进行关键会谈，旨在结束当前的选举僵局。临时总理本杰明·内塔尼亚胡将与加迪·埃森科特会面，后者只有一周时间来组建新政府。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "以色列领导人对手将举行关键会谈以打破选举僵局。",
+            "quote": "Israeli leadership rivals to hold critical talks to break election deadlock"
+          },
+          {
+            "text": "临时总理本杰明·内塔尼亚胡将会见加迪·埃森科特，后者只有一周时间组建政府。",
+            "quote": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-11-29T07:23:13.567Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "c6f7145388a38722af0938c0efb732b8378f9bab532c86a4335b7d7b06077178",
+        "count": 1,
+        "lastAttemptAt": "2026-11-29T07:22:38.082Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[0].score"
+          ]
+        }
       }
     },
     {
@@ -116,21 +145,53 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "How to cut the cost of Christmas, from dinners to days out",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-11-29T07:08:06.000Z",
         "sourceHash": "a6711796a3ed0a2a00792cf3b08fba13719e73d62c694e072d2cea6c8fdaab69",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-11-29T07:22:38.082Z",
-        "title": "How to cut the cost of Christmas, from dinners to days out",
-        "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-11-29T07:23:13.567Z",
+        "title": "如何削减圣诞开支：从晚餐到外出",
+        "summary": "本文介绍了三位来自英格兰西部地区的内容创作者，他们专注于线上预算分享，提供了降低圣诞期间各项支出的实用建议，涵盖餐饮和外出活动等方面。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "文章标题为《如何削减圣诞开支：从晚餐到外出》。",
+            "quote": "How to cut the cost of Christmas, from dinners to days out"
+          },
+          {
+            "text": "三位来自西部地区的内容创作者在网上分享预算技巧。",
+            "quote": "Three content creators from the West Midlands who post about budgeting online share their top tips."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-11-29T07:23:13.567Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "a6711796a3ed0a2a00792cf3b08fba13719e73d62c694e072d2cea6c8fdaab69",
+        "count": 1,
+        "lastAttemptAt": "2026-11-29T07:22:38.082Z",
+        "auditFindings": [
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 0
+          }
+        ],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -149,7 +210,7 @@
         "reader": "cnfin-body",
         "sha256": "a6a6e0ba62672f602c1a5dfb60646948683b21c3307e0b7f8ee62824fbf19573",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261129/4501835_1.html",
-        "checkedAt": "2026-11-29T07:22:38.082Z"
+        "checkedAt": "2026-11-29T07:23:13.567Z"
       },
       "id": "2243993d58aff70b19f8",
       "verificationStatus": "verified",
@@ -403,7 +464,7 @@
         "reader": "cnfin-body",
         "sha256": "c798a2b55410994cc6f270c86cda12786b28244d49fb666d94f3b2d8be3d2162",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261129/4501823_1.html",
-        "checkedAt": "2026-11-29T07:22:38.082Z"
+        "checkedAt": "2026-11-29T07:23:13.567Z"
       },
       "id": "006492a2a4b41e81acd8",
       "verificationStatus": "verified",
@@ -479,7 +540,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -529,7 +591,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un-zh",
@@ -1204,7 +1267,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2254,7 +2318,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -4138,7 +4203,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -4664,7 +4730,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -4911,7 +4978,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5108,7 +5176,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -5947,7 +6016,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -5997,7 +6067,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -6047,7 +6118,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -6097,7 +6169,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     }
   ],
   "sourceHealth": [
@@ -6182,57 +6255,80 @@
       "error": "The encoded data was not valid for encoding utf-8"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 14
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "2b9bdba48ef84b706e20",
+      "selectedPublishedAt": "2026-11-29T07:19:21.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 10,
-      "originalSummaries": 10,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 11,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
+        "evidence": 2,
+        "analysis": 1,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "impact-assessment": 1,
+        "audit": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 11,
-      "failed": 2,
-      "successRate": 0.8461538461538461
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 23,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 23,
-      "successRate": null
+      "skipped": 21,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 40,
-      "attempted": 0,
+      "eligible": 26,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 40,
-      "successRate": null
+      "skipped": 24,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
