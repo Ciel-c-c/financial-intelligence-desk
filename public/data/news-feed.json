@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-11-30T08:14:43.537Z",
+  "attemptedAt": "2026-11-30T08:15:16.688Z",
   "lastSuccessfulAt": "2026-11-30T08:14:43.537Z",
   "nextExpectedAt": "2026-11-30T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-11-30T08:14:43.537Z",
   "status": "delayed",
   "latest": [
     {
@@ -41,7 +43,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -79,7 +82,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -117,7 +121,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -170,8 +175,9 @@
       },
       "queue": {
         "firstSeenAt": "2026-11-30T08:14:43.537Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "factualSummary": {
         "language": "en",
@@ -188,7 +194,22 @@
         "evidence": []
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-11-30T08:15:16.688Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "9fe0fbee264f7007afa2d99d40d53817812c5ebe53d8b2716487fc5b4e239cf7",
+        "count": 1,
+        "lastAttemptAt": "2026-11-30T08:14:43.537Z",
+        "rejection": {
+          "stage": "evidence",
+          "category": "facts",
+          "fields": [
+            "facts[0].numbers"
+          ]
+        }
       }
     },
     {
@@ -244,21 +265,46 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "What's a tax code? And why you should check yours",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-11-30T00:01:31.000Z",
         "sourceHash": "bd5febb1911f0eba752c3260ed9a24816e67cfbc861f1b6632b85b40c2172dbf",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-11-30T08:14:43.537Z",
-        "title": "What's a tax code? And why you should check yours",
-        "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-11-30T08:15:16.688Z",
+        "title": "税码是什么？为何要检查自己的税码",
+        "summary": "税码是用于确定个人应缴税额的代码，了解并核对自己的税码很重要。自二月起，数以百万计的人将改为通过数字方式而非邮寄方式收到税码。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "税码是用于确定个人应缴税额的代码，了解并核对自己的税码很重要。",
+            "quote": "What's a tax code? And why you should check yours"
+          },
+          {
+            "text": "自二月起，数以百万计的人将改为通过数字方式而非邮寄方式收到税码。",
+            "quote": "Millions of people will receive their tax code digitally rather than through the post from February."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-11-30T08:15:16.688Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "bd5febb1911f0eba752c3260ed9a24816e67cfbc861f1b6632b85b40c2172dbf",
+        "count": 1,
+        "lastAttemptAt": "2026-11-30T08:14:43.537Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "unsupported-attribution",
+          "fields": []
+        }
       }
     },
     {
@@ -277,7 +323,7 @@
         "reader": "cnfin-body",
         "sha256": "63a0737a5a788a7a0cfa447a4ce4d23291b3ac90c9674d2abf502cd0dcb5d917",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261130/4502186_1.html",
-        "checkedAt": "2026-11-30T08:14:43.537Z"
+        "checkedAt": "2026-11-30T08:15:16.688Z"
       },
       "id": "dd463f415a99621a64d9",
       "verificationStatus": "verified",
@@ -321,7 +367,7 @@
         "reader": "cnfin-body",
         "sha256": "cdede230c1933a91d36f759f5b0dde7485ea15a899e56b8a734caa08bde47ab8",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261130/4502168_1.html",
-        "checkedAt": "2026-11-30T08:14:43.537Z"
+        "checkedAt": "2026-11-30T08:15:16.688Z"
       },
       "id": "3444475c0bbe933976fa",
       "verificationStatus": "verified",
@@ -1431,7 +1477,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -1481,7 +1528,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2197,7 +2245,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -2546,7 +2595,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -3021,7 +3071,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -5832,7 +5883,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -5973,7 +6025,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -6023,7 +6076,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un-zh",
@@ -6432,7 +6486,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnfin",
@@ -7024,57 +7079,82 @@
       "error": "The encoded data was not valid for encoding utf-8"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 14
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "c97a9e918055b6a79721",
+      "selectedPublishedAt": "2026-11-30T07:22:31.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 16,
-      "originalSummaries": 16,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 7,
+      "rejectionReasons": {
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 1,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "facts": 1,
+        "unsupported-attribution": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 11,
-      "failed": 2,
-      "successRate": 0.8461538461538461
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 35,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 35,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 33,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 53,
-      "attempted": 0,
+      "eligible": 37,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 53,
-      "successRate": null
+      "skipped": 35,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
