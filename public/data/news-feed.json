@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-01T22:35:38.255Z",
+  "attemptedAt": "2026-12-01T22:36:12.665Z",
   "lastSuccessfulAt": "2026-12-01T22:35:38.255Z",
   "nextExpectedAt": "2026-12-02T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-01T22:35:38.255Z",
   "status": "delayed",
   "latest": [
     {
@@ -63,7 +65,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -122,21 +125,46 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-01T21:10:26.000Z",
         "sourceHash": "04a58aa50ff0dfe89d0def364fbe6124fd263f607740ae8fbbe8f55723c10d4c",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-01T22:35:38.255Z",
-        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-        "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-01T22:36:12.665Z",
+        "title": "英伟达CEO黄仁勋向美国国会否认向所谓中国间谍泄露敏感信息",
+        "summary": "英伟达首席执行官黄仁勋在国会作证时表示，他并不认为自己向被指为中国间谍的对象提供了敏感信息。同时，他正接受国会两委员会成员的提问。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "黄仁勋向美国国会表示，他不相信自己向所谓的中国间谍提供了敏感信息。",
+            "quote": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
+          },
+          {
+            "text": "这位英伟达CEO正接受国会两委员会成员的提问。",
+            "quote": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-01T22:36:12.665Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "04a58aa50ff0dfe89d0def364fbe6124fd263f607740ae8fbbe8f55723c10d4c",
+        "count": 1,
+        "lastAttemptAt": "2026-12-01T22:35:38.255Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "unsupported-attribution",
+          "fields": []
+        }
       }
     },
     {
@@ -186,21 +214,59 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Hawaii imports fuel to supplement its lone oil refinery",
         "sourceUrl": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
         "publishedAt": "2026-12-01T14:00:00.000Z",
         "sourceHash": "78505cdaddfe2c9382996b51af01e6cfc045b436fa641f8be12d3c9449303b1c",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-01T22:35:38.255Z",
-        "title": "Hawaii imports fuel to supplement its lone oil refinery",
-        "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state&#8212;they also move transportation fuels between islands.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-01T22:36:12.665Z",
+        "title": "夏威夷进口燃料以补充唯一炼油厂",
+        "summary": "夏威夷的炼油能力有限且地理孤立，必须依赖海运来进口原油和运输燃料，尤其是航空燃料。海运不仅为全州供油，还在岛屿之间转运各种运输燃料，以弥补唯一炼油厂的不足。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "夏威夷进口燃料以补充其唯一的炼油厂。",
+            "quote": "Hawaii imports fuel to supplement its lone oil refinery"
+          },
+          {
+            "text": "夏威夷的州内炼油能力有限且地理上孤立，因而依赖海运。",
+            "quote": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to"
+          },
+          {
+            "text": "海运用于进口原油和运输燃料，特别是航空燃料。",
+            "quote": "isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel."
+          },
+          {
+            "text": "海运不仅对全州供油至关重要。",
+            "quote": "and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state&#8212;"
+          },
+          {
+            "text": "海运还在各岛之间转运运输燃料。",
+            "quote": "just critical for supplying the state&#8212;they also move transportation fuels between islands."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-01T22:36:12.665Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "78505cdaddfe2c9382996b51af01e6cfc045b436fa641f8be12d3c9449303b1c",
+        "count": 1,
+        "lastAttemptAt": "2026-12-01T22:35:38.255Z",
+        "auditFindings": [],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -446,7 +512,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -496,7 +563,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -546,7 +614,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -596,7 +665,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -811,7 +881,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnfin",
@@ -829,7 +900,7 @@
         "reader": "cnfin-body",
         "sha256": "95d6d1e162b5202d641304317f76f8f33db776a124b6cb326aabd7b741bbdbfd",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261202/4503095_1.html",
-        "checkedAt": "2026-12-01T22:35:38.255Z"
+        "checkedAt": "2026-12-01T22:36:12.665Z"
       },
       "id": "2b538664ba5d461cfbf6",
       "verificationStatus": "verified",
@@ -873,7 +944,7 @@
         "reader": "cnfin-body",
         "sha256": "9a8ecebfb13e92965e21ac77b735918d9c4fe568c87b96b796aaad8a0dcaad08",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261202/4503092_1.html",
-        "checkedAt": "2026-12-01T22:35:38.255Z"
+        "checkedAt": "2026-12-01T22:36:12.665Z"
       },
       "id": "802b19f5b92adada8c81",
       "verificationStatus": "verified",
@@ -1191,7 +1262,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1232,7 +1304,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -1458,7 +1531,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1854,7 +1928,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1908,7 +1983,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2622,7 +2698,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -7599,7 +7676,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -8337,7 +8415,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un-zh",
@@ -8663,7 +8742,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8713,7 +8793,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8763,7 +8844,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8813,7 +8895,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8863,7 +8946,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8913,7 +8997,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     }
   ],
   "sourceHealth": [
@@ -8997,57 +9082,80 @@
       "itemCount": 13
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 25
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "6149ee750875615adde2",
+      "selectedPublishedAt": "2026-12-01T21:10:26.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 29,
-      "originalSummaries": 29,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
+        "evidence": 2,
+        "analysis": 1,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "unsupported-attribution": 1,
+        "audit": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 58,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 58,
-      "successRate": null
+      "skipped": 56,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 82,
-      "attempted": 0,
+      "eligible": 62,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 82,
-      "successRate": null
+      "skipped": 60,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
