@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-01T01:57:35.482Z",
+  "attemptedAt": "2026-12-01T01:58:11.593Z",
   "lastSuccessfulAt": "2026-12-01T01:57:35.482Z",
   "nextExpectedAt": "2026-12-01T04:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-01T01:57:35.482Z",
   "status": "delayed",
   "latest": [
     {
@@ -42,7 +44,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -57,7 +60,7 @@
       "fetchedAt": "2026-12-01T01:57:35.482Z",
       "id": "93b3ae6592abcb7ddfc4",
       "verificationStatus": "cross-checked",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [
         {
           "name": "CNBC",
@@ -68,7 +71,8 @@
       "keyTerms": [],
       "causalSignals": [],
       "analysisLevels": [
-        "公司"
+        "宏观",
+        "行业"
       ],
       "eventTypes": [
         "公司经营"
@@ -80,12 +84,19 @@
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "公司经营|netflixtapsseaso|2026-11-30",
-      "detailStatus": "professional",
+      "detailStatus": "so-what",
       "facts": [
-        "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix."
+        "Netflix 正在推出新电影品牌，聘请了两位资深高管。",
+        "这两位高管是前华纳兄弟探索公司（WBD）的执行官。",
+        "他们在离开 WBD 大约一个月后加入 Netflix。",
+        "离职是因为 WBD 与 Skydance 完成合并。",
+        "Pam Abdy 与 Mike De Luca 已经落户 Netflix。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若新标签能够快速推出高质量影片，Netflix 在流媒体内容竞争中可能获得优势。",
+        "如果新标签的运营成本高于预期，可能对公司利润产生压力。"
+      ],
       "article": {
         "status": "summary",
         "text": "Netflix taps seasoned WBD execs for new film label\nA month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
@@ -97,11 +108,231 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-01T01:57:35.482Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-01T01:58:11.593Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "dc74648d15a6d974989218058246cd6f6fd0d973ee8573f1d5887ee4eca127bc",
+        "count": 1,
+        "lastAttemptAt": "2026-12-01T01:57:35.482Z"
+      },
+      "titleZh": "Netflix 任命资深华纳兄弟探索高管打造新电影品牌",
+      "summaryZh": "Netflix 在新电影品牌启动中聘请了前华纳兄弟探索的两位高管。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "Netflix 正在推出新电影品牌，聘请了两位资深高管。",
+              "evidence": "Netflix taps seasoned WBD execs for new film label"
+            },
+            {
+              "text": "这两位高管是前华纳兄弟探索公司（WBD）的执行官。",
+              "evidence": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed"
+            },
+            {
+              "text": "他们在离开 WBD 大约一个月后加入 Netflix。",
+              "evidence": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed"
+            },
+            {
+              "text": "离职是因为 WBD 与 Skydance 完成合并。",
+              "evidence": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed"
+            },
+            {
+              "text": "Pam Abdy 与 Mike De Luca 已经落户 Netflix。",
+              "evidence": "into Skydance, Pam Abdy and Mike De Luca have landed at Netflix."
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "全球",
+            "triggerEvidence": "Netflix taps seasoned WBD execs for new film label",
+            "path": [
+              "高管离职并加入 Netflix",
+              "Netflix 启动新电影品牌",
+              "内容库扩张与用户吸引"
+            ],
+            "invalidation": "若新标签的影片未能获得市场认可或成本失控，投资者预期将不再正面"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "dc74648d15a6d974989218058246cd6f6fd0d973ee8573f1d5887ee4eca127bc",
+        "originalTitle": "Netflix taps seasoned WBD execs for new film label",
+        "reviewedAt": "2026-12-01T01:57:35.482Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "93b3ae6592abcb7ddfc4",
+          "title": "Netflix 任命资深华纳兄弟探索高管打造新电影品牌",
+          "summary": "Netflix 在新电影品牌启动中聘请了前华纳兄弟探索的两位高管。",
+          "excerpt": "Netflix 正在推出新电影品牌，聘请了两位资深高管，这两位高管是前华纳兄弟探索公司（WBD）的执行官，离开 WBD 大约一个月后加入 Netflix。",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+          "publishedAt": "2026-11-30T20:58:36.000Z",
+          "region": "全球",
+          "topic": "企业人事与内容战略",
+          "termIds": [],
+          "facts": [
+            "Netflix 正在推出新电影品牌，聘请了两位资深高管。",
+            "这两位高管是前华纳兄弟探索公司（WBD）的执行官。",
+            "他们在离开 WBD 大约一个月后加入 Netflix。",
+            "离职是因为 WBD 与 Skydance 完成合并。",
+            "Pam Abdy 与 Mike De Luca 已经落户 Netflix。"
+          ],
+          "consensus": [
+            "暂无明确共识"
+          ],
+          "inference": [
+            "若新标签能够快速推出高质量影片，Netflix 在流媒体内容竞争中可能获得优势。",
+            "如果新标签的运营成本高于预期，可能对公司利润产生压力。"
+          ],
+          "risks": [
+            "高管整合与文化适配风险",
+            "新标签的市场接受度不确定",
+            "影片制作周期延长导致内容供应滞后"
+          ],
+          "causalChain": [
+            {
+              "title": "高管离职并加入 Netflix",
+              "explanation": "Pam Abdy 与 Mike De Luca 在 WBD 与 Skydance 合并后离职，约一个月后加入 Netflix。",
+              "condition": "合并完成且两位高管同意转投 Netflix"
+            },
+            {
+              "title": "Netflix 启动新电影品牌",
+              "explanation": "新高管负责策划并启动专属电影标签，以提升原创电影产出。",
+              "condition": "高管加入后获得公司内部批准并分配资源"
+            },
+            {
+              "title": "内容库扩张与用户吸引",
+              "explanation": "新标签推出的影片若获得市场认可，可增加平台独家内容，提升用户订阅率。",
+              "condition": "新影片成功发行并获得观众好评"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "把 Netflix 新标签比作餐厅推出新菜系",
+            "explanation": "新菜系能吸引新客人，也可能因口味不合导致客流下降；类似地，新电影标签可能提升或削弱平台吸引力，取决于作品质量和市场接受度。"
+          },
+          "why": {
+            "cause": "高管加入带来行业经验与人脉",
+            "mechanisms": [
+              "加速影片项目立项",
+              "提升与制片方的合作效率",
+              "引入新颖的内容策划思路"
+            ],
+            "result": "可能提升 Netflix 内容竞争力，进而影响订阅增长和股价表现"
+          },
+          "focus": [
+            "内容产出速度",
+            "影片质量与市场接受度",
+            "资本市场对人事变动的反应"
+          ],
+          "marketBet": [
+            "新标签能否在一年内推出至少三部主流电影",
+            "平台订阅增长是否因新标签而出现可观提升",
+            "投资者情绪是否因高管加入而出现短期波动"
+          ],
+          "expectationGap": "源材料未提供市场对该人事变动的具体预期，故无法比较实际与先前预期的差异。",
+          "counterView": "也可能出现高管未能适应 Netflix 文化，导致新标签进展缓慢，甚至被迫撤销。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "投资者对 Netflix 股价的预期可能出现波动",
+              "why": "高管加入被视为提升内容竞争力的正面信号，但也伴随执行风险",
+              "invalidation": "若新标签未能推出成功影片或成本超支，正面预期将被削弱",
+              "condition": "若新标签未能推出成功影片或成本超支，正面预期将被削弱"
+            }
+          ],
+          "surface": "Netflix 任命资深华纳兄弟探索高管打造新电影品牌",
+          "next": [
+            "高管离职并加入 Netflix",
+            "Netflix 启动新电影品牌",
+            "内容库扩张与用户吸引"
+          ],
+          "condition": [
+            "合并完成且两位高管同意转投 Netflix",
+            "高管加入后获得公司内部批准并分配资源",
+            "新影片成功发行并获得观众好评"
+          ]
+        },
+        "watchItems": [
+          "Netflix 新电影标签的首部影片发布日期",
+          "行业媒体对新标签影片质量的评价",
+          "Netflix 股价在高管加入后短期波动",
+          "用户订阅增长率变化"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "dc74648d15a6d974989218058246cd6f6fd0d973ee8573f1d5887ee4eca127bc",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-01T01:58:11.593Z",
+        "state": "approved"
       }
     },
     {
@@ -160,7 +391,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -210,7 +442,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -260,7 +493,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -310,7 +544,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -360,7 +595,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -410,7 +646,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -460,7 +697,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -509,7 +747,52 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-01T01:58:11.593Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+        "sourceUrl": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+        "publishedAt": "2026-12-01T01:12:25.000Z",
+        "sourceHash": "2a1b3bdeef2101e4a146679a8cd51a2ccfa1347f62e3499b0e3b244f1549c0da",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-01T01:58:11.593Z",
+        "title": "中国收紧对外投资监管，企业出境意愿下降",
+        "summary": "中国正加强对境外投资的监管力度，企业对海外扩张持更谨慎态度。新规扩大了北京对资本、技术以及人才流出的监督范围，旨在提升对外流动的整体控制。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "中国收紧对外投资的控制，企业对出境投资更加谨慎。",
+            "quote": "China tightens grip on outbound investment as firms grow more cautious of going abroad"
+          },
+          {
+            "text": "中国已开始实施更严格的境外投资规则，扩大北京对资本和技术的监管。",
+            "quote": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology"
+          },
+          {
+            "text": "监管范围涵盖资本、技术和人才的跨境流动。",
+            "quote": "Beijing broader oversight of the capital, technology and talent leaving the country."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "2a1b3bdeef2101e4a146679a8cd51a2ccfa1347f62e3499b0e3b244f1549c0da",
+        "count": 1,
+        "lastAttemptAt": "2026-12-01T01:57:35.482Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[0].audience"
+          ]
+        }
       }
     },
     {
@@ -613,7 +896,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -823,7 +1107,7 @@
         "reader": "cnfin-body",
         "sha256": "bc32ab268e337ce753c17c789d70fe5eb14f355ca6c286b6e184f541bac58328",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261201/4502568_1.html",
-        "checkedAt": "2026-12-01T01:57:35.482Z"
+        "checkedAt": "2026-12-01T01:58:11.593Z"
       },
       "id": "fe0a9e1ba0ae870714a2",
       "verificationStatus": "verified",
@@ -967,7 +1251,7 @@
         "reader": "cnfin-body",
         "sha256": "2dd40123b05f2b79705e77b359937c1d0edc82164d93bdbea382d62bae3917c5",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261201/4502558_1.html",
-        "checkedAt": "2026-12-01T01:57:35.482Z"
+        "checkedAt": "2026-12-01T01:58:11.593Z"
       },
       "id": "57811a7ecf7b13d1f672",
       "verificationStatus": "verified",
@@ -1485,7 +1769,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnfin",
@@ -1993,7 +2278,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -2917,7 +3203,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -2955,7 +3242,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -3375,7 +3663,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -5909,7 +6198,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -7235,7 +7525,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7285,7 +7576,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7335,7 +7627,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -9180,57 +9473,81 @@
       "error": "The encoded data was not valid for encoding utf-8"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 30
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "93b3ae6592abcb7ddfc4",
+      "selectedPublishedAt": "2026-11-30T20:58:36.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 31,
-      "originalSummaries": 31,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 10,
+      "rejectionReasons": {
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "impact-assessment": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 11,
-      "failed": 2,
-      "successRate": 0.8461538461538461
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 63,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 63,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 61,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 87,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 64,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 87,
-      "successRate": null
+      "skipped": 62,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
