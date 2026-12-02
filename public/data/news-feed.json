@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-02T21:37:00.996Z",
+  "attemptedAt": "2026-12-02T21:37:40.282Z",
   "lastSuccessfulAt": "2026-12-02T21:37:00.996Z",
   "nextExpectedAt": "2026-12-03T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-02T21:37:00.996Z",
   "status": "delayed",
   "latest": [
     {
@@ -42,7 +44,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "ecb",
@@ -81,7 +84,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "ecb",
@@ -120,7 +124,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "eia-energy",
@@ -135,29 +140,38 @@
       "fetchedAt": "2026-12-02T21:37:00.996Z",
       "id": "2e77fc24aa7db12aa6a2",
       "verificationStatus": "official",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [
         "供需"
       ],
       "causalSignals": [],
-      "analysisLevels": [],
+      "analysisLevels": [
+        "宏观"
+      ],
       "eventTypes": [],
       "impactChannels": [
         "供需"
       ],
       "regions": [
-        "全球"
+        "美国"
       ],
       "importanceScore": 70,
       "continuingImpactScore": 40,
       "clusterId": "undefined|nevadareliesonne|2026-12-02",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah."
+        "内华达州的运输燃料主要依赖邻近州供应。",
+        "供应的燃料包括汽油和以柴油为主的蒸馏燃料油。",
+        "该州只有一个相对较小的炼油厂。",
+        "主要大都市区的燃料主要通过管道从加州和犹他州运入。",
+        "加州和犹他州是内华达州管道燃料的主要来源。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若加州或犹他州的供应受限，内华达州燃料供应可能出现短缺",
+        "若管道维护或中断，运输成本可能上升"
+      ],
       "article": {
         "status": "summary",
         "text": "Nevada relies on neighboring states for its transport fuels\nNevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah.",
@@ -173,21 +187,254 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Nevada relies on neighboring states for its transport fuels",
         "sourceUrl": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
         "publishedAt": "2026-12-02T14:00:00.000Z",
         "sourceHash": "2e7969217d443428abbcc375bdbeedb26bdc223fab3ea83d3f5e594cca55587a",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-02T21:37:00.996Z",
-        "title": "Nevada relies on neighboring states for its transport fuels",
-        "summary": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-02T21:37:40.282Z",
+        "title": "内华达州的交通燃料依赖邻州供应",
+        "summary": "内华达州的交通燃料主要由加州和犹他州通过管道输送，州内仅有一家规模相对较小的炼油厂，满足大城市的汽油和以柴油为主的轻质燃料需求。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "内华达州的交通燃料依赖邻近州提供。",
+            "quote": "Nevada relies on neighboring states for its transport fuels"
+          },
+          {
+            "text": "该州的燃料包括汽油和以柴油为主的轻质燃料油。",
+            "quote": "transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small"
+          },
+          {
+            "text": "主要大都市区的燃料通过管道从加州和犹他州运入。",
+            "quote": "major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-02T21:37:40.282Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "2e7969217d443428abbcc375bdbeedb26bdc223fab3ea83d3f5e594cca55587a",
+        "count": 1,
+        "lastAttemptAt": "2026-12-02T21:37:00.996Z"
+      },
+      "titleZh": "内华达州依赖邻近州输送运输燃料",
+      "summaryZh": "内华达州只有一家相对较小的炼油厂，主要通过管道从加州和犹他州获取汽油和柴油等运输燃料。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "内华达州的运输燃料主要依赖邻近州供应。",
+              "evidence": "Nevada relies on neighboring states for its transport fuels"
+            },
+            {
+              "text": "供应的燃料包括汽油和以柴油为主的蒸馏燃料油。",
+              "evidence": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel"
+            },
+            {
+              "text": "该州只有一个相对较小的炼油厂。",
+              "evidence": "transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small"
+            },
+            {
+              "text": "主要大都市区的燃料主要通过管道从加州和犹他州运入。",
+              "evidence": "major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah."
+            },
+            {
+              "text": "加州和犹他州是内华达州管道燃料的主要来源。",
+              "evidence": "major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah."
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 2,
+            "audience": "households",
+            "region": "内华达州",
+            "triggerEvidence": "major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah.",
+            "path": [
+              "炼油产能有限",
+              "跨州管道输送",
+              "供应波动风险"
+            ],
+            "invalidation": "若本州建立新的炼油设施或大规模采用电动交通，燃料价格波动对消费的影响将减弱"
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "2e7969217d443428abbcc375bdbeedb26bdc223fab3ea83d3f5e594cca55587a",
+        "originalTitle": "Nevada relies on neighboring states for its transport fuels",
+        "reviewedAt": "2026-12-02T21:37:00.996Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "2e77fc24aa7db12aa6a2",
+          "title": "内华达州依赖邻近州输送运输燃料",
+          "summary": "内华达州只有一家相对较小的炼油厂，主要通过管道从加州和犹他州获取汽油和柴油等运输燃料。",
+          "excerpt": "内华达州的运输燃料主要依赖邻近州供应，主要大都市区的燃料通过管道从加州和犹他州运入。",
+          "sourceName": "U.S. Energy Information Administration",
+          "sourceUrl": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+          "publishedAt": "2026-12-02T14:00:00.000Z",
+          "region": "美股",
+          "topic": "能源供应",
+          "termIds": [],
+          "facts": [
+            "内华达州的运输燃料主要依赖邻近州供应。",
+            "供应的燃料包括汽油和以柴油为主的蒸馏燃料油。",
+            "该州只有一个相对较小的炼油厂。",
+            "主要大都市区的燃料主要通过管道从加州和犹他州运入。",
+            "加州和犹他州是内华达州管道燃料的主要来源。"
+          ],
+          "consensus": [
+            "暂无明确共识"
+          ],
+          "inference": [
+            "若加州或犹他州的供应受限，内华达州燃料供应可能出现短缺",
+            "若管道维护或中断，运输成本可能上升"
+          ],
+          "risks": [
+            "跨州管道中断导致供应短缺",
+            "邻近州炼油产能变化影响供给",
+            "政策或监管变化限制跨州燃料运输"
+          ],
+          "causalChain": [
+            {
+              "title": "炼油产能有限",
+              "explanation": "内华达仅有一座相对小型炼油厂，无法满足全州需求",
+              "condition": "该炼油厂产能保持不变"
+            },
+            {
+              "title": "依赖跨州管道输送",
+              "explanation": "大都市区主要通过管道从加州和犹他州获取汽油和柴油",
+              "condition": "管道运营正常且跨州运输政策未变"
+            },
+            {
+              "title": "供应波动风险",
+              "explanation": "任何跨州供应中断或邻州产能下降都会直接影响内华达燃料可得性",
+              "condition": "跨州供应出现异常"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "家庭自来水依赖邻镇供水管道",
+            "explanation": "就像小城镇的自来水主要通过外部管道输送，一旦管道出现问题，居民用水会受影响；但如果镇上建起自己的水厂，依赖度会下降。此类比说明供应链单点依赖的脆弱性，同时提醒本地产能提升可降低风险。"
+          },
+          "why": {
+            "cause": "内华达本州炼油能力不足",
+            "mechanisms": [
+              "跨州管道是主要运输方式",
+              "邻州产能波动直接传导至本州供应"
+            ],
+            "result": "燃料供应易受外部因素影响，可能导致价格波动和供应短缺"
+          },
+          "focus": [
+            "燃料供应安全",
+            "跨州物流可靠性",
+            "本州能源自给能力"
+          ],
+          "marketBet": [
+            "若管道中断，燃料价格可能上行",
+            "若邻州提升炼油产能，供应更稳，价格趋于中性"
+          ],
+          "expectationGap": "源文未提供市场对内华达燃料供应的预期，故无法比较实际与先前预期。",
+          "counterView": "若内华达加速发展本地可再生能源发电和电动汽车充电基础设施，长期可降低对汽油和柴油的依赖。",
+          "personalImpact": [
+            {
+              "label": "消费",
+              "impact": "燃料供应受限或价格上升将直接提高内华达居民的出行成本，削减可支配收入。",
+              "why": "燃料是日常交通的必需品，价格波动会影响家庭预算。",
+              "invalidation": "若州内建设新的炼油设施或大规模转向电动交通，燃料价格波动对居民消费的影响将减弱。",
+              "condition": "若州内建设新的炼油设施或大规模转向电动交通，燃料价格波动对居民消费的影响将减弱。"
+            }
+          ],
+          "surface": "内华达州依赖邻近州输送运输燃料",
+          "next": [
+            "炼油产能有限",
+            "依赖跨州管道输送",
+            "供应波动风险"
+          ],
+          "condition": [
+            "该炼油厂产能保持不变",
+            "管道运营正常且跨州运输政策未变",
+            "跨州供应出现异常"
+          ]
+        },
+        "watchItems": [
+          "加州和犹他州炼油产能变化",
+          "跨州管道维护计划与突发中断",
+          "州际燃料运输监管政策调整",
+          "替代供应渠道（如铁路或卡车）发展情况"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "2e7969217d443428abbcc375bdbeedb26bdc223fab3ea83d3f5e594cca55587a",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-02T21:37:40.282Z",
+        "state": "approved"
       }
     },
     {
@@ -245,7 +492,48 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-02T21:37:40.282Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+        "sourceUrl": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+        "publishedAt": "2026-12-02T20:25:32.000Z",
+        "sourceHash": "84be6a4697a2c8fef0ddbafb9fa2c7aad0072a8e3e35fe08469167918099bdf7",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-02T21:37:40.282Z",
+        "title": "特朗普政府表示将在国会通过许可改革后停止阻碍可再生能源",
+        "summary": "特朗普政府透露，在国会通过能源许可改革后，将停止对可再生能源的阻碍。自上任以来，特朗普一直试图阻止可再生能源，尤其是风电，同时扩大石油和天然气的生产。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "特朗普政府表示，在国会通过许可改革后，将停止阻碍可再生能源。",
+            "quote": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform"
+          },
+          {
+            "text": "特朗普自上任以来一直试图阻止可再生能源，特别是风电，并扩大石油和天然气的生产。",
+            "quote": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking"
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "84be6a4697a2c8fef0ddbafb9fa2c7aad0072a8e3e35fe08469167918099bdf7",
+        "count": 1,
+        "lastAttemptAt": "2026-12-02T21:37:00.996Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[1].score"
+          ]
+        }
       }
     },
     {
@@ -352,7 +640,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -402,7 +691,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -452,7 +742,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -502,7 +793,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -688,7 +980,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "ecb",
@@ -727,7 +1020,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -765,7 +1059,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -803,7 +1098,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -1498,7 +1794,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2379,7 +2676,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2429,7 +2727,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2761,7 +3060,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -2799,7 +3099,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2933,7 +3234,7 @@
         "reader": "cnfin-body",
         "sha256": "bd5c70f1970b6db80c53733c0f16bf3c4fb3fdcf4d9c489b8a3197fa4f29d9b7",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261202/4503626_1.html",
-        "checkedAt": "2026-12-02T21:37:00.996Z"
+        "checkedAt": "2026-12-02T21:37:40.282Z"
       },
       "id": "9a8bc9c001d344458009",
       "verificationStatus": "verified",
@@ -2977,7 +3278,7 @@
         "reader": "cnfin-body",
         "sha256": "e82b56de2e2648c220abe95e0f1b0b8caec23f0591d52ab8b63113120cf23fbe",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261202/4503615_1.html",
-        "checkedAt": "2026-12-02T21:37:00.996Z"
+        "checkedAt": "2026-12-02T21:37:40.282Z"
       },
       "id": "b6c192e67f8d9c892080",
       "verificationStatus": "verified",
@@ -4145,7 +4446,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -5648,7 +5950,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -8656,7 +8959,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8706,7 +9010,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8756,7 +9061,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8806,7 +9112,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8856,7 +9163,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     }
   ],
   "sourceHealth": [
@@ -8940,57 +9248,79 @@
       "itemCount": 14
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 28
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "2e77fc24aa7db12aa6a2",
+      "selectedPublishedAt": "2026-12-02T14:00:00.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 35,
-      "originalSummaries": 35,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "impact-assessment": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 65,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 65,
-      "successRate": null
+      "skipped": 63,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 85,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 65,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 85,
-      "successRate": null
+      "skipped": 63,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
