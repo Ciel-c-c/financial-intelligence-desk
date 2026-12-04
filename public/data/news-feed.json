@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-04T13:52:57.881Z",
+  "attemptedAt": "2026-12-04T13:53:43.773Z",
   "lastSuccessfulAt": "2026-12-04T13:52:57.881Z",
   "nextExpectedAt": "2026-12-05T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-04T13:52:57.881Z",
   "status": "delayed",
   "latest": [
     {
@@ -42,7 +44,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un-zh",
@@ -105,6 +108,17 @@
         "summary": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，生物多样性保护、气候韧性、乡村振兴、性别平等与社会包容，这些从来不是彼此孤立的议题。在云南，它们正汇成同一条通向可持续发展的路径。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "e6ca16e9a2586d698ea6006e31b46afc1c786e780548b02b17787eaeaea694ec",
+        "count": 1,
+        "lastAttemptAt": "2026-12-04T13:52:57.881Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "personal-impact",
+          "fields": []
+        }
       }
     },
     {
@@ -155,7 +169,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "ecb",
@@ -202,7 +217,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -248,7 +264,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -263,7 +280,7 @@
       "fetchedAt": "2026-12-04T13:52:57.881Z",
       "id": "e1942dca58f7058725ff",
       "verificationStatus": "cross-checked",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [
         {
           "name": "BBC News · 财经",
@@ -274,22 +291,33 @@
       "keyTerms": [],
       "causalSignals": [],
       "analysisLevels": [
+        "宏观",
         "行业"
       ],
-      "eventTypes": [],
+      "eventTypes": [
+        "监管",
+        "地缘风险"
+      ],
       "impactChannels": [],
       "regions": [
-        "全球"
+        "美国",
+        "中国"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|jensenhuangsaysa|2026-12-04",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+        "Jensen Huang称AI芯片被走私进入中国",
+        "他在参议院听证会上受到美国议员的强烈质询",
+        "质询涉及他与一名被指为中国间谍的女子的关系",
+        "议员们担忧此事对国家安全构成威胁"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若美国进一步收紧对华高科技出口管制，Nvidia 及其他芯片公司在华业务可能受限",
+        "若调查导致对公司高管的法律行动，可能影响公司治理与市场信心"
+      ],
       "article": {
         "status": "summary",
         "text": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing\nThe Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
@@ -302,14 +330,8 @@
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
         "sourceBodyHash": "445887a6925e91f8ca340de312f7f2d0830791c59bfd32679c73ef87feca3d25",
-        "count": 1,
-        "lastAttemptAt": "2026-12-04T01:03:27.711Z",
-        "auditFindings": [],
-        "rejection": {
-          "stage": "audit",
-          "category": "audit",
-          "fields": []
-        }
+        "count": 2,
+        "lastAttemptAt": "2026-12-04T13:52:57.881Z"
       },
       "queue": {
         "firstSeenAt": "2026-12-04T01:03:27.711Z",
@@ -317,21 +339,243 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-04T12:41:08.000Z",
         "sourceHash": "445887a6925e91f8ca340de312f7f2d0830791c59bfd32679c73ef87feca3d25",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-04T13:52:57.881Z",
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-04T13:53:43.773Z",
+        "title": "英伟达CEO黄仁勋称AI芯片被走私至中国",
+        "summary": "在一次美国参议院听证会上，英伟达创始人兼CEO黄仁勋表示，AI芯片被走私进入中国，并因此受到美国议员的强硬质询，议题还涉及他与一名被指为中国间谍的女子的关系以及国家安全问题。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "黄仁勋在听证会上称AI芯片被走私至中国。",
+            "quote": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+          },
+          {
+            "text": "他在听证会上受到美国议员的强硬质询，重点是芯片走私问题。",
+            "quote": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese"
+          },
+          {
+            "text": "质询还涉及他与一名被指为中国间谍的女子的关系以及国家安全关切。",
+            "quote": "chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-04T13:53:43.773Z"
+      },
+      "titleZh": "Nvidia CEO Jensen Huang 在参议院听证会上称 AI 芯片被走私至中国",
+      "summaryZh": "Nvidia CEO Jensen Huang 在美国参议院听证会上被质询，涉及 AI 芯片走私、中国间谍指控以及国家安全风险。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "Jensen Huang称AI芯片被走私进入中国",
+              "evidence": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+            },
+            {
+              "text": "他在参议院听证会上受到美国议员的强烈质询",
+              "evidence": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese"
+            },
+            {
+              "text": "质询涉及他与一名被指为中国间谍的女子的关系",
+              "evidence": "chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+            },
+            {
+              "text": "议员们担忧此事对国家安全构成威胁",
+              "evidence": "chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "美国",
+            "triggerEvidence": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese",
+            "path": [
+              "AI芯片走私",
+              "美国议员质询",
+              "潜在政策收紧"
+            ],
+            "invalidation": "若美国未推出新出口限制"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "445887a6925e91f8ca340de312f7f2d0830791c59bfd32679c73ef87feca3d25",
+        "originalTitle": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "reviewedAt": "2026-12-04T13:52:57.881Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "e1942dca58f7058725ff",
+          "title": "Nvidia CEO Jensen Huang 在参议院听证会上称 AI 芯片被走私至中国",
+          "summary": "Nvidia CEO Jensen Huang 在美国参议院听证会上被质询，涉及 AI 芯片走私、中国间谍指控以及国家安全风险。",
+          "excerpt": "Jensen Huang称AI芯片被走私进入中国，面对美国议员的强烈质询，议员担忧此事对国家安全构成威胁。",
+          "sourceName": "BBC News · 世界",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T12:41:08.000Z",
+          "region": "A股",
+          "topic": "AI芯片出口与国家安全",
+          "termIds": [],
+          "facts": [
+            "Jensen Huang称AI芯片被走私进入中国",
+            "他在参议院听证会上受到美国议员的强烈质询",
+            "质询涉及他与一名被指为中国间谍的女子的关系",
+            "议员们担忧此事对国家安全构成威胁"
+          ],
+          "consensus": [
+            "美国立法者普遍担心高科技出口可能被用于军事或情报目的"
+          ],
+          "inference": [
+            "若美国进一步收紧对华高科技出口管制，Nvidia 及其他芯片公司在华业务可能受限",
+            "若调查导致对公司高管的法律行动，可能影响公司治理与市场信心"
+          ],
+          "risks": [
+            "美国可能启动针对 Nvidia 的调查或制裁，导致业务中断",
+            "中国若加强对走私渠道的监管，可能降低走私规模但增加合规成本"
+          ],
+          "causalChain": [
+            {
+              "title": "AI芯片走私",
+              "explanation": "芯片被非法运往中国，触发美国国家安全担忧",
+              "condition": "走私行为被确认或被指控"
+            },
+            {
+              "title": "美国议员质询",
+              "explanation": "议员基于安全担忧对 Nvidia 高层进行强硬提问",
+              "condition": "走私指控公开后"
+            },
+            {
+              "title": "潜在政策收紧",
+              "explanation": "立法者可能推动更严格的高科技出口限制",
+              "condition": "议员质询导致立法或行政部门行动"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "把高科技芯片比作钥匙，走私相当于把钥匙偷偷交给陌生人，可能打开未知的门",
+            "explanation": "钥匙本身价值高，但若落入不当之手，会导致安全风险；同理，芯片若被走私，可能被用于不符合美国政策的用途。此类比帮助理解技术出口的安全属性，但不等同于所有技术都具同等风险。"
+          },
+          "why": {
+            "cause": "AI 芯片的高性能使其在军事与情报领域具备潜在价值",
+            "mechanisms": [
+              "走私导致技术泄露",
+              "泄露引发美国国家安全担忧",
+              "担忧推动政策收紧"
+            ],
+            "result": "可能出现更严格的出口管制，影响相关企业的海外业务"
+          },
+          "focus": [
+            "出口管制政策",
+            "企业合规成本",
+            "市场对高科技公司的信任度"
+          ],
+          "marketBet": [
+            "美国将考虑加强对 AI 芯片的出口审查",
+            "Nvidia 可能需要调整在华业务布局",
+            "行业整体合规成本或上升"
+          ],
+          "expectationGap": "源材料未提供市场对本次听证会后政策走向的共识，故无法比较实际预期与先前预期的差异。",
+          "counterView": "若美国决定不将此事件上升为政策层面的问题，可能仅限于个别公司合规整改，对整体行业影响有限。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "美国若实施更严格的出口限制，可能压缩 Nvidia 在华收入，导致股价波动",
+              "why": "出口限制直接削减公司在中国的销售额和利润预期",
+              "invalidation": "若美国未采取新限制措施，或仅对极少数企业实施，影响将被削弱",
+              "condition": "若美国未采取新限制措施，或仅对极少数企业实施，影响将被削弱"
+            }
+          ],
+          "surface": "Nvidia CEO Jensen Huang 在参议院听证会上称 AI 芯片被走私至中国",
+          "next": [
+            "AI芯片走私",
+            "美国议员质询",
+            "潜在政策收紧"
+          ],
+          "condition": [
+            "走私行为被确认或被指控",
+            "走私指控公开后",
+            "议员质询导致立法或行政部门行动"
+          ]
+        },
+        "watchItems": [
+          "美国对华高科技出口政策的最新动向",
+          "Nvidia 是否发布进一步的合规声明",
+          "美国司法部是否启动正式调查"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "445887a6925e91f8ca340de312f7f2d0830791c59bfd32679c73ef87feca3d25",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-04T13:53:43.773Z",
+        "state": "approved"
       }
     },
     {
@@ -383,8 +627,9 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-04T13:52:57.881Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-length"
       },
       "factualSummary": {
         "language": "en",
@@ -401,7 +646,9 @@
         "evidence": []
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-length",
+        "attemptedAt": "2026-12-04T13:53:43.773Z"
       }
     },
     {
@@ -833,7 +1080,7 @@
         "reader": "cnfin-body",
         "sha256": "142eb080c90bc18558dd1b09d8861cf863ccacae8c4cf4ac362e3905318848c6",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261204/4504837_1.html",
-        "checkedAt": "2026-12-04T13:52:57.881Z"
+        "checkedAt": "2026-12-04T13:53:43.773Z"
       },
       "id": "5362dfed32d75291fac0",
       "verificationStatus": "verified",
@@ -991,7 +1238,7 @@
         "reader": "cnfin-body",
         "sha256": "3aba3398530aa68af90ebec08e35f7d86bf3f22d79c9d129e83fb9697c40dfed",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261204/4504815_1.html",
-        "checkedAt": "2026-12-04T13:52:57.881Z"
+        "checkedAt": "2026-12-04T13:53:43.773Z"
       },
       "id": "f64a1b29305ba97fc21c",
       "verificationStatus": "verified",
@@ -5415,7 +5662,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -6664,7 +6912,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -7512,7 +7761,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un-zh",
@@ -7849,7 +8099,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7899,7 +8150,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7949,7 +8201,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7999,7 +8252,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8049,7 +8303,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -8980,7 +9235,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -9018,7 +9274,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -10416,57 +10673,81 @@
       "itemCount": 15
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 18
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "776c46d4afe96c31dfc5",
+      "selectedPublishedAt": "2026-12-04T12:00:00.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 22,
-      "originalSummaries": 22,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 8,
+      "rejectionReasons": {
+        "summary-length": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "personal-impact": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 94,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 94,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 92,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 109,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 94,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 109,
-      "successRate": null
+      "skipped": 92,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
