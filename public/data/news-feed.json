@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-04T01:03:27.711Z",
+  "attemptedAt": "2026-12-04T01:16:13.171Z",
   "lastSuccessfulAt": "2026-12-04T01:03:27.711Z",
   "nextExpectedAt": "2026-12-04T04:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-04T01:03:27.711Z",
   "status": "delayed",
   "latest": [
     {
@@ -58,11 +60,27 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-04T01:03:27.711Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "paired-evidence"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "paired-evidence",
+        "attemptedAt": "2026-12-04T01:16:13.171Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "340336616d2be79ce58a01820ee91b41bc0beb78d6db88d29001f41bb199654b",
+        "count": 1,
+        "lastAttemptAt": "2026-12-04T01:03:27.711Z",
+        "rejection": {
+          "stage": "evidence",
+          "category": "facts",
+          "fields": [
+            "facts[1].numbers"
+          ]
+        }
       }
     },
     {
@@ -116,8 +134,9 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-04T01:03:27.711Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "factualSummary": {
         "language": "en",
@@ -134,7 +153,21 @@
         "evidence": []
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-12-04T01:16:13.171Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "445887a6925e91f8ca340de312f7f2d0830791c59bfd32679c73ef87feca3d25",
+        "count": 1,
+        "lastAttemptAt": "2026-12-04T01:03:27.711Z",
+        "auditFindings": [],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -257,7 +290,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -307,7 +341,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -357,7 +392,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -407,7 +443,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -773,7 +810,7 @@
         "reader": "cnfin-body",
         "sha256": "e9ad7d6a0297e41a2324393fa8e662a161a58c0d4681aa18aae0db77c917f036",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261204/4504395_1.html",
-        "checkedAt": "2026-12-04T01:03:27.711Z"
+        "checkedAt": "2026-12-04T01:16:13.171Z"
       },
       "id": "849d303ebb8f742ee0e1",
       "verificationStatus": "verified",
@@ -873,7 +910,7 @@
         "reader": "cnfin-body",
         "sha256": "756fa69882ac1051ce843f6d922d988f742cad3ba4fa03208f88da653a772002",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261204/4504390_1.html",
-        "checkedAt": "2026-12-04T01:03:27.711Z"
+        "checkedAt": "2026-12-04T01:16:13.171Z"
       },
       "id": "a22d11c7ab3de57ff70d",
       "verificationStatus": "verified",
@@ -2465,7 +2502,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5304,7 +5342,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -5342,7 +5381,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -6695,7 +6735,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -7118,7 +7159,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -7430,7 +7472,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -8596,57 +8639,83 @@
       "itemCount": 15
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 13
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "cb8f402a931221b16825",
+      "selectedPublishedAt": "2026-12-04T00:16:13.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
-      "status": "ok",
-      "itemCount": 38,
-      "originalSummaries": 38,
-      "attempted": 0,
+      "status": "error",
+      "itemCount": 0,
+      "originalSummaries": 0,
+      "attempted": 2,
       "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "requests": 8,
+      "rejectionReasons": {
+        "paired-evidence": 1,
+        "summary-audit": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
+        "evidence": 1,
+        "analysis": 1,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "facts": 1,
+        "audit": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 71,
-      "attempted": 0,
+      "attempted": 2,
       "succeeded": 0,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 71,
-      "successRate": null
+      "rejected": 2,
+      "skipped": 69,
+      "successRate": 0
     },
     "analysis": {
-      "eligible": 87,
-      "attempted": 0,
+      "eligible": 70,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 87,
-      "successRate": null
+      "skipped": 68,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
