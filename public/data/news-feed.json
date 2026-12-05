@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-05T20:27:02.171Z",
+  "attemptedAt": "2026-12-05T20:27:45.519Z",
   "lastSuccessfulAt": "2026-12-05T20:27:02.171Z",
   "nextExpectedAt": "2026-12-06T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-05T20:27:02.171Z",
   "status": "delayed",
   "latest": [
     {
@@ -52,21 +54,48 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Greece tax site temporarily taken offline over cyber-attack",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-05T20:16:36.000Z",
         "sourceHash": "5fdb99538bf38c4378af981bbc852202328de0c3c7051bdbf5c91877ff23872e",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-05T20:27:02.171Z",
-        "title": "Greece tax site temporarily taken offline over cyber-attack",
-        "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-05T20:27:45.519Z",
+        "title": "希腊税务网站因网络攻击暂时下线",
+        "summary": "希腊税务网站因一次针对政府系统的网络攻击被迫暂时关闭，希腊当局正调查此攻击的范围和来源。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "希腊税务网站因网络攻击被暂时下线。",
+            "quote": "Greece tax site temporarily taken offline over cyber-attack"
+          },
+          {
+            "text": "希腊当局正在调查该攻击的范围和来源，攻击目标为政府系统。",
+            "quote": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-05T20:27:45.519Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "5fdb99538bf38c4378af981bbc852202328de0c3c7051bdbf5c91877ff23872e",
+        "count": 1,
+        "lastAttemptAt": "2026-12-05T20:27:02.171Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "marketSignals"
+          ]
+        }
       }
     },
     {
@@ -116,21 +145,48 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "US military executes Fort Hood attacker by firing squad",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-05T20:08:19.000Z",
         "sourceHash": "a64f37de2ae8ebecf6e541badeb9c23ceb6a5beb7d41aa2c5029c1f64577abb5",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-05T20:27:02.171Z",
-        "title": "US military executes Fort Hood attacker by firing squad",
-        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-05T20:27:45.519Z",
+        "title": "美军以射击队方式处决福特胡德袭击者",
+        "summary": "美国军方近日对福特胡德基地的袭击者实施射击队处决，这是自1961年以来美军首次执行此类死刑。该执行案经历了多年法律争议后才得以实施。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "美国军方以射击队方式处决了福特胡德袭击者。",
+            "quote": "US military executes Fort Hood attacker by firing squad"
+          },
+          {
+            "text": "这是自1961年以来美军首次进行的射击队处决，且该案曾历经多年法律争议。",
+            "quote": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-05T20:27:45.519Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "a64f37de2ae8ebecf6e541badeb9c23ceb6a5beb7d41aa2c5029c1f64577abb5",
+        "count": 1,
+        "lastAttemptAt": "2026-12-05T20:27:02.171Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[0].score"
+          ]
+        }
       }
     },
     {
@@ -231,7 +287,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -1061,7 +1118,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1164,7 +1222,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -1352,7 +1411,7 @@
         "reader": "cnfin-body",
         "sha256": "06a45914285f87cef7fb88948d6ad49778421f401f79da66e9f5ba8970f541a2",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261205/4505085_1.html",
-        "checkedAt": "2026-12-05T20:27:02.171Z"
+        "checkedAt": "2026-12-05T20:27:45.519Z"
       },
       "id": "679539a06bd7deb9c517",
       "verificationStatus": "verified",
@@ -1726,7 +1785,7 @@
         "reader": "cnfin-body",
         "sha256": "e9036107df2fb1903d3f9883b14308ce79aeaa6be02efd27afa0178146242a13",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261205/4505070_1.html",
-        "checkedAt": "2026-12-05T20:27:02.171Z"
+        "checkedAt": "2026-12-05T20:27:45.519Z"
       },
       "id": "62b2bbd811c5cb3482e2",
       "verificationStatus": "verified",
@@ -4546,7 +4605,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -6418,7 +6478,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -7992,7 +8053,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8042,7 +8104,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8092,7 +8155,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     }
   ],
   "sourceHealth": [
@@ -8176,57 +8240,80 @@
       "itemCount": 15
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 15
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "aa0ee51bf5db3c68daab",
+      "selectedPublishedAt": "2026-12-05T20:16:36.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 12,
-      "originalSummaries": 12,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "numbers": 1,
+        "impact-assessment": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 55,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 55,
-      "successRate": null
+      "skipped": 53,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 77,
-      "attempted": 0,
+      "eligible": 61,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 77,
-      "successRate": null
+      "skipped": 59,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
