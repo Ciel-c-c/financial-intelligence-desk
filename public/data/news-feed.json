@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-05T07:41:02.521Z",
+  "attemptedAt": "2026-12-05T07:41:36.368Z",
   "lastSuccessfulAt": "2026-12-05T07:41:02.521Z",
   "nextExpectedAt": "2026-12-05T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-05T07:41:02.521Z",
   "status": "delayed",
   "latest": [
     {
@@ -54,7 +56,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -113,21 +116,48 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-05T02:34:15.000Z",
         "sourceHash": "8652b97c849b32fa3ceeb8abc35b8c66338a2502fb10e1cfed17d934409be813",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-05T07:41:02.521Z",
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-05T07:41:36.368Z",
+        "title": "特朗普为英伟达CEO黄仁勋辩护，称芯片是最强武器",
+        "summary": "美国总统特朗普在英伟达CEO黄仁勋接受国会质询后发表声明，称芯片是“世界上最强大的武器”，并表示必须保护黄仁勋。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "特朗普在英伟达CEO黄仁勋接受国会质询后为其辩护。",
+            "quote": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
+          },
+          {
+            "text": "特朗普称芯片是“世界上最强大的武器”，并表示黄仁勋必须受到保护。",
+            "quote": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-05T07:41:36.368Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "8652b97c849b32fa3ceeb8abc35b8c66338a2502fb10e1cfed17d934409be813",
+        "count": 1,
+        "lastAttemptAt": "2026-12-05T07:41:02.521Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "marketSignals"
+          ]
+        }
       }
     },
     {
@@ -183,21 +213,46 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "The biggest revelations of Jensen Huang's week in Washington",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-05T02:08:26.000Z",
         "sourceHash": "94af8eca1e58d85067116c5b9db7750d8ea48bb29f388de4085be698862cd27b",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-05T07:41:02.521Z",
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-05T07:41:36.368Z",
+        "title": "黄仁勋在华盛顿一周的最大披露",
+        "summary": "本周，英伟达首席执行官黄仁勋在华盛顿接受了多场公开和私下的听证会，期间被立法者长时间询问。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "本报道概括了黄仁勋在华盛顿一周的最大披露。",
+            "quote": "The biggest revelations of Jensen Huang's week in Washington"
+          },
+          {
+            "text": "英伟达老板在公开和私下的听证会上被立法者长时间提问。",
+            "quote": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-05T07:41:36.368Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "94af8eca1e58d85067116c5b9db7750d8ea48bb29f388de4085be698862cd27b",
+        "count": 1,
+        "lastAttemptAt": "2026-12-05T07:41:02.521Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "unsupported-attribution",
+          "fields": []
+        }
       }
     },
     {
@@ -482,7 +537,7 @@
         "reader": "cnfin-body",
         "sha256": "200eedbb8ac6da35a6e8dc3b626ef6c391f092295cc10055258604b9dcb51faa",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261205/4504974_1.html",
-        "checkedAt": "2026-12-05T07:41:02.521Z"
+        "checkedAt": "2026-12-05T07:41:36.368Z"
       },
       "id": "508112c146dc1733d952",
       "verificationStatus": "verified",
@@ -690,7 +745,7 @@
         "reader": "cnfin-body",
         "sha256": "3ae3413b287be70cbbc3ca675aadc69deaec974fcc935f8d9dcd553a499445af",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261205/4504959_1.html",
-        "checkedAt": "2026-12-05T07:41:02.521Z"
+        "checkedAt": "2026-12-05T07:41:36.368Z"
       },
       "id": "ea2637222c945aab643d",
       "verificationStatus": "verified",
@@ -907,7 +962,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -1631,7 +1687,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -1681,7 +1738,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -1731,7 +1789,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -1781,7 +1840,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un-zh",
@@ -2430,7 +2490,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -3675,7 +3736,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -3789,7 +3851,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -3841,7 +3904,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -7191,7 +7255,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -10422,57 +10487,80 @@
       "itemCount": 15
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 20
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "49abdce10b55660a9947",
+      "selectedPublishedAt": "2026-12-05T02:34:15.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 38,
-      "originalSummaries": 38,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "numbers": 1,
+        "unsupported-attribution": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 73,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 73,
-      "successRate": null
+      "skipped": 71,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 99,
-      "attempted": 0,
+      "eligible": 78,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 99,
-      "successRate": null
+      "skipped": 76,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
