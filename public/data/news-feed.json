@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-06T07:27:37.109Z",
+  "attemptedAt": "2026-12-06T07:28:10.752Z",
   "lastSuccessfulAt": "2026-12-06T07:27:37.109Z",
   "nextExpectedAt": "2026-12-06T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-06T07:27:37.109Z",
   "status": "delayed",
   "latest": [
     {
@@ -21,7 +23,7 @@
         "reader": "cnfin-body",
         "sha256": "ab42f5c7127e821f809a6ecbb8d06f5b42372ad41d22f0e1fd52e880459d43ff",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261206/4505174_1.html",
-        "checkedAt": "2026-12-06T07:27:37.109Z"
+        "checkedAt": "2026-12-06T07:28:10.752Z"
       },
       "id": "530d60d032099cc4eaa1",
       "verificationStatus": "cross-checked",
@@ -53,6 +55,19 @@
         "firstSeenAt": "2026-12-06T07:27:37.109Z",
         "summaryAttempt": 0,
         "summaryAttemptVersion": "chinese-first-v2"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "ab42f5c7127e821f809a6ecbb8d06f5b42372ad41d22f0e1fd52e880459d43ff",
+        "count": 1,
+        "lastAttemptAt": "2026-12-06T07:28:10.752Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[1].path"
+          ]
+        }
       }
     },
     {
@@ -71,7 +86,7 @@
         "reader": "cnfin-body",
         "sha256": "6d724763aca4975c5cad67ed9a1180d906c836c1f39dd71923679ce819336609",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261206/4505173_1.html",
-        "checkedAt": "2026-12-06T07:27:37.109Z"
+        "checkedAt": "2026-12-06T07:28:10.752Z"
       },
       "id": "ba08da68c11214e2f02a",
       "verificationStatus": "verified",
@@ -80,23 +95,289 @@
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
-      "eventTypes": [],
-      "impactChannels": [],
+      "analysisLevels": [
+        "宏观",
+        "行业"
+      ],
+      "eventTypes": [
+        "监管"
+      ],
+      "impactChannels": [
+        "供需"
+      ],
       "regions": [
-        "全球"
+        "中国"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|国务院安委办对福建泉州山西太原开|2026-12-06",
-      "detailStatus": "brief",
-      "facts": [],
+      "detailStatus": "so-what",
+      "facts": [
+        "国务院安委会办公室约谈了福建泉州和山西太原的主要负责人。",
+        "应急管理部、住房城乡建设部、国家消防救援局等部门参加了约谈。",
+        "约谈指出今年全国安全生产总体稳定，但两地发生重大火灾导致重大人员伤亡，防控形势严峻。",
+        "约谈要求两地提高政治站位，落实安全责任，防止重特大事故。",
+        "强调要严格落实“党政同责、一岗双责、齐抓共管、失职追责”和“三管三必须”。"
+      ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若地方落实约谈要求，火灾风险将有望下降",
+        "若监管协同不到位，可能出现隐患未及时整改的情况"
+      ],
       "queue": {
         "firstSeenAt": "2026-12-06T07:27:37.109Z",
         "summaryAttempt": 0,
         "summaryAttemptVersion": "chinese-first-v2"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "6d724763aca4975c5cad67ed9a1180d906c836c1f39dd71923679ce819336609",
+        "count": 1,
+        "lastAttemptAt": "2026-12-06T07:28:10.752Z"
+      },
+      "summaryZh": "国务院安全生产委员会办公室对近期福建泉州、山西太原发生的重大火灾事故进行约谈，要求两地提升政治站位、落实安全责任、强化监管协同，重点排查动火作业等高风险环节，以防止重特大事故再次发生。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "国务院安委会办公室约谈了福建泉州和山西太原的主要负责人。",
+              "evidence": "新华财经北京12月6日电 记者6日从应急管理部获悉，近日，国务院安委会办公室对近期发生重大火灾事故的福建省泉州市、山西省太原市人民政府主要负责人进行约谈。"
+            },
+            {
+              "text": "应急管理部、住房城乡建设部、国家消防救援局等部门参加了约谈。",
+              "evidence": "应急管理部、住房城乡建设部、国家消防救援局等有关部门参加约谈。"
+            },
+            {
+              "text": "约谈指出今年全国安全生产总体稳定，但两地发生重大火灾导致重大人员伤亡，防控形势严峻。",
+              "evidence": "约谈指出，今年以来，全国安全生产形势总体稳定，但福建泉州、山西太原两地先后发生重大火灾事故，造成重大人员伤亡，火灾防控形势严峻复杂。"
+            },
+            {
+              "text": "约谈要求两地提高政治站位，落实安全责任，防止重特大事故。",
+              "evidence": "约谈要求，两地要提高政治站位、树牢安全发展理念，坚持统筹发展和安全，狠抓各项措施落实，压实安全责任，坚决防范遏制重特大事故发生。"
+            },
+            {
+              "text": "强调要严格落实“党政同责、一岗双责、齐抓共管、失职追责”和“三管三必须”。",
+              "evidence": "要严格落实“党政同责、一岗双责、齐抓共管、失职追责”和“三管三必须”要求，厘清部门监管职责，形成权责清晰、协同联动的监管格局。"
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 2,
+            "audience": "firms",
+            "region": "福建、山西",
+            "triggerEvidence": "约谈要求，两地要提高政治站位、树牢安全发展理念，坚持统筹发展和安全，狠抓各项措施落实，压实安全责任，坚决防范遏制重特大事故发生。",
+            "path": [
+              "重大火灾事故",
+              "国务院约谈",
+              "下达安全责任指示",
+              "企业安全整改",
+              "成本上升"
+            ],
+            "invalidation": "若企业已具备完整安全体系且未发现新隐患"
+          }
+        ],
+        "evidenceScope": "full-body",
+        "marketSignals": [
+          {
+            "asset": "建筑施工企业",
+            "direction": "下行",
+            "reason": "安全监管加强导致项目成本上升",
+            "condition": "地方落实约谈要求并开展专项整治",
+            "invalidation": "若监管执行力度不足，成本压力不显著",
+            "timeframe": "中期"
+          },
+          {
+            "asset": "火灾保险",
+            "direction": "上行",
+            "reason": "风险认知提升促使保险需求增加",
+            "condition": "火灾隐患排查结果显示风险仍高",
+            "invalidation": "若事故频率显著下降，需求增速放缓",
+            "timeframe": "短期"
+          }
+        ],
+        "sourceBodyHash": "6d724763aca4975c5cad67ed9a1180d906c836c1f39dd71923679ce819336609",
+        "originalTitle": "国务院安委办对福建泉州、山西太原开展安全生产约谈",
+        "reviewedAt": "2026-12-06T07:28:10.752Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "ba08da68c11214e2f02a",
+          "title": "国务院安委办对福建泉州、山西太原开展安全生产约谈",
+          "summary": "国务院安全生产委员会办公室对近期福建泉州、山西太原发生的重大火灾事故进行约谈，要求两地提升政治站位、落实安全责任、强化监管协同，重点排查动火作业等高风险环节，以防止重特大事故再次发生。",
+          "excerpt": "约谈指出，今年以来，全国安全生产形势总体稳定，但福建泉州、山西太原两地先后发生重大火灾事故，造成重大人员伤亡，火灾防控形势严峻复杂。要求两地提高政治站位、树牢安全发展理念，压实安全责任，严格落实党政同责等要求。",
+          "sourceName": "新华财经",
+          "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261206/4505173_1.html",
+          "publishedAt": "2026-12-06T06:47:11.000Z",
+          "region": "A股",
+          "topic": "安全生产",
+          "termIds": [],
+          "facts": [
+            "国务院安委会办公室约谈了福建泉州和山西太原的主要负责人。",
+            "应急管理部、住房城乡建设部、国家消防救援局等部门参加了约谈。",
+            "约谈指出今年全国安全生产总体稳定，但两地发生重大火灾导致重大人员伤亡，防控形势严峻。",
+            "约谈要求两地提高政治站位，落实安全责任，防止重特大事故。",
+            "强调要严格落实“党政同责、一岗双责、齐抓共管、失职追责”和“三管三必须”。"
+          ],
+          "consensus": [
+            "强化地方政府安全生产责任",
+            "落实党政同责、一岗双责的监管机制",
+            "聚焦高风险行业开展专项排查"
+          ],
+          "inference": [
+            "若地方落实约谈要求，火灾风险将有望下降",
+            "若监管协同不到位，可能出现隐患未及时整改的情况"
+          ],
+          "risks": [
+            "地方政府未能真正压实安全责任",
+            "监管部门协同不畅导致责任划分模糊",
+            "企业对安全投入成本抵触，整改不到位"
+          ],
+          "causalChain": [
+            {
+              "title": "重大火灾事故发生",
+              "explanation": "福建泉州、山西太原先后出现重大火灾，导致人员伤亡",
+              "condition": "事故已发生"
+            },
+            {
+              "title": "国务院安委办约谈地方负责人",
+              "explanation": "中央部门对两地主要负责人进行约谈，传达安全生产要求",
+              "condition": "事故后中央部门介入"
+            },
+            {
+              "title": "下达严格监管与责任落实指示",
+              "explanation": "要求落实党政同责、一岗双责、齐抓共管等制度，明确部门职责",
+              "condition": "约谈后发布指示"
+            },
+            {
+              "title": "地方开展专项排查整治",
+              "explanation": "聚焦动火作业、多业态混合场所、劳动密集型企业等重点领域",
+              "condition": "指示落实到具体行动"
+            },
+            {
+              "title": "火灾风险降低，社会安全提升",
+              "explanation": "通过排查整改和监管协同，减少重大事故发生概率",
+              "condition": "专项整治取得实效"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "给房子装防盗门",
+            "explanation": "像给房子装防盗门一样，安全生产的监管措施是防止‘入侵’（事故）的硬件设施，只有门装好、钥匙管理到位，才能真正降低被盗风险。但如果门锁本身质量不好或使用者不使用，防护效果仍然有限。"
+          },
+          "why": {
+            "cause": "近期重大火灾暴露出地方安全生产监管薄弱",
+            "mechanisms": [
+              "地方政府安全责任不明确",
+              "监管部门协同不足",
+              "企业安全投入不足"
+            ],
+            "result": "导致重大人员伤亡和社会不稳定风险上升"
+          },
+          "focus": [
+            "地方政府安全责任落实",
+            "监管部门协同机制",
+            "企业安全投入"
+          ],
+          "marketBet": [
+            "监管加强后，建筑施工类企业安全成本可能上升",
+            "保险公司对火灾险费率可能出现上调趋势",
+            "地方财政对安全生产专项资金需求将增加"
+          ],
+          "expectationGap": "源文未提供市场对安全监管力度的先前预期，故无法比较实际与预期的差异。",
+          "counterView": "若地方政府在执行约谈要求时出现形式主义，实际风险可能仍保持高位。",
+          "personalImpact": [
+            {
+              "label": "企业经营",
+              "impact": "企业需加大安全设施和培训投入，短期成本上升",
+              "why": "约谈要求严格落实安全责任，企业必须整改隐患",
+              "invalidation": "若企业已有完善安全体系且未发现新隐患，则额外投入需求不显著",
+              "condition": "若企业已有完善安全体系且未发现新隐患，则额外投入需求不显著"
+            }
+          ],
+          "surface": "国务院安委办对福建泉州、山西太原开展安全生产约谈",
+          "next": [
+            "重大火灾事故发生",
+            "国务院安委办约谈地方负责人",
+            "下达严格监管与责任落实指示",
+            "地方开展专项排查整治",
+            "火灾风险降低，社会安全提升"
+          ],
+          "condition": [
+            "事故已发生",
+            "事故后中央部门介入",
+            "约谈后发布指示",
+            "指示落实到具体行动",
+            "专项整治取得实效"
+          ]
+        },
+        "watchItems": [
+          "两地消防部门公布的隐患排查整改进度",
+          "地方政府对“一岗双责”落实情况的检查报告",
+          "后续是否出现新的重大火灾事故"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "6d724763aca4975c5cad67ed9a1180d906c836c1f39dd71923679ce819336609",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-06T07:28:10.752Z",
+        "state": "approved"
       }
     },
     {
@@ -148,7 +429,35 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-06T07:28:10.752Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+        "sourceUrl": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+        "publishedAt": "2026-12-06T06:00:01.000Z",
+        "sourceHash": "9607032ea181a61774b252360ddf45cd1d0d2cb79a994855bb5139e0b2b80208",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-06T07:28:10.752Z",
+        "title": "AI 正在改变工程师的繁重工作，或有助于缓解技能短缺",
+        "summary": "人工智能正被用于替代工程领域的重复性任务，同时无人机和数字孪生等技术的广泛应用正推动整个工程职业的转型。这些技术的普及可能对缓解当前的工程人才短缺产生积极影响。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "人工智能正在改变工程师的繁重工作，并被探讨是否能帮助解决技能短缺问题。",
+            "quote": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?"
+          },
+          {
+            "text": "AI、无人机和数字孪生等技术的日益使用正在改变工程行业的工作方式。",
+            "quote": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       }
     },
     {
@@ -198,7 +507,39 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-06T07:28:10.752Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+        "sourceUrl": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+        "publishedAt": "2026-12-06T06:00:01.000Z",
+        "sourceHash": "ecdbd52d954f8d8b44e97d30b742836da5777709a11bd8158a2cfa36bd21f26e",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-06T07:28:10.752Z",
+        "title": "药企至试管婴儿诊所，网络攻击威胁患者敏感数据",
+        "summary": "今年医疗行业的网络攻击案例不断增加，显示出患者敏感记录容易被黑客获取，即使医院业务仍在正常运行。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "网络攻击已波及从药企到试管婴儿诊所的医疗机构。",
+            "quote": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk"
+          },
+          {
+            "text": "今年医疗行业的网络泄露案例数量在增长，凸显患者敏感记录被黑客获取的频率。",
+            "quote": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’"
+          },
+          {
+            "text": "即使医疗机构的运营保持正常，患者的敏感记录仍可能落入黑客之手。",
+            "quote": "sensitive patient records can end up in hackers’ hands, even when operations keep running."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       }
     },
     {
@@ -1142,7 +1483,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -1960,7 +2302,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4732,7 +5075,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -6014,57 +6358,79 @@
       "itemCount": 15
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 8
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "530d60d032099cc4eaa1",
+      "selectedPublishedAt": "2026-12-06T06:32:20.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 10,
-      "originalSummaries": 10,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "impact-assessment": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 30,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 30,
-      "successRate": null
+      "skipped": 28,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 48,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 33,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 48,
-      "successRate": null
+      "skipped": 31,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
