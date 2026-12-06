@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-06T20:28:20.824Z",
+  "attemptedAt": "2026-12-06T20:28:55.383Z",
   "lastSuccessfulAt": "2026-12-06T20:28:20.824Z",
   "nextExpectedAt": "2026-12-07T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-06T20:28:20.824Z",
   "status": "delayed",
   "latest": [
     {
@@ -53,7 +55,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -68,25 +71,36 @@
       "fetchedAt": "2026-12-06T20:28:20.824Z",
       "id": "3333d4b2cb08429c2d40",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
-      "eventTypes": [],
+      "analysisLevels": [
+        "宏观",
+        "行业"
+      ],
+      "eventTypes": [
+        "监管"
+      ],
       "impactChannels": [],
       "regions": [
+        "美国",
         "全球"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|noevidencehuangn|2026-12-06",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said."
+        "检察官托德·布兰奇表示，目前没有证据表明英伟达犯有罪行。",
+        "检方正在对英伟达进行调查。",
+        "截至目前，英伟达一直是守法的企业公民。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若调查发现违规，可能导致监管处罚或业务限制。",
+        "若调查最终确认无违规，市场情绪可能回稳，股价波动减弱。"
+      ],
       "article": {
         "status": "summary",
         "text": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says\nProsecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
@@ -98,11 +112,219 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-06T20:28:20.824Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-12-06T20:28:55.383Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "05d0739c70cb793df5ad23273777a6d68eccb0ed4566132f6cc4bc660cfdf499",
+        "count": 1,
+        "lastAttemptAt": "2026-12-06T20:28:20.824Z"
+      },
+      "titleZh": "检方调查英伟达，暂无证据表明其犯罪",
+      "summaryZh": "美国检察官托德·布兰奇表示，目前没有证据显示英伟达犯有罪行，但检方仍在对该公司进行调查。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "检察官托德·布兰奇表示，目前没有证据表明英伟达犯有罪行。",
+              "evidence": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
+            },
+            {
+              "text": "检方正在对英伟达进行调查。",
+              "evidence": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said."
+            },
+            {
+              "text": "截至目前，英伟达一直是守法的企业公民。",
+              "evidence": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said."
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "美国",
+            "triggerEvidence": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+            "path": [
+              "检方调查",
+              "潜在法律风险",
+              "投资者情绪"
+            ],
+            "invalidation": "若调查确认无违规行为"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "05d0739c70cb793df5ad23273777a6d68eccb0ed4566132f6cc4bc660cfdf499",
+        "originalTitle": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+        "reviewedAt": "2026-12-06T20:28:20.824Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "3333d4b2cb08429c2d40",
+          "title": "检方调查英伟达，暂无证据表明其犯罪",
+          "summary": "美国检察官托德·布兰奇表示，目前没有证据显示英伟达犯有罪行，但检方仍在对该公司进行调查。",
+          "excerpt": "检方正在对英伟达进行调查，但截至目前英伟达一直是守法的企业公民。",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+          "publishedAt": "2026-12-06T20:23:06.000Z",
+          "region": "美股",
+          "topic": "企业法律风险",
+          "termIds": [],
+          "facts": [
+            "检察官托德·布兰奇表示，目前没有证据表明英伟达犯有罪行。",
+            "检方正在对英伟达进行调查。",
+            "截至目前，英伟达一直是守法的企业公民。"
+          ],
+          "consensus": [
+            "暂无明确共识"
+          ],
+          "inference": [
+            "若调查发现违规，可能导致监管处罚或业务限制。",
+            "若调查最终确认无违规，市场情绪可能回稳，股价波动减弱。"
+          ],
+          "risks": [
+            "调查结果不利导致潜在罚款或制裁。",
+            "声誉受损可能影响合作伙伴关系。",
+            "市场对英伟达的投资者情绪波动，导致股价不确定性上升。"
+          ],
+          "causalChain": [
+            {
+              "title": "检方启动对英伟达的调查",
+              "explanation": "检方依据初步线索或举报，对公司进行法律审查。",
+              "condition": "检方收到足够的初步信息"
+            },
+            {
+              "title": "调查过程持续进行",
+              "explanation": "调查包括文件审查、访谈及可能的现场检查。",
+              "condition": "调查未发现决定性证据"
+            },
+            {
+              "title": "潜在法律后果形成",
+              "explanation": "若调查发现违规，可能导致罚款、业务限制或其他制裁。",
+              "condition": "调查确认存在违规行为"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "邻居家被警察调查噪音，未确认前大家保持距离",
+            "explanation": "在噪音调查未有结论前，邻居们会谨慎交往；同理，市场在英伟达调查未有定论前也会保持观望。该类比不适用于已确认违规的情形。"
+          },
+          "why": {
+            "cause": "检方对英伟达展开调查",
+            "mechanisms": [
+              "法律审查可能导致潜在罚款",
+              "声誉风险影响合作伙伴信任",
+              "投资者情绪受不确定性影响"
+            ],
+            "result": "市场对英伟达的预期出现不确定性，导致股价波动和投资者观望"
+          },
+          "focus": [
+            "法律风险",
+            "公司声誉",
+            "投资者情绪"
+          ],
+          "marketBet": [
+            "若调查确认违规，股价可能出现下行压力",
+            "若调查结束无证据，股价可能回稳或上行"
+          ],
+          "expectationGap": "源材料未提供市场对调查结果的具体预期，因而无法比较实际与先前预期的差异。",
+          "counterView": "也有可能调查最终证明英伟达完全合规，影响有限，市场情绪快速恢复。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "投资者可能保持观望或短期减持英伟达股票",
+              "why": "调查不确定性提升了投资风险感知",
+              "invalidation": "若调查确认无违规行为，观望情绪将消退",
+              "condition": "若调查确认无违规行为，观望情绪将消退"
+            }
+          ],
+          "surface": "检方调查英伟达，暂无证据表明其犯罪",
+          "next": [
+            "检方启动对英伟达的调查",
+            "调查过程持续进行",
+            "潜在法律后果形成"
+          ],
+          "condition": [
+            "检方收到足够的初步信息",
+            "调查未发现决定性证据",
+            "调查确认存在违规行为"
+          ]
+        },
+        "watchItems": [
+          "检方发布的调查进展公告",
+          "英伟达官方对调查的公开声明",
+          "监管部门对调查结果的后续行动"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "05d0739c70cb793df5ad23273777a6d68eccb0ed4566132f6cc4bc660cfdf499",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-06T20:28:55.383Z",
+        "state": "approved"
       }
     },
     {
@@ -148,8 +370,9 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-06T20:28:20.824Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "factualSummary": {
         "language": "en",
@@ -166,7 +389,21 @@
         "evidence": []
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-06T20:28:55.383Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "559c0857580eef95f44df536f65cc983926d0509bb6f8f097044cb01ce94ca76",
+        "count": 1,
+        "lastAttemptAt": "2026-12-06T20:28:20.824Z",
+        "auditFindings": [],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -659,7 +896,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -761,7 +999,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -895,7 +1134,7 @@
         "reader": "cnfin-body",
         "sha256": "ab42f5c7127e821f809a6ecbb8d06f5b42372ad41d22f0e1fd52e880459d43ff",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261206/4505175_1.html",
-        "checkedAt": "2026-12-06T20:28:20.824Z"
+        "checkedAt": "2026-12-06T20:28:55.383Z"
       },
       "id": "277a99d890a50390f214",
       "verificationStatus": "cross-checked",
@@ -945,7 +1184,7 @@
         "reader": "cnfin-body",
         "sha256": "ab42f5c7127e821f809a6ecbb8d06f5b42372ad41d22f0e1fd52e880459d43ff",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261206/4505174_1.html",
-        "checkedAt": "2026-12-06T07:28:10.752Z"
+        "checkedAt": "2026-12-06T20:28:55.383Z"
       },
       "id": "530d60d032099cc4eaa1",
       "verificationStatus": "cross-checked",
@@ -1299,7 +1538,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -4384,7 +4624,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -4644,7 +4885,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -4694,7 +4936,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -4744,7 +4987,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnfin",
@@ -6930,57 +7174,82 @@
       "itemCount": 15
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 11
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "3333d4b2cb08429c2d40",
+      "selectedPublishedAt": "2026-12-06T20:23:06.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
-      "status": "ok",
-      "itemCount": 19,
-      "originalSummaries": 19,
-      "attempted": 0,
+      "status": "error",
+      "itemCount": 0,
+      "originalSummaries": 0,
+      "attempted": 2,
       "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "requests": 10,
+      "rejectionReasons": {
+        "summary-audit": 1,
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 2,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "audit": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 37,
-      "attempted": 0,
+      "attempted": 2,
       "succeeded": 0,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 37,
-      "successRate": null
+      "rejected": 2,
+      "skipped": 35,
+      "successRate": 0
     },
     "analysis": {
-      "eligible": 55,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 40,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 55,
-      "successRate": null
+      "skipped": 38,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
