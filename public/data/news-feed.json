@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-07T08:03:17.786Z",
+  "attemptedAt": "2026-12-07T08:04:02.093Z",
   "lastSuccessfulAt": "2026-12-07T08:03:17.786Z",
   "nextExpectedAt": "2026-12-07T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-07T08:03:17.786Z",
   "status": "delayed",
   "latest": [
     {
@@ -41,7 +43,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -79,7 +82,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -130,8 +134,9 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-07T08:03:17.786Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "factualSummary": {
         "language": "en",
@@ -148,7 +153,22 @@
         "evidence": []
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-07T08:04:02.093Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "040d78d26c52bd3608844d19329166ba6f7a95cda809ab2fa9a3a45addf85613",
+        "count": 1,
+        "lastAttemptAt": "2026-12-07T08:03:17.786Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "marketSignals"
+          ]
+        }
       }
     },
     {
@@ -187,7 +207,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -225,7 +246,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -263,7 +285,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -318,21 +341,48 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "New 23-hour-a-day Wall Street trading kicks off in Asia",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-07T04:25:00.000Z",
         "sourceHash": "c18d7f529bb33eeb15b406ad7cb9eb2a52d5ce020dda39396140965090f3973b",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-07T08:03:17.786Z",
-        "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-        "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-07T08:04:02.093Z",
+        "title": "亚洲开启每日23小时华尔街交易",
+        "summary": "美国股市交易时间已延伸至每日23小时，亚洲主要金融中心的投资者现在可以在本地工作时间内更便捷地买卖美国股票。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "每日23小时的华尔街交易已在亚洲启动。",
+            "quote": "New 23-hour-a-day Wall Street trading kicks off in Asia"
+          },
+          {
+            "text": "亚洲主要金融中心的投资者现在能够在本地工作时间内更容易地交易美国股票。",
+            "quote": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-07T08:04:02.093Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "c18d7f529bb33eeb15b406ad7cb9eb2a52d5ce020dda39396140965090f3973b",
+        "count": 1,
+        "lastAttemptAt": "2026-12-07T08:03:17.786Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "soWhat.analogy"
+          ]
+        }
       }
     },
     {
@@ -493,7 +543,7 @@
         "reader": "cnfin-body",
         "sha256": "e5879eb9917b19bbde7d819c6bfae0ea11f0f4cadf87a2ffb8a719d4977e460f",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261207/4505569_1.html",
-        "checkedAt": "2026-12-07T08:03:17.786Z"
+        "checkedAt": "2026-12-07T08:04:02.093Z"
       },
       "id": "ae7b9908b4ad59be2d9a",
       "verificationStatus": "verified",
@@ -721,7 +771,7 @@
         "reader": "cnfin-body",
         "sha256": "8e8112a410570b49592d8d7699e3809d78c7c00616d627834f28b44835a2b454",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261207/4505550_1.html",
-        "checkedAt": "2026-12-07T08:03:17.786Z"
+        "checkedAt": "2026-12-07T08:04:02.093Z"
       },
       "id": "bdaba5b74f8b480defa9",
       "verificationStatus": "verified",
@@ -1394,7 +1444,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2107,7 +2158,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2552,7 +2604,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -3509,7 +3562,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -6823,7 +6877,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -7083,7 +7138,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7133,7 +7189,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7183,7 +7240,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un-zh",
@@ -7877,57 +7935,81 @@
       "itemCount": 15
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 19
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "8eba88646b2f11f99524",
+      "selectedPublishedAt": "2026-12-07T07:51:33.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 13,
-      "originalSummaries": 13,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 9,
+      "rejectionReasons": {
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "numbers": 2
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 45,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 45,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 43,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 62,
-      "attempted": 0,
+      "eligible": 45,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 62,
-      "successRate": null
+      "skipped": 43,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
