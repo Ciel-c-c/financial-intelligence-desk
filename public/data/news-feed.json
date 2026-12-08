@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-08T01:57:08.311Z",
+  "attemptedAt": "2026-12-08T01:57:45.303Z",
   "lastSuccessfulAt": "2026-12-08T01:57:08.311Z",
   "nextExpectedAt": "2026-12-08T04:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-08T01:57:08.311Z",
   "status": "delayed",
   "latest": [
     {
@@ -41,7 +43,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -79,7 +82,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -134,21 +138,48 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Nvidia shares fall further as Huang's affair delays financial filing",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-07T21:16:30.000Z",
         "sourceHash": "ed932394d8bd07bc2c8073f5316b673d403de3b16d767a04e169077c58ce4887",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-08T01:57:08.311Z",
-        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-        "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-08T01:57:45.303Z",
+        "title": "英伟达股价进一步下跌，黄某事件导致财报提交延迟",
+        "summary": "英伟达公司股价继续下跌，原因是与黄某相关的事件导致公司财务报告提交被推迟。公司披露，因该事件发现内部财务报告控制存在重大缺陷。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "英伟达的股价进一步下跌，原因是黄某的事件导致财务报告提交被延迟。",
+            "quote": "Nvidia shares fall further as Huang's affair delays financial filing"
+          },
+          {
+            "text": "英伟达表示，因黄某的事件发现其内部财务报告控制存在重大缺陷。",
+            "quote": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-08T01:57:45.303Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "ed932394d8bd07bc2c8073f5316b673d403de3b16d767a04e169077c58ce4887",
+        "count": 1,
+        "lastAttemptAt": "2026-12-08T01:57:08.311Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "marketSignals"
+          ]
+        }
       }
     },
     {
@@ -198,8 +229,9 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-08T01:57:08.311Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "paired-evidence"
       },
       "factualSummary": {
         "language": "en",
@@ -216,7 +248,22 @@
         "evidence": []
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "paired-evidence",
+        "attemptedAt": "2026-12-08T01:57:45.303Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "5a6a59d6f0a3556a8e6d0156c02c3e53a42cfbb27ffbe3267f05222ef6f3b0da",
+        "count": 1,
+        "lastAttemptAt": "2026-12-08T01:57:08.311Z",
+        "rejection": {
+          "stage": "evidence",
+          "category": "facts",
+          "fields": [
+            "facts[1].numbers"
+          ]
+        }
       }
     },
     {
@@ -334,7 +381,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -384,7 +432,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -434,7 +483,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -484,7 +534,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -534,7 +585,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -584,7 +636,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -634,7 +687,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -684,7 +738,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -976,7 +1031,7 @@
         "reader": "cnfin-body",
         "sha256": "ddf9c2caa1eea7f06b5b6c231f2422ca7afa019a89a487ba56ab9ab456c789e8",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261208/4505899_1.html",
-        "checkedAt": "2026-12-08T01:57:08.311Z"
+        "checkedAt": "2026-12-08T01:57:45.303Z"
       },
       "id": "3a79c0ecbc5faae8861d",
       "verificationStatus": "verified",
@@ -1020,7 +1075,7 @@
         "reader": "cnfin-body",
         "sha256": "8b96fad048710c5e2f4db8598417a19110145f5cb1ded74d98a1146e16826cd2",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261208/4505873_1.html",
-        "checkedAt": "2026-12-08T01:57:08.311Z"
+        "checkedAt": "2026-12-08T01:57:45.303Z"
       },
       "id": "5335cc95c3c5cb84345e",
       "verificationStatus": "verified",
@@ -2083,7 +2138,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -2357,7 +2413,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -2529,7 +2586,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -3705,7 +3763,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -3746,7 +3805,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -6212,7 +6272,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -6250,7 +6311,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -6288,7 +6350,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnfin",
@@ -6440,7 +6503,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -7000,7 +7064,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -8419,7 +8484,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8469,7 +8535,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -8519,7 +8586,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -9666,57 +9734,82 @@
       "itemCount": 16
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 32
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "fb64943b75299e9e2849",
+      "selectedPublishedAt": "2026-12-07T21:16:30.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 32,
-      "originalSummaries": 32,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 7,
+      "rejectionReasons": {
+        "paired-evidence": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 1,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "numbers": 1,
+        "facts": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 64,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 64,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 62,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 89,
-      "attempted": 0,
+      "eligible": 65,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 89,
-      "successRate": null
+      "skipped": 63,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
