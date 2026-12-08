@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-08T15:28:31.253Z",
+  "attemptedAt": "2026-12-08T15:29:18.944Z",
   "lastSuccessfulAt": "2026-12-08T15:28:31.253Z",
   "nextExpectedAt": "2026-12-09T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-08T15:28:31.253Z",
   "status": "delayed",
   "latest": [
     {
@@ -56,21 +58,55 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "factualSummary": {
-        "language": "en",
+        "language": "zh",
         "originalTitle": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
         "sourceUrl": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
         "publishedAt": "2026-12-08T14:00:00.000Z",
         "sourceHash": "564885559d93ba6d889e4f1a5e3e1e69a97c38eb7e922735d6290dcff3406249",
         "evidenceScope": "summary",
         "reviewVersion": "factual-v1",
-        "checkedAt": "2026-12-08T15:28:31.253Z",
-        "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-        "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
-        "origin": "publisher-en",
-        "evidence": []
+        "checkedAt": "2026-12-08T15:29:18.944Z",
+        "title": "亚利桑那州无炼油厂，燃料依赖州际输送",
+        "summary": "亚利桑那是美国人口增长最快的州之一，交通燃料需求随之上升。该州是PADD 5唯一没有在营运炼油厂的州，所有精炼产品均通过管道从南加州、新墨西哥和德克萨斯输送进来，完全依赖州际供应。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "亚利桑那州没有任何在营运的炼油厂，燃料市场依赖州际输送。",
+            "quote": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries"
+          },
+          {
+            "text": "亚利桑那是美国人口增长最快的州之一，导致交通燃料需求增长。",
+            "quote": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation"
+          },
+          {
+            "text": "它是PADD 5唯一没有在营运炼油厂的州。",
+            "quote": "only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern"
+          },
+          {
+            "text": "该州通过管道从南加州、新墨西哥和德克萨斯接收精炼产品。",
+            "quote": "receiving refined products via pipeline from Southern California, New Mexico, and Texas."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-08T15:29:18.944Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "564885559d93ba6d889e4f1a5e3e1e69a97c38eb7e922735d6290dcff3406249",
+        "count": 1,
+        "lastAttemptAt": "2026-12-08T15:28:31.253Z",
+        "auditFindings": [],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -123,7 +159,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -175,7 +212,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -225,7 +263,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -275,7 +314,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "ecb",
@@ -314,7 +354,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -365,11 +406,14 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-08T15:28:31.253Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-12-08T15:29:18.944Z"
       }
     },
     {
@@ -692,7 +736,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -855,7 +900,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -1021,7 +1067,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1239,7 +1286,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -1277,7 +1325,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1798,7 +1847,7 @@
         "reader": "cnfin-body",
         "sha256": "2c470b02a2d2a3dec39d1755e1e1a145c9d2183a1b69eb7b7ed5e7e3c8a3ea06",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261208/4506310_1.html",
-        "checkedAt": "2026-12-08T15:28:31.253Z"
+        "checkedAt": "2026-12-08T15:29:18.944Z"
       },
       "id": "84cccc1ad308f5c85a7a",
       "verificationStatus": "verified",
@@ -1876,7 +1925,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -1966,7 +2016,7 @@
         "reader": "cnfin-body",
         "sha256": "e06fc29c048b79b1245659eb6c0107381a829860ec7a90cd3b1cc4875cfb3f84",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261208/4506301_1.html",
-        "checkedAt": "2026-12-08T15:28:31.253Z"
+        "checkedAt": "2026-12-08T15:29:18.944Z"
       },
       "id": "dddc2c3920d65cd860a0",
       "verificationStatus": "verified",
@@ -6652,7 +6702,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "eia-energy",
@@ -7148,7 +7199,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7198,7 +7250,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7248,7 +7301,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7298,7 +7352,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7348,7 +7403,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7398,7 +7454,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7448,7 +7505,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -7498,7 +7556,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -9442,7 +9501,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -9532,7 +9592,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -9786,57 +9847,82 @@
       "itemCount": 17
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 31
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "d8a7431e4fbceec423e1",
+      "selectedPublishedAt": "2026-12-08T14:00:00.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 25,
-      "originalSummaries": 25,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 10,
+      "rejectionReasons": {
+        "summary-audit": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
-      "failures": 0,
+      "error": "Provider JSON-generation failure",
+      "attempted": 2,
+      "rejected": 1,
+      "failures": 1,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
+        "evidence": 2,
+        "analysis": 1,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "audit": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 73,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 73,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 71,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 94,
-      "attempted": 0,
+      "eligible": 74,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
-      "failed": 0,
-      "skipped": 94,
-      "successRate": null
+      "rejected": 1,
+      "failed": 1,
+      "skipped": 72,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
