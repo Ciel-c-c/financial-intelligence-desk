@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-09T11:15:13.180Z",
+  "attemptedAt": "2026-12-09T11:15:53.167Z",
   "lastSuccessfulAt": "2026-12-09T11:15:13.180Z",
   "nextExpectedAt": "2026-12-09T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-09T11:15:13.180Z",
   "status": "delayed",
   "latest": [
     {
@@ -41,7 +43,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -94,8 +97,9 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-09T11:15:13.180Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "factualSummary": {
         "language": "en",
@@ -112,7 +116,22 @@
         "evidence": []
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-12-09T11:15:53.167Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "387116b01ae073af2bb80332deaeef585a8ad7e948faf7e16feb04447c3729f6",
+        "count": 1,
+        "lastAttemptAt": "2026-12-09T11:15:13.180Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[0].audience"
+          ]
+        }
       }
     },
     {
@@ -151,7 +170,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -200,7 +220,52 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-09T11:15:53.167Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+        "sourceUrl": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+        "publishedAt": "2026-12-09T11:08:17.000Z",
+        "sourceHash": "19cf32237dcec52704a50b338265bbbbad98a6e9a5cd97b4aa4eb3ba27621167",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-09T11:15:53.167Z",
+        "title": "政治不确定和预算争论导致法国债市波动回升",
+        "summary": "法国债券市场出现动荡，因政治前景不明以及预算争论加剧。债券收益率出现波动，2027年选举民调中大卫·利斯纳德的支持率上升。投资者密切关注法国的预算争论和可能的信任危机。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "法国债券市场出现动荡，因政治前景不明以及预算争论加剧。",
+            "quote": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate"
+          },
+          {
+            "text": "债券收益率出现波动，2027年选举民调中大卫·利斯纳德的支持率上升。",
+            "quote": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and"
+          },
+          {
+            "text": "投资者密切关注法国的预算争论和可能的信任危机。",
+            "quote": "polls and investors watched France’s budget fight and no-confidence risk."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "19cf32237dcec52704a50b338265bbbbad98a6e9a5cd97b4aa4eb3ba27621167",
+        "count": 1,
+        "lastAttemptAt": "2026-12-09T11:15:13.180Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[0].score"
+          ]
+        }
       }
     },
     {
@@ -337,7 +402,7 @@
         "reader": "cnfin-body",
         "sha256": "cfacce04fb254f74b67c6088875c5ca41e3d2acc815370d2116dac8b0430ab7d",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261209/4506819_1.html",
-        "checkedAt": "2026-12-09T11:15:13.180Z"
+        "checkedAt": "2026-12-09T11:15:53.167Z"
       },
       "id": "a3493a32db08fcb631fe",
       "verificationStatus": "verified",
@@ -651,7 +716,7 @@
         "reader": "cnfin-body",
         "sha256": "511fb44831fee88e9cda7fc95f4256e92c995afa7f21bfebc5b80d544691c779",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261209/4506776_1.html",
-        "checkedAt": "2026-12-09T11:15:13.180Z"
+        "checkedAt": "2026-12-09T11:15:53.167Z"
       },
       "id": "490bf94908778b82aae8",
       "verificationStatus": "verified",
@@ -2618,7 +2683,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -2668,7 +2734,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -2718,7 +2785,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -2768,7 +2836,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -2818,7 +2887,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -2870,7 +2940,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -2922,7 +2993,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -2972,7 +3044,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -3022,7 +3095,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -4025,7 +4099,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4125,7 +4200,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5815,7 +5891,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -6935,7 +7012,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnfin",
@@ -7865,7 +7943,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -8341,7 +8420,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnfin",
@@ -8423,7 +8503,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -9523,57 +9604,81 @@
       "itemCount": 17
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 25
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "70a9e2c3ceca261d70d2",
+      "selectedPublishedAt": "2026-12-09T09:49:37.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 30,
-      "originalSummaries": 30,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 10,
+      "rejectionReasons": {
+        "summary-audit": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "impact-assessment": 2
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 73,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 73,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 71,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 102,
-      "attempted": 0,
+      "eligible": 77,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 102,
-      "successRate": null
+      "skipped": 75,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
