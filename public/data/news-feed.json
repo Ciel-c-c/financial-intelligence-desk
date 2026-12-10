@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-10T02:58:08.209Z",
+  "attemptedAt": "2026-12-10T02:58:42.620Z",
   "lastSuccessfulAt": "2026-12-10T02:58:08.209Z",
   "nextExpectedAt": "2026-12-10T04:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-10T02:58:08.209Z",
   "status": "delayed",
   "latest": [
     {
@@ -47,7 +49,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "boj",
@@ -85,7 +88,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "fed",
@@ -136,7 +140,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "fed",
@@ -187,7 +192,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "ecb",
@@ -228,7 +234,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -283,7 +290,52 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-10T02:58:42.620Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+        "sourceUrl": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+        "publishedAt": "2026-12-09T23:24:09.000Z",
+        "sourceHash": "495a3f0de616d6e4c304c441d53d7bfba97d7e71af9ab465d36b60d1e49e0a4c",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-10T02:58:42.620Z",
+        "title": "众议院通过法案 禁止中国汽车进入美国市场至至少2042年",
+        "summary": "众议院通过了一项法案，禁止中国制造的车辆在美国销售，禁令至少持续到2042年。立法者称此举是出于国家安全考虑。汽车业高管表示，禁令旨在保护美国市场免受中国的不公平商业行为。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "众议院通过了一项法案，禁止中国制造的车辆在美国销售，禁令至少持续到2042年。",
+            "quote": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042"
+          },
+          {
+            "text": "立法者表示，此禁令是出于国家安全的考虑。",
+            "quote": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from"
+          },
+          {
+            "text": "汽车业高管称，该禁令旨在保护美国市场免受中国的不公平商业行为。",
+            "quote": "national security and to protect the U.S. market from unfair business practices by China."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "495a3f0de616d6e4c304c441d53d7bfba97d7e71af9ab465d36b60d1e49e0a4c",
+        "count": 1,
+        "lastAttemptAt": "2026-12-10T02:58:08.209Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "marketSignals"
+          ]
+        }
       }
     },
     {
@@ -341,7 +393,50 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-10T02:58:42.620Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+        "sourceUrl": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+        "publishedAt": "2026-12-09T22:35:23.000Z",
+        "sourceHash": "d48c2bfeceb45dc42e6b4c6ab26b44245949a0eec717f27cd01d69f806e8d763",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-10T02:58:42.620Z",
+        "title": "Rivian披露新Anthropic Claude AI集成及类特斯拉驾驶技术",
+        "summary": "Rivian在即将举行的“Autonomy & AI Day”活动前，展示了与Anthropic合作的Claude人工智能集成以及类似特斯拉的驾驶技术，并公开了其无人驾驶共享出行车辆的设计，计划于2028年与Uber合作投放使用。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "Rivian披露了与Anthropic合作的Claude人工智能集成以及类特斯拉的驾驶技术。",
+            "quote": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies"
+          },
+          {
+            "text": "在“Autonomy & AI Day”活动前，Rivian展示了无人驾驶共享出行车辆的设计。",
+            "quote": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it"
+          },
+          {
+            "text": "该无人驾驶共享出行车辆计划于2028年与Uber合作部署。",
+            "quote": "design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028"
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "d48c2bfeceb45dc42e6b4c6ab26b44245949a0eec717f27cd01d69f806e8d763",
+        "count": 1,
+        "lastAttemptAt": "2026-12-10T02:58:08.209Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "unsupported-attribution",
+          "fields": []
+        }
       }
     },
     {
@@ -656,7 +751,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -706,7 +802,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -756,7 +853,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -806,7 +904,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -856,7 +955,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -906,7 +1006,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -956,7 +1057,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -1051,7 +1153,7 @@
         "reader": "cnfin-body",
         "sha256": "0c9eebaa345329a9d73c8c3eaf1d5ea0655e94d9ee1b31e752a19dc10c929740",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261210/4507090_1.html",
-        "checkedAt": "2026-12-10T02:58:08.209Z"
+        "checkedAt": "2026-12-10T02:58:42.620Z"
       },
       "id": "23e3338a7f204ab01c51",
       "verificationStatus": "verified",
@@ -1095,7 +1197,7 @@
         "reader": "cnfin-body",
         "sha256": "809d605de0d692e6e4509ccdd5f128a48ea73dea1be01cc0438994cf246f2676",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261210/4507081_1.html",
-        "checkedAt": "2026-12-10T02:58:08.209Z"
+        "checkedAt": "2026-12-10T02:58:42.620Z"
       },
       "id": "ee17f2f5ab381da24fad",
       "verificationStatus": "verified",
@@ -3132,7 +3234,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -3664,7 +3767,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4383,7 +4487,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-business",
@@ -6985,7 +7090,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -9540,7 +9646,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-business",
@@ -9904,57 +10011,80 @@
       "itemCount": 18
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 27
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "e2fb427fbd2d96969ebc",
+      "selectedPublishedAt": "2026-12-09T23:24:09.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 26,
-      "originalSummaries": 26,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "numbers": 1,
+        "unsupported-attribution": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 12,
-      "failed": 1,
-      "successRate": 0.9230769230769231
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 75,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 75,
-      "successRate": null
+      "skipped": 73,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 96,
-      "attempted": 0,
+      "eligible": 74,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 96,
-      "successRate": null
+      "skipped": 72,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
