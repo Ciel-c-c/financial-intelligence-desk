@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-12T14:45:11.125Z",
+  "attemptedAt": "2026-12-12T14:45:43.056Z",
   "lastSuccessfulAt": "2026-12-12T14:45:11.125Z",
   "nextExpectedAt": "2026-12-13T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-12T14:45:11.125Z",
   "status": "delayed",
   "latest": [
     {
@@ -56,11 +58,27 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-12T14:45:11.125Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "paired-evidence"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "paired-evidence",
+        "attemptedAt": "2026-12-12T14:45:43.056Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "5937bef95e28e085f503bc86fee829d496cbae5957f458f370bb095389387211",
+        "count": 1,
+        "lastAttemptAt": "2026-12-12T14:45:11.125Z",
+        "rejection": {
+          "stage": "evidence",
+          "category": "facts",
+          "fields": [
+            "facts[0].numbers"
+          ]
+        }
       }
     },
     {
@@ -116,7 +134,52 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-12T14:45:43.056Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+        "sourceUrl": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+        "publishedAt": "2026-12-12T12:00:01.000Z",
+        "sourceHash": "edd8784f1bbe1a57061f8f95534dca6555d1c2faa111ee32cebe3b62d95ffa82",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-12T14:45:43.056Z",
+        "title": "《Dunesday》票价300美元，影票转售在《复仇者》与《沙丘》首映前激增",
+        "summary": "在《复仇者：末日》和《沙丘：第三部》上映前，转售平台上《Dunesday》票价高达300美元，转售列表数量大幅上升，观众纷纷通过这些网站寻找座位。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "《Dunesday》票价在转售平台上被标为300美元。",
+            "quote": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres"
+          },
+          {
+            "text": "《复仇者：末日》和《沙丘：第三部》上映前，转售列表数量显著增加。",
+            "quote": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning"
+          },
+          {
+            "text": "部分观众正在转售网站上寻找电影座位。",
+            "quote": "and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "edd8784f1bbe1a57061f8f95534dca6555d1c2faa111ee32cebe3b62d95ffa82",
+        "count": 1,
+        "lastAttemptAt": "2026-12-12T14:45:11.125Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "marketSignals"
+          ]
+        }
       }
     },
     {
@@ -533,7 +596,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -851,7 +915,7 @@
         "reader": "cnfin-body",
         "sha256": "22ac07e719a13f4b56e5832ef8e752c814e075553e1cd4cb68d2add276d70b70",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261212/4508252_1.html",
-        "checkedAt": "2026-12-12T14:45:11.125Z"
+        "checkedAt": "2026-12-12T14:45:43.056Z"
       },
       "id": "197200d5d88008dfeb9b",
       "verificationStatus": "verified",
@@ -951,7 +1015,7 @@
         "reader": "cnfin-body",
         "sha256": "f81b0c98ba11ce4bdad2a9ae7efee78bd12851f94fe4d95758f63de32bd790ea",
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261212/4508242_1.html",
-        "checkedAt": "2026-12-12T14:45:11.125Z"
+        "checkedAt": "2026-12-12T14:45:43.056Z"
       },
       "id": "7101e02d9e6a135fbd41",
       "verificationStatus": "verified",
@@ -2898,7 +2962,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5702,7 +5767,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -5752,7 +5818,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -5808,7 +5875,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -5858,7 +5926,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "un",
@@ -5908,7 +5977,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "bbc-world",
@@ -7224,7 +7294,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     }
   ],
   "sourceHealth": [
@@ -7309,57 +7380,82 @@
       "itemCount": 18
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 2,
+      "attempted": 2,
+      "unavailable": 0,
+      "invalidated": 11
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "87a98b140bc86ab95070",
+      "selectedPublishedAt": "2026-12-12T12:00:01.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 21,
-      "originalSummaries": 21,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 7,
+      "rejectionReasons": {
+        "paired-evidence": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 1,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "facts": 1,
+        "numbers": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 11,
-      "failed": 2,
-      "successRate": 0.8461538461538461
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 51,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 51,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 49,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 64,
-      "attempted": 0,
+      "eligible": 48,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 64,
-      "successRate": null
+      "skipped": 46,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
