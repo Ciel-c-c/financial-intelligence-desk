@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-12T14:45:43.056Z",
-  "lastSuccessfulAt": "2026-12-12T14:45:11.125Z",
+  "attemptedAt": "2026-12-13T13:24:25.416Z",
+  "lastSuccessfulAt": "2026-12-13T13:24:25.416Z",
   "status": "delayed",
   "datasets": [
     {
@@ -22,7 +22,7 @@
     {
       "id": "news-feed",
       "status": "delayed",
-      "lastSuccessfulAt": "2026-12-12T14:45:11.125Z"
+      "lastSuccessfulAt": "2026-12-13T13:24:25.416Z"
     }
   ],
   "sourceHealth": [
@@ -134,38 +134,41 @@
       "name": "国家统计局（新闻）",
       "status": "error",
       "itemCount": 0,
-      "error": "The operation was aborted due to timeout"
+      "error": "Source has not passed registration verification"
     },
     {
       "id": "news-fed",
       "name": "Federal Reserve（新闻）",
       "status": "error",
       "itemCount": 0,
-      "error": "HTTP 404"
+      "error": "Source has not passed registration verification"
     },
     {
       "id": "news-ecb",
       "name": "European Central Bank（新闻）",
-      "status": "ok",
-      "itemCount": 15
+      "status": "error",
+      "itemCount": 0,
+      "error": "Source has not passed registration verification"
     },
     {
       "id": "news-boj",
       "name": "Bank of Japan（新闻）",
-      "status": "ok",
-      "itemCount": 44
+      "status": "error",
+      "itemCount": 0,
+      "error": "Source has not passed registration verification"
     },
     {
       "id": "news-un",
       "name": "UN News（新闻）",
-      "status": "ok",
-      "itemCount": 30
+      "status": "error",
+      "itemCount": 0,
+      "error": "Source has not passed registration verification"
     },
     {
       "id": "news-bbc-world",
       "name": "BBC News · 世界（新闻）",
       "status": "ok",
-      "itemCount": 32
+      "itemCount": 29
     },
     {
       "id": "news-bbc-business",
@@ -186,55 +189,30 @@
       "itemCount": 18
     },
     {
-      "id": "news-published-evidence",
-      "name": "Published evidence recheck（新闻）",
-      "status": "error",
-      "itemCount": 2,
-      "attempted": 2,
-      "unavailable": 0,
-      "invalidated": 11
-    },
-    {
-      "id": "news-review-queue",
-      "name": "复审队列诊断（新闻）",
-      "status": "ok",
-      "itemCount": 0,
-      "withBody": 0,
-      "withoutBody": 0,
-      "selectedId": "87a98b140bc86ab95070",
-      "selectedPublishedAt": "2026-12-12T12:00:01.000Z",
-      "selectedIsCurrent": true
-    },
-    {
       "id": "news-groq-summary",
       "name": "来源事实总结与中文整理（新闻）",
       "status": "ok",
-      "itemCount": 1,
-      "originalSummaries": 0,
-      "attempted": 2,
-      "generated": 1,
-      "requests": 7,
-      "rejectionReasons": {
-        "paired-evidence": 1
-      }
+      "itemCount": 20,
+      "originalSummaries": 20,
+      "attempted": 0,
+      "generated": 0,
+      "requests": 0,
+      "rejectionReasons": {}
     },
     {
       "id": "news-groq-editorial",
       "name": "Groq 新闻摘要与机制解读（新闻）",
-      "status": "error",
+      "status": "ok",
       "itemCount": 0,
-      "attempted": 2,
-      "rejected": 2,
+      "attempted": 0,
+      "rejected": 0,
       "failures": 0,
       "stages": {
-        "evidence": 1,
+        "evidence": 0,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {
-        "facts": 1,
-        "numbers": 1
-      }
+      "rejectionReasons": {}
     }
   ],
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
