@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-19T17:00:22.495Z",
+  "attemptedAt": "2026-12-19T17:00:49.707Z",
   "lastSuccessfulAt": "2026-12-19T17:00:22.495Z",
   "nextExpectedAt": "2026-12-20T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-19T17:00:22.495Z",
   "status": "delayed",
   "latest": [
     {
@@ -53,7 +55,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -104,7 +107,52 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-19T17:00:49.707Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+        "sourceUrl": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+        "publishedAt": "2026-12-19T14:59:19.000Z",
+        "sourceHash": "5d4297bdfa14105fd44f9d9f32ec0749c0e5c36e29afa9bbd2c0e26e06240e62",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-19T17:00:49.707Z",
+        "title": "玩家借助AI让盗版《GTA VI》在电脑上运行",
+        "summary": "一款仅限主机的盗版《GTA VI》在玩家的帮助下成功移植至电脑，过程部分依赖人工智能技术。尽管如此，分析师认为此举对该游戏未来在平台上的销量影响有限。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "一款仅限主机的盗版《GTA VI》在玩家的帮助下成功移植至电脑，过程部分依赖人工智能技术。",
+            "quote": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI"
+          },
+          {
+            "text": "玩家利用人工智能在官方未发布的情况下让《GTA VI》在电脑上运行。",
+            "quote": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact"
+          },
+          {
+            "text": "分析师预计此举对《GTA VI》未来在平台上的销量影响不大。",
+            "quote": "official release, but analysts expect little impact on future sales on the platform."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "5d4297bdfa14105fd44f9d9f32ec0749c0e5c36e29afa9bbd2c0e26e06240e62",
+        "count": 1,
+        "lastAttemptAt": "2026-12-19T17:00:22.495Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[1].audience"
+          ]
+        }
       }
     },
     {
@@ -154,7 +202,56 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-19T17:00:49.707Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+        "sourceUrl": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+        "publishedAt": "2026-12-19T14:30:01.000Z",
+        "sourceHash": "7964980a5eff68df4717f9e9e5a5f7fd6a55f92a8822fc47ec5689236952cfad",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-19T17:00:49.707Z",
+        "title": "国会或通过“Secure 3.0”再次改革退休储蓄体系",
+        "summary": "国会可能在下届会议重新审议美国退休储蓄制度，考虑通过名为“Secure 3.0”的立法方案。议题包括提升计划访问、引入自动IRA、简化转账以及增加紧急储蓄等多项提议，以改善整体退休储蓄体系。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "国会可能再次尝试通过“Secure 3.0”改进美国退休储蓄体系。",
+            "quote": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be"
+          },
+          {
+            "text": "“Secure 3.0”可能被列入议程讨论。",
+            "quote": "savings system via 'Secure 3.0.' Here’s what may be on the table"
+          },
+          {
+            "text": "国会在下届会议可能重新审议退休储蓄，提出包括计划访问、自动IRA和转账的提案。",
+            "quote": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and"
+          },
+          {
+            "text": "这些提案还可能包括紧急储蓄等其他措施。",
+            "quote": "proposals on plan access, auto-IRAs, rollovers and emergency savings, among others."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "7964980a5eff68df4717f9e9e5a5f7fd6a55f92a8822fc47ec5689236952cfad",
+        "count": 1,
+        "lastAttemptAt": "2026-12-19T17:00:22.495Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[0].audience"
+          ]
+        }
       }
     },
     {
@@ -205,7 +302,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -305,7 +403,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -999,7 +1098,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4207,57 +4307,79 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 4
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "380f4747638198702ae1",
+      "selectedPublishedAt": "2026-12-19T14:59:19.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 2,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "impact-assessment": 2
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 18,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 18,
-      "successRate": null
+      "skipped": 16,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 25,
-      "attempted": 0,
+      "eligible": 17,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 25,
-      "successRate": null
+      "skipped": 15,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"

@@ -1,20 +1,37 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-19T17:00:22.495Z",
-  "lastSuccessfulAt": null,
+  "attemptedAt": "2026-12-19T17:00:49.707Z",
+  "lastSuccessfulAt": "2026-12-19T17:00:49.707Z",
   "dataAsOf": "2026-12-19T15:30:01.000Z",
   "nextExpectedAt": "2026-12-20T00:17:00.000Z",
-  "status": "unavailable",
-  "freshness": "historical",
+  "status": "fresh",
+  "freshness": "delayed",
   "sourceHealth": [],
-  "fallbackReason": "没有足够的新事实生成简报",
   "edition": "morning",
-  "generatedAt": "2026-12-19T17:00:22.495Z",
+  "generatedAt": "2026-12-19T17:00:49.707Z",
   "snapshotVersions": {
     "news": "2026-12-19T17:00:22.495Z"
   },
-  "facts": [],
-  "stories": [],
+  "facts": [
+    "一款仅限主机的盗版《GTA VI》在玩家的帮助下成功移植至电脑，过程部分依赖人工智能技术。尽管如此，分析师认为此举对该游戏未来在平台上的销量影响有限。",
+    "国会可能在下届会议重新审议美国退休储蓄制度，考虑通过名为“Secure 3.0”的立法方案。议题包括提升计划访问、引入自动IRA、简化转账以及增加紧急储蓄等多项提议，以改善整体退休储蓄体系。"
+  ],
+  "stories": [
+    {
+      "id": "380f4747638198702ae1",
+      "title": "玩家借助AI让盗版《GTA VI》在电脑上运行",
+      "publishedAt": "2026-12-19T14:59:19.000Z",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+    },
+    {
+      "id": "53655f086c0c458655f3",
+      "title": "国会或通过“Secure 3.0”再次改革退休储蓄体系",
+      "publishedAt": "2026-12-19T14:30:01.000Z",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
+    }
+  ],
   "watchItems": [],
   "invalidationConditions": []
 }
