@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-20T04:55:53.073Z",
+  "attemptedAt": "2026-12-20T04:56:21.999Z",
   "lastSuccessfulAt": "2026-12-20T04:55:53.073Z",
   "nextExpectedAt": "2026-12-20T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-20T04:55:53.073Z",
   "status": "delayed",
   "latest": [
     {
@@ -53,7 +55,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -103,7 +106,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -151,13 +155,13 @@
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
         "sourceBodyHash": "5d4297bdfa14105fd44f9d9f32ec0749c0e5c36e29afa9bbd2c0e26e06240e62",
-        "count": 1,
-        "lastAttemptAt": "2026-12-19T17:00:22.495Z",
+        "count": 2,
+        "lastAttemptAt": "2026-12-20T04:55:53.073Z",
         "rejection": {
           "stage": "analysis",
-          "category": "impact-assessment",
+          "category": "language",
           "fields": [
-            "personalImpact[1].audience"
+            "excerpt"
           ]
         }
       },
@@ -245,14 +249,13 @@
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
         "sourceBodyHash": "7964980a5eff68df4717f9e9e5a5f7fd6a55f92a8822fc47ec5689236952cfad",
-        "count": 1,
-        "lastAttemptAt": "2026-12-19T17:00:22.495Z",
+        "count": 2,
+        "lastAttemptAt": "2026-12-20T04:55:53.073Z",
+        "auditFindings": [],
         "rejection": {
-          "stage": "analysis",
-          "category": "impact-assessment",
-          "fields": [
-            "personalImpact[0].audience"
-          ]
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
         }
       },
       "factualSummary": {
@@ -347,7 +350,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -396,7 +400,39 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-20T04:56:21.999Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+        "sourceUrl": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+        "publishedAt": "2026-12-19T13:00:01.000Z",
+        "sourceHash": "a20afcdacb504d55e5562bbf5ca87b1909809bd4f2155d78d2d0ef14c47cbf03",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-20T04:56:21.999Z",
+        "title": "CNBC 调查显示民主党人对推进全民医保等议题的紧迫性意见不一",
+        "summary": "一项 CNBC 调查发现，民主党内部在推进关键议题如全民医保的紧迫程度上存在分歧。调查还指出，认同民主社会主义者组织的选民与其他民主党选民在政策立场上存在差距。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "民主党人对推进全民医保等关键议题的紧迫性意见不一致。",
+            "quote": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
+          },
+          {
+            "text": "近期的 CNBC 调查显示，认同民主社会主义者组织的选民与其他民主党选民在政策上存在差距。",
+            "quote": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other"
+          },
+          {
+            "text": "该差距涉及认同民主社会主义者组织的选民与其他民主党选民之间的政策立场。",
+            "quote": "with the Democratic Socialists of America and other Democrats."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       }
     },
     {
@@ -447,7 +483,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -500,11 +537,14 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-19T17:00:22.495Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-20T04:56:21.999Z"
       }
     },
     {
@@ -3657,57 +3697,82 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 5
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "380f4747638198702ae1",
+      "selectedPublishedAt": "2026-12-19T14:59:19.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 1,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "attempted": 2,
+      "generated": 1,
+      "requests": 9,
+      "rejectionReasons": {
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
+        "evidence": 2,
+        "analysis": 1,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "language": 1,
+        "audit": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 3,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 3,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 1,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 13,
-      "attempted": 0,
+      "eligible": 5,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 13,
-      "successRate": null
+      "skipped": 3,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
