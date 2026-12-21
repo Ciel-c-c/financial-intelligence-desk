@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-21T05:34:36.063Z",
+  "attemptedAt": "2026-12-21T05:34:55.974Z",
   "lastSuccessfulAt": "2026-12-21T05:34:36.063Z",
   "nextExpectedAt": "2026-12-21T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-21T05:34:36.063Z",
   "status": "delayed",
   "latest": [
     {
@@ -48,11 +50,42 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-21T05:34:36.063Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-12-21T05:34:55.974Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "424986ce125d54bdc07502d1852e4697dcbe22b1ad9b3fea54c463570d315a63",
+        "count": 1,
+        "lastAttemptAt": "2026-12-21T05:34:36.063Z",
+        "auditFindings": [
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 0
+          },
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 1
+          },
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 2
+          }
+        ],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -68,27 +101,34 @@
       "fetchedAt": "2026-12-21T05:34:36.063Z",
       "id": "e140b8d1e39fc7e34720",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
       "analysisLevels": [
-        "行业"
+        "宏观"
       ],
-      "eventTypes": [],
+      "eventTypes": [
+        "监管"
+      ],
       "impactChannels": [],
       "regions": [
-        "全球"
+        "美国"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|nvidiacustomerme|2026-12-21",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks."
+        "Megaspeed 可能在新加坡面临进一步行动。",
+        "美国将其印尼子公司列入黑名单。",
+        "列入黑名单的原因是芯片转移风险。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若新加坡采取行动，Megaspeed 在当地的业务可能受限",
+        "若新加坡未采取行动，Megaspeed 仍可继续在当地运营"
+      ],
       "article": {
         "status": "summary",
         "text": "Nvidia customer Megaspeed could face further action in Singapore\nNvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
@@ -104,7 +144,245 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-21T05:34:55.974Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Nvidia customer Megaspeed could face further action in Singapore",
+        "sourceUrl": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+        "publishedAt": "2026-12-21T03:38:01.000Z",
+        "sourceHash": "aab84c1778f1abad07df9107c874cfd0b3c28c0d8035adfdc9a203241778b4a2",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-21T05:34:55.974Z",
+        "title": "Megaspeed或将在新加坡面临进一步行动",
+        "summary": "Nvidia 客户 Megaspeed 可能在新加坡受到进一步的监管行动，此前美国已将其印尼子公司列入黑名单，原因是担忧芯片被转移使用。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "Megaspeed 可能在新加坡面临进一步的监管行动。",
+            "quote": "Nvidia customer Megaspeed could face further action in Singapore"
+          },
+          {
+            "text": "此举发生在美国将其印尼子公司列入黑名单的几天后。",
+            "quote": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit"
+          },
+          {
+            "text": "美国将该子公司列入黑名单的原因是芯片转移风险。",
+            "quote": "after the U.S. blacklisted its Indonesian unit over chip diversion risks."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "aab84c1778f1abad07df9107c874cfd0b3c28c0d8035adfdc9a203241778b4a2",
+        "count": 1,
+        "lastAttemptAt": "2026-12-21T05:34:36.063Z"
+      },
+      "titleZh": "Nvidia 客户 Megaspeed 可能在新加坡面临进一步行动",
+      "summaryZh": "美国因芯片转移风险将 Megaspeed 的印尼子公司列入黑名单，随后该公司在新加坡可能面临进一步监管行动。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "Megaspeed 可能在新加坡面临进一步行动。",
+              "evidence": "Nvidia customer Megaspeed could face further action in Singapore"
+            },
+            {
+              "text": "美国将其印尼子公司列入黑名单。",
+              "evidence": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit"
+            },
+            {
+              "text": "列入黑名单的原因是芯片转移风险。",
+              "evidence": "after the U.S. blacklisted its Indonesian unit over chip diversion risks."
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "新加坡",
+            "triggerEvidence": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit",
+            "path": [
+              "美国黑名单",
+              "监管风险上升",
+              "新加坡可能行动"
+            ],
+            "invalidation": "新加坡监管部门未采取进一步行动"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "aab84c1778f1abad07df9107c874cfd0b3c28c0d8035adfdc9a203241778b4a2",
+        "originalTitle": "Nvidia customer Megaspeed could face further action in Singapore",
+        "reviewedAt": "2026-12-21T05:34:36.063Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "e140b8d1e39fc7e34720",
+          "title": "Nvidia 客户 Megaspeed 可能在新加坡面临进一步行动",
+          "summary": "美国因芯片转移风险将 Megaspeed 的印尼子公司列入黑名单，随后该公司在新加坡可能面临进一步监管行动。",
+          "excerpt": "Nvidia 客户 Megaspeed 可能在新加坡面临进一步行动，日前美国因芯片转移风险将其印尼子公司列入黑名单。",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+          "publishedAt": "2026-12-21T03:38:01.000Z",
+          "region": "美股",
+          "topic": "跨国监管与供应链风险",
+          "termIds": [],
+          "facts": [
+            "Megaspeed 可能在新加坡面临进一步行动。",
+            "美国将其印尼子公司列入黑名单。",
+            "列入黑名单的原因是芯片转移风险。"
+          ],
+          "consensus": [
+            "美国已对 Megaspeed 的印尼子公司实施黑名单"
+          ],
+          "inference": [
+            "若新加坡采取行动，Megaspeed 在当地的业务可能受限",
+            "若新加坡未采取行动，Megaspeed 仍可继续在当地运营"
+          ],
+          "risks": [
+            "进一步的监管行动可能导致供应链中断",
+            "黑名单导致的声誉风险可能影响其他市场的合作伙伴",
+            "监管不确定性可能抑制投资者对相关科技股的兴趣"
+          ],
+          "causalChain": [
+            {
+              "title": "美国黑名单",
+              "explanation": "美国因芯片转移风险将 Megaspeed 的印尼子公司列入黑名单",
+              "condition": "美国官方发布黑名单决定"
+            },
+            {
+              "title": "风险感知上升",
+              "explanation": "黑名单提升了对 Megaspeed 供应链合规性的担忧",
+              "condition": "行业监管机构关注美国制裁"
+            },
+            {
+              "title": "新加坡可能行动",
+              "explanation": "基于美国的制裁，新加坡监管部门可能对 Megaspeed 采取进一步措施",
+              "condition": "新加坡当局决定跟进美国的制裁"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "司机在一个城市因闯红灯被罚，随后在相邻城市被检查",
+            "explanation": "一次违规会导致其他地区的检查和处罚，类似于美国的黑名单可能触发新加坡的进一步监管。该类比适用于说明监管连锁效应，但不代表所有地区都会采取相同措施。"
+          },
+          "why": {
+            "cause": "美国对 Megaspeed 印尼子公司的黑名单",
+            "mechanisms": [
+              "提升跨境监管关注度",
+              "增加供应链合规审查力度",
+              "可能触发其他国家的连锁监管行动"
+            ],
+            "result": "Megaspeed 在新加坡的业务面临不确定性，可能影响当地投资者情绪和供应链稳定性"
+          },
+          "focus": [
+            "监管风险",
+            "供应链合规",
+            "市场情绪"
+          ],
+          "marketBet": [
+            "新加坡监管部门可能发布限制性措施",
+            "投资者可能对涉及 Megaspeed 的科技股持观望态度",
+            "供应链合作伙伴可能重新评估与 Megaspeed 的合作"
+          ],
+          "expectationGap": "源文未提供市场对新加坡可能行动的具体预期，故无法比较实际与先前预期的差异。",
+          "counterView": "若新加坡决定不跟进美国的制裁，Megaspeed 仍可在当地正常运营，监管风险可能有限。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "新加坡科技股可能因监管不确定性出现波动",
+              "why": "监管行动会影响市场对相关公司的风险评估",
+              "invalidation": "若新加坡未采取任何行动，相关科技股波动可能不显著",
+              "condition": "若新加坡未采取任何行动，相关科技股波动可能不显著"
+            }
+          ],
+          "surface": "Nvidia 客户 Megaspeed 可能在新加坡面临进一步行动",
+          "next": [
+            "美国黑名单",
+            "风险感知上升",
+            "新加坡可能行动"
+          ],
+          "condition": [
+            "美国官方发布黑名单决定",
+            "行业监管机构关注美国制裁",
+            "新加坡当局决定跟进美国的制裁"
+          ]
+        },
+        "watchItems": [
+          "新加坡监管部门对 Megaspeed 的正式声明或行动",
+          "美国对芯片转移风险的进一步制裁公告",
+          "Megaspeed 在新加坡的业务运营公告"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "aab84c1778f1abad07df9107c874cfd0b3c28c0d8035adfdc9a203241778b4a2",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-21T05:34:55.974Z",
+        "state": "approved"
       }
     },
     {
@@ -198,7 +476,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -519,7 +798,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -619,7 +899,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -740,7 +1021,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -948,7 +1230,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1054,7 +1337,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1502,7 +1786,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4392,57 +4677,81 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 11
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "82fdde993fc3a9ebcd9c",
+      "selectedPublishedAt": "2026-12-21T05:04:04.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 1,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "attempted": 2,
+      "generated": 1,
+      "requests": 10,
+      "rejectionReasons": {
+        "summary-audit": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 2,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "audit": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 14,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 14,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 12,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 24,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 15,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 24,
-      "successRate": null
+      "skipped": 13,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
