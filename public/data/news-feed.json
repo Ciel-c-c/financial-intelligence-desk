@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-22T19:17:15.898Z",
+  "attemptedAt": "2026-12-22T19:17:42.613Z",
   "lastSuccessfulAt": "2026-12-22T19:17:15.898Z",
   "nextExpectedAt": "2026-12-23T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-22T19:17:15.898Z",
   "status": "delayed",
   "latest": [
     {
@@ -62,7 +64,46 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-22T19:17:42.613Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+        "sourceUrl": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+        "publishedAt": "2026-12-22T15:46:19.000Z",
+        "sourceHash": "711cf5cd23125f751b72bfe3ebe105081abe57083b6b50f6069047b8c94c5c29",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-22T19:17:42.613Z",
+        "title": "康卡斯特联席首席执行官布赖恩·罗伯茨将出售Versant股份给投资者伦·布拉瓦特尼克",
+        "summary": "康卡斯特联席首席执行官布赖恩·罗伯茨计划将其持有的Versant股份出售给投资者伦·布拉瓦特尼克。同时，布拉瓦特尼克的AI Media Investments将在该媒体公司中拥有33.3%的表决权。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "康卡斯特联席首席执行官布赖恩·罗伯茨计划将Versant的股份出售给投资者伦·布拉瓦特尼克。",
+            "quote": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik"
+          },
+          {
+            "text": "伦·布拉瓦特尼克的AI Media Investments将在该媒体公司中拥有33.3%的表决权。",
+            "quote": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "711cf5cd23125f751b72bfe3ebe105081abe57083b6b50f6069047b8c94c5c29",
+        "count": 1,
+        "lastAttemptAt": "2026-12-22T19:17:15.898Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "personal-impact",
+          "fields": []
+        }
       }
     },
     {
@@ -114,7 +155,53 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-22T19:17:42.613Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+        "sourceUrl": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+        "publishedAt": "2026-12-22T19:14:27.000Z",
+        "sourceHash": "48516188958d2404ec686f4e02df80956079b876ac6abd11a4782e600c22d96c",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-22T19:17:42.613Z",
+        "title": "美国议会通过芯片出口管制法案，可能引发中国2027年报复",
+        "summary": "美国国会通过了一项旨在收紧芯片出口管制的法案，限制芯片制造工具的出口。该法案可能促使中国在2027年采取超出技术领域的报复行动。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "该文章是一篇题为《AI芯片出口法案威胁最可能引发中国报复》的社论。",
+            "quote": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation"
+          },
+          {
+            "text": "美国国会通过了一项收紧芯片出口管制的法案，限制芯片制造工具的出口。",
+            "quote": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond"
+          },
+          {
+            "text": "该法案可能导致中国在2027年进行超出技术领域的报复。",
+            "quote": "chipmaking tools could spur China to retaliate beyond tech in 2027."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "48516188958d2404ec686f4e02df80956079b876ac6abd11a4782e600c22d96c",
+        "count": 1,
+        "lastAttemptAt": "2026-12-22T19:17:15.898Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "language",
+          "fields": [
+            "consensus",
+            "soWhat.expectationGap"
+          ]
+        }
       }
     },
     {
@@ -431,7 +518,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -481,7 +569,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -635,7 +724,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5770,57 +5860,80 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 17
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "71d47437790e0e4b5f2c",
+      "selectedPublishedAt": "2026-12-22T15:46:19.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 2,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 9,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "personal-impact": 1,
+        "language": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 27,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 27,
-      "successRate": null
+      "skipped": 25,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 36,
-      "attempted": 0,
+      "eligible": 29,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 36,
-      "successRate": null
+      "skipped": 27,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
