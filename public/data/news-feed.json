@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-22T06:41:32.915Z",
+  "attemptedAt": "2026-12-22T06:41:57.027Z",
   "lastSuccessfulAt": "2026-12-22T06:41:32.915Z",
   "nextExpectedAt": "2026-12-22T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-22T06:41:32.915Z",
   "status": "delayed",
   "latest": [
     {
@@ -52,7 +54,50 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-22T06:41:57.027Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+        "sourceUrl": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+        "publishedAt": "2026-12-22T06:00:01.000Z",
+        "sourceHash": "77c6f786015660ecd0fb5eb395d88ba1a1ef03c9be00224302689eec81976eb0",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-22T06:41:57.027Z",
+        "title": "北欧“全面防御”模式引全球关注",
+        "summary": "北欧的“全面防御”模式正受到全球关注。网络攻击和破坏行为促使北约盟国研究该模式，该模式强调合作与韧性。该模式还强调长期准备，以提升整体防御能力。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "北欧的“全面防御”模式正受到全球关注。",
+            "quote": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice"
+          },
+          {
+            "text": "网络攻击和破坏行为促使北约盟国研究该模式，该模式强调合作与韧性。",
+            "quote": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience,"
+          },
+          {
+            "text": "该模式还强调长期准备，以提升整体防御能力。",
+            "quote": "defense” model, based on cooperation, resilience, and long-term preparation."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "77c6f786015660ecd0fb5eb395d88ba1a1ef03c9be00224302689eec81976eb0",
+        "count": 1,
+        "lastAttemptAt": "2026-12-22T06:41:32.915Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "unsupported-attribution",
+          "fields": []
+        }
       }
     },
     {
@@ -102,7 +147,51 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-22T06:41:57.027Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+        "sourceUrl": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+        "publishedAt": "2026-12-22T05:53:00.000Z",
+        "sourceHash": "3fc625cac2acd6d6d89ba5d293c52757587b917ddda11c29390a80d75ad8afaf",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-22T06:41:57.027Z",
+        "title": "风险定价：2027年保险公司面对飓风、战争和厄尔尼诺的展望",
+        "summary": "2027年，亚洲商业保险费率可能继续承压，原因是灾害和地缘政治风险仍然存在。专家在接受CNBC采访时指出，这些风险包括飓风、战争以及厄尔尼诺现象，对保险业定价产生持续影响。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "报告标题为《风险定价：2027年保险公司面对飓风、战争和厄尔尼诺的展望》。",
+            "quote": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño"
+          },
+          {
+            "text": "专家表示，2027年亚洲商业保险费率可能仍然受到压力。",
+            "quote": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical"
+          },
+          {
+            "text": "灾害和地缘政治风险仍将持续存在。",
+            "quote": "Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "3fc625cac2acd6d6d89ba5d293c52757587b917ddda11c29390a80d75ad8afaf",
+        "count": 1,
+        "lastAttemptAt": "2026-12-22T06:41:32.915Z",
+        "auditFindings": [],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -1384,7 +1473,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1436,7 +1526,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2042,7 +2133,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5845,57 +5937,80 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 14
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "56151a778a54b4dcde89",
+      "selectedPublishedAt": "2026-12-22T06:00:01.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 6,
-      "originalSummaries": 6,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 11,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
+        "evidence": 2,
+        "analysis": 1,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "unsupported-attribution": 1,
+        "audit": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 26,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 26,
-      "successRate": null
+      "skipped": 24,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 41,
-      "attempted": 0,
+      "eligible": 34,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 41,
-      "successRate": null
+      "skipped": 32,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
