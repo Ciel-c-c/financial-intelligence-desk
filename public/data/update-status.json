@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-22T19:17:42.613Z",
-  "lastSuccessfulAt": "2026-12-22T19:17:15.898Z",
+  "attemptedAt": "2026-12-23T05:57:30.103Z",
+  "lastSuccessfulAt": "2026-12-23T05:57:30.103Z",
   "status": "delayed",
   "datasets": [
     {
@@ -22,7 +22,7 @@
     {
       "id": "news-feed",
       "status": "delayed",
-      "lastSuccessfulAt": "2026-12-22T19:17:15.898Z"
+      "lastSuccessfulAt": "2026-12-23T05:57:30.103Z"
     }
   ],
   "sourceHealth": [
@@ -194,53 +194,30 @@
       "error": "Source has not passed registration verification"
     },
     {
-      "id": "news-published-evidence",
-      "name": "Published evidence recheck（新闻）",
-      "status": "error",
-      "itemCount": 0,
-      "attempted": 0,
-      "unavailable": 0,
-      "invalidated": 17
-    },
-    {
-      "id": "news-review-queue",
-      "name": "复审队列诊断（新闻）",
-      "status": "ok",
-      "itemCount": 0,
-      "withBody": 0,
-      "withoutBody": 0,
-      "selectedId": "71d47437790e0e4b5f2c",
-      "selectedPublishedAt": "2026-12-22T15:46:19.000Z",
-      "selectedIsCurrent": true
-    },
-    {
       "id": "news-groq-summary",
       "name": "来源事实总结与中文整理（新闻）",
       "status": "ok",
-      "itemCount": 2,
-      "originalSummaries": 0,
-      "attempted": 2,
-      "generated": 2,
-      "requests": 9,
+      "itemCount": 4,
+      "originalSummaries": 4,
+      "attempted": 0,
+      "generated": 0,
+      "requests": 0,
       "rejectionReasons": {}
     },
     {
       "id": "news-groq-editorial",
       "name": "Groq 新闻摘要与机制解读（新闻）",
-      "status": "error",
+      "status": "ok",
       "itemCount": 0,
-      "attempted": 2,
-      "rejected": 2,
+      "attempted": 0,
+      "rejected": 0,
       "failures": 0,
       "stages": {
-        "evidence": 2,
+        "evidence": 0,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {
-        "personal-impact": 1,
-        "language": 1
-      }
+      "rejectionReasons": {}
     }
   ],
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
