@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-23T18:58:20.042Z",
+  "attemptedAt": "2026-12-23T18:58:44.430Z",
   "lastSuccessfulAt": "2026-12-23T18:58:20.042Z",
   "status": "delayed",
   "datasets": [
@@ -194,30 +194,56 @@
       "error": "Source has not passed registration verification"
     },
     {
-      "id": "news-groq-summary",
-      "name": "来源事实总结与中文整理（新闻）",
+      "id": "news-published-evidence",
+      "name": "Published evidence recheck（新闻）",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 12
+    },
+    {
+      "id": "news-review-queue",
+      "name": "复审队列诊断（新闻）",
       "status": "ok",
       "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "737efb7665307756c330",
+      "selectedPublishedAt": "2026-12-23T13:51:38.000Z",
+      "selectedIsCurrent": true
+    },
+    {
+      "id": "news-groq-summary",
+      "name": "来源事实总结与中文整理（新闻）",
+      "status": "error",
+      "itemCount": 0,
       "originalSummaries": 0,
-      "attempted": 0,
+      "attempted": 2,
       "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "requests": 7,
+      "rejectionReasons": {
+        "summary-audit": 1,
+        "paired-evidence": 1
+      }
     },
     {
       "id": "news-groq-editorial",
       "name": "Groq 新闻摘要与机制解读（新闻）",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 1,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "numbers": 1,
+        "facts": 1
+      }
     }
   ],
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
