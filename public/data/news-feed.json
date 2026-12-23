@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-23T05:57:30.103Z",
+  "attemptedAt": "2026-12-23T05:57:55.203Z",
   "lastSuccessfulAt": "2026-12-23T05:57:30.103Z",
   "nextExpectedAt": "2026-12-23T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-23T05:57:30.103Z",
   "status": "delayed",
   "latest": [
     {
@@ -59,11 +61,18 @@
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
         "sourceBodyHash": "711cf5cd23125f751b72bfe3ebe105081abe57083b6b50f6069047b8c94c5c29",
-        "count": 1,
-        "lastAttemptAt": "2026-12-22T19:17:15.898Z",
+        "count": 2,
+        "lastAttemptAt": "2026-12-23T05:57:30.103Z",
+        "auditFindings": [
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 1
+          }
+        ],
         "rejection": {
-          "stage": "analysis",
-          "category": "personal-impact",
+          "stage": "audit",
+          "category": "audit",
           "fields": []
         }
       },
@@ -73,7 +82,35 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-23T05:57:55.203Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+        "sourceUrl": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+        "publishedAt": "2026-12-22T21:19:22.000Z",
+        "sourceHash": "711cf5cd23125f751b72bfe3ebe105081abe57083b6b50f6069047b8c94c5c29",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-23T05:57:55.203Z",
+        "title": "康卡斯特联席首席执行官罗伯茨将出售Versant股份给投资者布拉瓦特尼克",
+        "summary": "康卡斯特联席首席执行官布赖恩·罗伯茨计划将其在Versant的持股出售给投资者伦纳德·布拉瓦特尼克。布拉瓦特尼克的AI Media Investments将获得该媒体公司33.3%的表决权。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "康卡斯特联席首席执行官布赖恩·罗伯茨计划将Versant的股份出售给投资者伦纳德·布拉瓦特尼克。",
+            "quote": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik"
+          },
+          {
+            "text": "布拉瓦特尼克的AI Media Investments将持有该媒体公司33.3%的表决权。",
+            "quote": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       }
     },
     {
@@ -123,7 +160,57 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-23T05:57:55.203Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Japan’s megabanks are betting billions on India’s credit boom",
+        "sourceUrl": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+        "publishedAt": "2026-12-23T05:07:39.000Z",
+        "sourceHash": "e1b481eae231fc959fff168bc9b422dc28febf9b376ea570d4540f5703b57eac",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-23T05:57:55.203Z",
+        "title": "日本大型银行押注印度信贷热潮数十亿美元",
+        "summary": "日本的大型银行正押注印度的信贷热潮，投入数十亿美元，期待从印度的增长中获利；与此同时，西方贷款机构正谨慎观察在该市场的扩张机会。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "日本的大型银行正押注印度的信贷热潮，金额达数十亿美元。",
+            "quote": "Japan’s megabanks are betting billions on India’s credit boom"
+          },
+          {
+            "text": "这些日本银行正进行数十亿美元的投资，以期从印度的增长中获利。",
+            "quote": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in"
+          },
+          {
+            "text": "西方贷款机构正谨慎地观察在该市场的扩张机会。",
+            "quote": "growth as Western lenders cautiously eye expansion in the market."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "e1b481eae231fc959fff168bc9b422dc28febf9b376ea570d4540f5703b57eac",
+        "count": 1,
+        "lastAttemptAt": "2026-12-23T05:57:30.103Z",
+        "auditFindings": [
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 1
+          }
+        ],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -1088,7 +1175,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1138,7 +1226,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1598,7 +1687,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5760,57 +5850,79 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 16
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "71d47437790e0e4b5f2c",
+      "selectedPublishedAt": "2026-12-22T21:19:22.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 4,
-      "originalSummaries": 4,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
+        "evidence": 2,
+        "analysis": 2,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "audit": 2
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 26,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 26,
-      "successRate": null
+      "skipped": 24,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 38,
-      "attempted": 0,
+      "eligible": 31,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 38,
-      "successRate": null
+      "skipped": 29,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
