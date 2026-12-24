@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-24T05:59:25.075Z",
+  "attemptedAt": "2026-12-24T05:59:45.225Z",
   "lastSuccessfulAt": "2026-12-24T05:59:25.075Z",
   "nextExpectedAt": "2026-12-24T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-24T05:59:25.075Z",
   "status": "delayed",
   "latest": [
     {
@@ -50,11 +52,27 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-24T05:59:25.075Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-12-24T05:59:45.225Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "ef2e65d0759da80461482ea983c4452803680bffadc6e465266dc0a5c48f3de7",
+        "count": 1,
+        "lastAttemptAt": "2026-12-24T05:59:25.075Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[1].path"
+          ]
+        }
       }
     },
     {
@@ -111,7 +129,7 @@
       "id": "11ad51c3a9c167b50666",
       "verificationStatus": "official",
       "titleZh": "联合国调查团：伊朗镇压抗议活动持续升级",
-      "summaryZh": "联合国伊朗问题独立国际实况调查团周三警告称，在2025年12月底因经济困境引发的全国性抗议活动遭到政府大规模镇压近一年后，伊朗的暴力镇压仍在持续并不断加剧。当局以与美国和以色列的敌对关系为借口，通过扩大惩罚性法律的适用和死刑判决，进一步压制异议声音。",
+      "summaryZh": "联合国伊朗问题独立国际实况调查团警告称，自2025年12月底因经济困境引发的全国性抗议后，伊朗政府的暴力镇压已持续近一年并不断加剧，且以对美以敌对为借口扩大惩罚性法律和死刑判决。",
       "translationStatus": "original-zh",
       "relatedSources": [],
       "keyTerms": [],
@@ -119,7 +137,9 @@
       "analysisLevels": [
         "宏观"
       ],
-      "eventTypes": [],
+      "eventTypes": [
+        "地缘风险"
+      ],
       "impactChannels": [],
       "regions": [
         "全球"
@@ -127,12 +147,20 @@
       "importanceScore": 70,
       "continuingImpactScore": 40,
       "clusterId": "undefined|联合国调查团伊朗镇压抗议活动持续|2026-12-23",
-      "detailStatus": "professional",
+      "detailStatus": "so-what",
       "facts": [
-        "联合国伊朗问题独立国际实况调查团周三警告称，在2025年12月底因经济困境引发的全国性抗议活动遭到政府大规模镇压近一年后，伊朗的暴力镇压仍在持续并不断加剧。当局以与美国和以色列的敌对关系为借口，通过扩大惩罚性法律的适用和死刑判决，进一步压制异议声音。"
+        "联合国伊朗问题独立国际实况调查团警告伊朗镇压抗议活动持续升级。",
+        "抗议活动起因于2025年12月底的经济困境。",
+        "政府对全国性抗议的镇压已持续近一年。",
+        "当局以与美国和以色列的敌对关系为借口，扩大惩罚性法律并判处死刑以压制异议。",
+        "该调查团的名称是联合国伊朗问题独立国际实况调查团。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若伊朗进一步扩大惩罚性法律，国内异议可能进一步被压制，短期内抗议规模或下降。",
+        "若国际制裁或外交压力加大，伊朗政府可能面临更大内部不稳定风险。",
+        "若经济困境未得到缓解，潜在的社会不满可能在未来重新激化。"
+      ],
       "article": {
         "status": "summary",
         "text": "联合国调查团：伊朗镇压抗议活动持续升级\n联合国伊朗问题独立国际实况调查团周三警告称，在2025年12月底因经济困境引发的全国性抗议活动遭到政府大规模镇压近一年后，伊朗的暴力镇压仍在持续并不断加剧。当局以与美国和以色列的敌对关系为借口，通过扩大惩罚性法律的适用和死刑判决，进一步压制异议声音。",
@@ -160,6 +188,230 @@
         "summary": "联合国伊朗问题独立国际实况调查团周三警告称，在2025年12月底因经济困境引发的全国性抗议活动遭到政府大规模镇压近一年后，伊朗的暴力镇压仍在持续并不断加剧。当局以与美国和以色列的敌对关系为借口，通过扩大惩罚性法律的适用和死刑判决，进一步压制异议声音。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "d7d784ebbf204e91165b00b7f197b67ac75d80ec99f101517169a616153e533f",
+        "count": 1,
+        "lastAttemptAt": "2026-12-24T05:59:25.075Z"
+      },
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "联合国伊朗问题独立国际实况调查团警告伊朗镇压抗议活动持续升级。",
+              "evidence": "联合国伊朗问题独立国际实况调查团周三警告称，在2025年12月底因经济困境引发的全国性抗议活动遭到政府大规模镇压近一年后，伊朗的暴力镇压仍在持续并不断加剧。"
+            },
+            {
+              "text": "抗议活动起因于2025年12月底的经济困境。",
+              "evidence": "联合国伊朗问题独立国际实况调查团周三警告称，在2025年12月底因经济困境引发的全国性抗议活动遭到政府大规模镇压近一年后，伊朗的暴力镇压仍在持续并不断加剧。"
+            },
+            {
+              "text": "政府对全国性抗议的镇压已持续近一年。",
+              "evidence": "联合国伊朗问题独立国际实况调查团周三警告称，在2025年12月底因经济困境引发的全国性抗议活动遭到政府大规模镇压近一年后，伊朗的暴力镇压仍在持续并不断加剧。"
+            },
+            {
+              "text": "当局以与美国和以色列的敌对关系为借口，扩大惩罚性法律并判处死刑以压制异议。",
+              "evidence": "当局以与美国和以色列的敌对关系为借口，通过扩大惩罚性法律的适用和死刑判决，进一步压制异议声音。"
+            },
+            {
+              "text": "该调查团的名称是联合国伊朗问题独立国际实况调查团。",
+              "evidence": "联合国调查团：伊朗镇压抗议活动持续升级"
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "伊朗",
+            "triggerEvidence": "当局以与美国和以色列的敌对关系为借口，通过扩大惩罚性法律的适用和死刑判决，进一步压制异议声音。",
+            "path": [
+              "经济困境",
+              "大规模抗议",
+              "政府镇压升级",
+              "法律与死刑扩张"
+            ],
+            "invalidation": "若伊朗政府在国际压力下放宽惩罚性法律，投资风险可被削弱"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "d7d784ebbf204e91165b00b7f197b67ac75d80ec99f101517169a616153e533f",
+        "originalTitle": "联合国调查团：伊朗镇压抗议活动持续升级",
+        "reviewedAt": "2026-12-24T05:59:25.075Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "11ad51c3a9c167b50666",
+          "title": "联合国调查团：伊朗镇压抗议活动持续升级",
+          "summary": "联合国伊朗问题独立国际实况调查团警告称，自2025年12月底因经济困境引发的全国性抗议后，伊朗政府的暴力镇压已持续近一年并不断加剧，且以对美以敌对为借口扩大惩罚性法律和死刑判决。",
+          "excerpt": "联合国调查团指出，伊朗的暴力镇压仍在持续并不断加剧，政府以与美国和以色列的敌对关系为借口，通过扩大惩罚性法律的适用和死刑判决，进一步压制异议声音。",
+          "sourceName": "UN News",
+          "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143407",
+          "publishedAt": "2026-12-23T12:00:00.000Z",
+          "region": "全球",
+          "topic": "伊朗人权与政治镇压",
+          "termIds": [],
+          "facts": [
+            "联合国伊朗问题独立国际实况调查团警告伊朗镇压抗议活动持续升级。",
+            "抗议活动起因于2025年12月底的经济困境。",
+            "政府对全国性抗议的镇压已持续近一年。",
+            "当局以与美国和以色列的敌对关系为借口，扩大惩罚性法律并判处死刑以压制异议。",
+            "该调查团的名称是联合国伊朗问题独立国际实况调查团。"
+          ],
+          "consensus": [
+            "来源未提供关于国际社会或市场对该事态的明确共识"
+          ],
+          "inference": [
+            "若伊朗进一步扩大惩罚性法律，国内异议可能进一步被压制，短期内抗议规模或下降。",
+            "若国际制裁或外交压力加大，伊朗政府可能面临更大内部不稳定风险。",
+            "若经济困境未得到缓解，潜在的社会不满可能在未来重新激化。"
+          ],
+          "risks": [
+            "国际社会对人权镇压的谴责可能导致进一步制裁。",
+            "持续的镇压可能加剧国内经济衰退和资本外流。",
+            "法律扩张和死刑判决可能引发国内外舆论危机，影响伊朗的外交关系。"
+          ],
+          "causalChain": [
+            {
+              "title": "经济困境",
+              "explanation": "2025年12月底的经济困境触发全国性抗议。",
+              "condition": "经济指标恶化、生活成本上升"
+            },
+            {
+              "title": "大规模抗议",
+              "explanation": "民众因经济压力走上街头，形成全国性示威。",
+              "condition": "抗议规模达到全国范围"
+            },
+            {
+              "title": "政府镇压升级",
+              "explanation": "政府以维护国家安全为名，实施暴力镇压并扩大惩罚性法律。",
+              "condition": "政府将抗议视为对国家安全的威胁"
+            },
+            {
+              "title": "法律与死刑扩张",
+              "explanation": "以对美以敌对为借口，扩大惩罚性法律适用并判处死刑，以压制异议。",
+              "condition": "政府需要通过法律手段巩固控制"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "家庭内部的严厉管教",
+            "explanation": "当家庭成员因经济压力产生矛盾时，家长可能通过更严厉的管教手段来压制争议，这在短期内可能维持表面的秩序，但长期会导致信任缺失和潜在的更大冲突。该类比说明政府的强硬镇压可能暂时抑制抗议，却埋下更深层次的不稳定因素。"
+          },
+          "why": {
+            "cause": "经济困境触发社会不满",
+            "mechanisms": [
+              "不满转化为大规模抗议",
+              "政府将抗议视为安全威胁",
+              "通过法律与暴力手段压制异议"
+            ],
+            "result": "国内政治环境进一步紧张，国际人权压力上升"
+          },
+          "focus": [
+            "国内政治稳定",
+            "人权与法律环境",
+            "国际制裁风险"
+          ],
+          "marketBet": [
+            "若法律进一步收紧，国内外投资者信心可能下降",
+            "若国际制裁加码，伊朗外汇流动性或受压",
+            "若经济困境缓解，抗议风险可能下降"
+          ],
+          "expectationGap": "来源未提供市场对伊朗政治风险的先前预期，故无法比较实际情况与先前预期的差异。",
+          "counterView": "部分观察者认为，强硬镇压短期内能有效遏制大规模抗议，维持社会秩序。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "伊朗境内外资项目面临更高的政治风险，可能导致资本撤离或项目延期。",
+              "why": "政府通过扩大惩罚性法律和死刑判决提升了政治不确定性，增加了投资环境的风险溢价。",
+              "invalidation": "若国际外交斡旋促成伊朗政策松动，政治风险可能下降，资本流出压力减弱。",
+              "condition": "若国际外交斡旋促成伊朗政策松动，政治风险可能下降，资本流出压力减弱。"
+            }
+          ],
+          "surface": "联合国调查团：伊朗镇压抗议活动持续升级",
+          "next": [
+            "经济困境",
+            "大规模抗议",
+            "政府镇压升级",
+            "法律与死刑扩张"
+          ],
+          "condition": [
+            "经济指标恶化、生活成本上升",
+            "抗议规模达到全国范围",
+            "政府将抗议视为对国家安全的威胁",
+            "政府需要通过法律手段巩固控制"
+          ]
+        },
+        "watchItems": [
+          "联合国后续人权报告",
+          "伊朗国内新颁布的惩罚性法律条文",
+          "抗议活动的频率与规模变化",
+          "国际社会对伊朗人权状况的官方声明"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "d7d784ebbf204e91165b00b7f197b67ac75d80ec99f101517169a616153e533f",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-24T05:59:45.225Z",
+        "state": "approved"
       }
     },
     {
@@ -393,11 +645,14 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-24T05:59:25.075Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "paired-evidence"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "paired-evidence",
+        "attemptedAt": "2026-12-24T05:59:45.225Z"
       }
     },
     {
@@ -906,7 +1161,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1216,7 +1472,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1467,7 +1724,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2742,7 +3000,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5351,57 +5610,82 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 13
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "f5fcfaeaa47dafe70b89",
+      "selectedPublishedAt": "2026-12-24T05:17:54.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
-      "status": "ok",
-      "itemCount": 2,
-      "originalSummaries": 2,
-      "attempted": 0,
+      "status": "error",
+      "itemCount": 0,
+      "originalSummaries": 0,
+      "attempted": 2,
       "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "requests": 9,
+      "rejectionReasons": {
+        "summary-audit": 1,
+        "paired-evidence": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "impact-assessment": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 23,
-      "attempted": 0,
+      "attempted": 2,
       "succeeded": 0,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 23,
-      "successRate": null
+      "rejected": 2,
+      "skipped": 21,
+      "successRate": 0
     },
     "analysis": {
-      "eligible": 29,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 22,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 29,
-      "successRate": null
+      "skipped": 20,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
