@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-24T18:42:48.611Z",
+  "attemptedAt": "2026-12-24T18:43:12.395Z",
   "lastSuccessfulAt": "2026-12-24T18:42:48.611Z",
   "nextExpectedAt": "2026-12-25T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-24T18:42:48.611Z",
   "status": "delayed",
   "latest": [
     {
@@ -53,7 +55,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -100,11 +103,47 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-24T18:42:48.611Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-24T18:43:12.395Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "9d8dc29433278a196fbe74640292c07a21bd83795a9bf559302063ce2b317aa9",
+        "count": 1,
+        "lastAttemptAt": "2026-12-24T18:42:48.611Z",
+        "auditFindings": [
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 0
+          },
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 1
+          },
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 2
+          },
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 3
+          }
+        ],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -150,11 +189,27 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-23T05:57:30.103Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-12-24T18:43:12.395Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "08cd603cbf0a17d01f5f488a2f25b13b626b9141e055433c5d64fe9ec8cefcd0",
+        "count": 1,
+        "lastAttemptAt": "2026-12-24T18:42:48.611Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[0].audience"
+          ]
+        }
       }
     },
     {
@@ -1576,7 +1631,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4743,57 +4799,83 @@
       "error": "Source has not passed registration verification"
     },
     {
-      "id": "groq-summary",
-      "name": "来源事实总结与中文整理",
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 11
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
       "status": "ok",
       "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "4748007ffe4e35bbcd3e",
+      "selectedPublishedAt": "2026-12-24T16:34:28.000Z",
+      "selectedIsCurrent": true
+    },
+    {
+      "id": "groq-summary",
+      "name": "来源事实总结与中文整理",
+      "status": "error",
+      "itemCount": 0,
       "originalSummaries": 0,
-      "attempted": 0,
+      "attempted": 2,
       "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "requests": 9,
+      "rejectionReasons": {
+        "translation-unavailable": 1,
+        "summary-audit": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
+        "evidence": 2,
+        "analysis": 1,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "audit": 1,
+        "impact-assessment": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 17,
-      "attempted": 0,
+      "attempted": 2,
       "succeeded": 0,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 17,
-      "successRate": null
+      "rejected": 2,
+      "skipped": 15,
+      "successRate": 0
     },
     "analysis": {
-      "eligible": 21,
-      "attempted": 0,
+      "eligible": 16,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 21,
-      "successRate": null
+      "skipped": 14,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
