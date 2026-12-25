@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-25T05:56:31.464Z",
+  "attemptedAt": "2026-12-25T05:56:52.919Z",
   "lastSuccessfulAt": "2026-12-25T05:56:31.464Z",
   "nextExpectedAt": "2026-12-25T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-25T05:56:31.464Z",
   "status": "delayed",
   "latest": [
     {
@@ -52,11 +54,27 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-25T05:56:31.464Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "paired-evidence"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "paired-evidence",
+        "attemptedAt": "2026-12-25T05:56:52.919Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "765a46c151cb007aa27a848d0fe392147ec5a41dd4f5b384fd5e4c8475fc19a1",
+        "count": 1,
+        "lastAttemptAt": "2026-12-25T05:56:31.464Z",
+        "rejection": {
+          "stage": "evidence",
+          "category": "facts",
+          "fields": [
+            "facts[0].numbers"
+          ]
+        }
       }
     },
     {
@@ -72,25 +90,36 @@
       "fetchedAt": "2026-12-25T05:56:31.464Z",
       "id": "4cf623bfea6dce957ee5",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
-      "eventTypes": [],
+      "analysisLevels": [
+        "宏观"
+      ],
+      "eventTypes": [
+        "监管"
+      ],
       "impactChannels": [],
       "regions": [
-        "全球"
+        "美国"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|uaespysheikhgive|2026-12-25",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions."
+        "阿联酋“间谍酋长”放弃了特朗普家族拟建加密银行的49%股份。",
+        "该加密银行计划与特朗普家族关联。",
+        "民主党人正准备调查阿联酋对World Liberty Financial的投资。",
+        "投资对象是World Liberty Financial公司。",
+        "调查可能涉及此投资对美国政策决策的影响。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若美国监管机构对该投资展开深入调查，可能导致项目融资受阻。",
+        "若特朗普家族失去关键外部资本，项目推进速度可能放慢。"
+      ],
       "article": {
         "status": "summary",
         "text": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says\nThe divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
@@ -102,11 +131,237 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-25T05:56:31.464Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-25T05:56:52.919Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "c9ecf3ae82f82a61b11346daec445876e822dfa8d69d98484ec8420e24b63813",
+        "count": 1,
+        "lastAttemptAt": "2026-12-25T05:56:31.464Z"
+      },
+      "titleZh": "阿联酋“间谍酋长”放弃特朗普家族拟建加密银行49%股份",
+      "summaryZh": "阿联酋一位被称为“间谍酋长”的投资者放弃了特朗普家族计划中的加密银行49%股权，同时美国民主党人准备调查该投资及其对美国政策的潜在影响。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "阿联酋“间谍酋长”放弃了特朗普家族拟建加密银行的49%股份。",
+              "evidence": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says"
+            },
+            {
+              "text": "该加密银行计划与特朗普家族关联。",
+              "evidence": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says"
+            },
+            {
+              "text": "民主党人正准备调查阿联酋对World Liberty Financial的投资。",
+              "evidence": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and"
+            },
+            {
+              "text": "投资对象是World Liberty Financial公司。",
+              "evidence": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and"
+            },
+            {
+              "text": "调查可能涉及此投资对美国政策决策的影响。",
+              "evidence": "investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions."
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "美国",
+            "triggerEvidence": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+            "path": [
+              "阿联酋投资者撤资",
+              "项目融资缺口",
+              "监管审查升级",
+              "项目推进受阻"
+            ],
+            "invalidation": "若出现新的大额外部资本注入，融资缺口可被填补。"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "c9ecf3ae82f82a61b11346daec445876e822dfa8d69d98484ec8420e24b63813",
+        "originalTitle": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+        "reviewedAt": "2026-12-25T05:56:31.464Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "4cf623bfea6dce957ee5",
+          "title": "阿联酋“间谍酋长”放弃特朗普家族拟建加密银行49%股份",
+          "summary": "阿联酋一位被称为“间谍酋长”的投资者放弃了特朗普家族计划中的加密银行49%股权，同时美国民主党人准备调查该投资及其对美国政策的潜在影响。",
+          "excerpt": "阿联酋“间谍酋长”放弃了特朗普家族拟建加密银行的49%股份，民主党人正准备调查此投资对美国政策决策的影响。",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+          "publishedAt": "2026-12-25T00:22:25.000Z",
+          "region": "美股",
+          "topic": "政治与加密金融交叉",
+          "termIds": [],
+          "facts": [
+            "阿联酋“间谍酋长”放弃了特朗普家族拟建加密银行的49%股份。",
+            "该加密银行计划与特朗普家族关联。",
+            "民主党人正准备调查阿联酋对World Liberty Financial的投资。",
+            "投资对象是World Liberty Financial公司。",
+            "调查可能涉及此投资对美国政策决策的影响。"
+          ],
+          "consensus": [
+            "暂无明确共识"
+          ],
+          "inference": [
+            "若美国监管机构对该投资展开深入调查，可能导致项目融资受阻。",
+            "若特朗普家族失去关键外部资本，项目推进速度可能放慢。"
+          ],
+          "risks": [
+            "美国政治审查导致项目被迫中止。",
+            "加密金融监管收紧可能影响银行业务模式。",
+            "投资者信心受政治争议冲击，导致资本外流。"
+          ],
+          "causalChain": [
+            {
+              "title": "阿联酋投资者撤资",
+              "explanation": "放弃49%股权削减了项目的外部资本来源。",
+              "condition": "该撤资已实际完成"
+            },
+            {
+              "title": "项目融资缺口",
+              "explanation": "资本减少导致银行需要寻找其他资金渠道。",
+              "condition": "缺口未被其他投资者填补"
+            },
+            {
+              "title": "监管审查升级",
+              "explanation": "美国民主党人准备调查该投资与政策关联，引发监管关注。",
+              "condition": "调查实际启动"
+            },
+            {
+              "title": "项目推进受阻",
+              "explanation": "融资不确定和监管压力共同拖慢银行设立进度。",
+              "condition": "上述因素持续存在"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "一场大型建筑工程失去主要承包商",
+            "explanation": "失去关键承包商会导致工程进度延误、成本上升，类似于项目失去主要资本方后面临的融资与监管挑战。该类比不适用于已完成的项目或资本结构已稳固的情况。"
+          },
+          "why": {
+            "cause": "关键外部资本撤出",
+            "mechanisms": [
+              "融资缺口",
+              "监管审查加剧",
+              "市场信心受挫"
+            ],
+            "result": "项目推进速度放慢，甚至可能被迫中止"
+          },
+          "focus": [
+            "项目融资",
+            "监管风险",
+            "政治关联"
+          ],
+          "marketBet": [
+            "监管审查可能导致项目融资环境趋紧",
+            "政治争议或使加密金融相关资产出现波动"
+          ],
+          "expectationGap": "源文未提供市场对该项目成功概率的共识，故无法比较实际与先前预期的差异。",
+          "counterView": "若特朗普家族快速引入其他资本方，项目仍可能按计划推进。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "美国投资者对涉及政治人物的加密金融项目持观望态度，可能削减相关基金配置。",
+              "why": "资本撤出与监管审查提升了项目的不确定性。",
+              "invalidation": "若项目获得新的稳健资本支持且监管审查未升级，则上述观望情绪可能消退。",
+              "condition": "若项目获得新的稳健资本支持且监管审查未升级，则上述观望情绪可能消退。"
+            }
+          ],
+          "surface": "阿联酋“间谍酋长”放弃特朗普家族拟建加密银行49%股份",
+          "next": [
+            "阿联酋投资者撤资",
+            "项目融资缺口",
+            "监管审查升级",
+            "项目推进受阻"
+          ],
+          "condition": [
+            "该撤资已实际完成",
+            "缺口未被其他投资者填补",
+            "调查实际启动",
+            "上述因素持续存在"
+          ]
+        },
+        "watchItems": [
+          "美国国会是否正式启动对World Liberty Financial的调查",
+          "特朗普家族是否能找到新的外部投资者",
+          "美国监管机构对加密银行的政策动向"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "c9ecf3ae82f82a61b11346daec445876e822dfa8d69d98484ec8420e24b63813",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-25T05:56:52.919Z",
+        "state": "approved"
       }
     },
     {
@@ -207,7 +462,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1726,7 +1982,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4296,57 +4553,82 @@
       "error": "Source has not passed registration verification"
     },
     {
-      "id": "groq-summary",
-      "name": "来源事实总结与中文整理",
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 11
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
       "status": "ok",
       "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "fa342e45a3d5a5e9b6fa",
+      "selectedPublishedAt": "2026-12-25T02:26:05.000Z",
+      "selectedIsCurrent": true
+    },
+    {
+      "id": "groq-summary",
+      "name": "来源事实总结与中文整理",
+      "status": "error",
+      "itemCount": 0,
       "originalSummaries": 0,
-      "attempted": 0,
+      "attempted": 2,
       "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "requests": 6,
+      "rejectionReasons": {
+        "paired-evidence": 1,
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 1,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "facts": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 11,
-      "attempted": 0,
+      "attempted": 2,
       "succeeded": 0,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 11,
-      "successRate": null
+      "rejected": 2,
+      "skipped": 9,
+      "successRate": 0
     },
     "analysis": {
-      "eligible": 15,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 10,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 15,
-      "successRate": null
+      "skipped": 8,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"

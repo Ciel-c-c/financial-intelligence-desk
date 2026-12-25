@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-25T05:56:31.464Z",
-  "lastSuccessfulAt": "2026-12-25T05:56:31.464Z",
+  "attemptedAt": "2026-12-25T05:56:52.919Z",
+  "lastSuccessfulAt": "2026-12-25T05:56:52.919Z",
   "status": "partial",
   "datasets": [
     {
@@ -36,16 +36,15 @@
       "freshness": "delayed",
       "lastSuccessfulAt": "2026-10-20T04:47:43.770Z",
       "dataAsOf": "2026-10-20T01:53:34.000Z",
-      "nextExpectedAt": "2026-12-25T06:56:31.464Z"
+      "nextExpectedAt": "2026-12-25T06:56:52.919Z"
     },
     {
       "id": "daily-brief",
-      "status": "unavailable",
-      "freshness": "historical",
-      "lastSuccessfulAt": null,
+      "status": "fresh",
+      "freshness": "delayed",
+      "lastSuccessfulAt": "2026-12-25T05:56:52.919Z",
       "dataAsOf": "2026-12-25T02:26:05.000Z",
-      "nextExpectedAt": "2026-12-25T12:17:00.000Z",
-      "fallbackReason": "没有足够的新事实生成简报"
+      "nextExpectedAt": "2026-12-25T12:17:00.000Z"
     }
   ]
 }

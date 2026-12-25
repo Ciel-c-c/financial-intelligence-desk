@@ -1,20 +1,41 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-25T05:56:31.464Z",
-  "lastSuccessfulAt": null,
+  "attemptedAt": "2026-12-25T05:56:52.919Z",
+  "lastSuccessfulAt": "2026-12-25T05:56:52.919Z",
   "dataAsOf": "2026-12-25T02:26:05.000Z",
   "nextExpectedAt": "2026-12-25T12:17:00.000Z",
-  "status": "unavailable",
-  "freshness": "historical",
+  "status": "fresh",
+  "freshness": "delayed",
   "sourceHealth": [],
-  "fallbackReason": "没有足够的新事实生成简报",
   "edition": "close",
-  "generatedAt": "2026-12-25T05:56:31.464Z",
+  "generatedAt": "2026-12-25T05:56:52.919Z",
   "snapshotVersions": {
     "news": "2026-12-25T05:56:31.464Z"
   },
-  "facts": [],
-  "stories": [],
-  "watchItems": [],
-  "invalidationConditions": []
+  "facts": [
+    "阿联酋“间谍酋长”放弃了特朗普家族拟建加密银行的49%股份。",
+    "该加密银行计划与特朗普家族关联。",
+    "民主党人正准备调查阿联酋对World Liberty Financial的投资。",
+    "投资对象是World Liberty Financial公司。",
+    "调查可能涉及此投资对美国政策决策的影响。"
+  ],
+  "stories": [
+    {
+      "id": "4cf623bfea6dce957ee5",
+      "title": "阿联酋“间谍酋长”放弃特朗普家族拟建加密银行49%股份",
+      "publishedAt": "2026-12-25T00:22:25.000Z",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+    }
+  ],
+  "watchItems": [
+    "美国国会是否正式启动对World Liberty Financial的调查",
+    "特朗普家族是否能找到新的外部投资者",
+    "美国监管机构对加密银行的政策动向"
+  ],
+  "invalidationConditions": [
+    "美国政治审查导致项目被迫中止。",
+    "加密金融监管收紧可能影响银行业务模式。",
+    "投资者信心受政治争议冲击，导致资本外流。"
+  ]
 }
