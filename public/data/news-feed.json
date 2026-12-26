@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-26T05:49:12.337Z",
+  "attemptedAt": "2026-12-26T05:49:30.802Z",
   "lastSuccessfulAt": "2026-12-26T05:49:12.337Z",
   "nextExpectedAt": "2026-12-26T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-26T05:49:12.337Z",
   "status": "delayed",
   "latest": [
     {
@@ -51,11 +53,11 @@
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
         "sourceBodyHash": "5ea86f9b74e637ac2ee5a6ae920be7c0e317a31d4c7befb91ead12447ec21c4a",
-        "count": 1,
-        "lastAttemptAt": "2026-12-25T18:41:59.642Z",
+        "count": 2,
+        "lastAttemptAt": "2026-12-26T05:49:12.337Z",
         "rejection": {
           "stage": "analysis",
-          "category": "unsupported-attribution",
+          "category": "personal-impact",
           "fields": []
         }
       },
@@ -125,23 +127,11 @@
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
         "sourceBodyHash": "031cd8824609440c5511f72570a3370b47fd4cee09a9d348ce394e00a9951879",
-        "count": 1,
-        "lastAttemptAt": "2026-12-25T18:41:59.642Z",
-        "auditFindings": [
-          {
-            "category": "causal-gap",
-            "section": "causalEdges",
-            "index": 0
-          },
-          {
-            "category": "causal-gap",
-            "section": "causalEdges",
-            "index": 1
-          }
-        ],
+        "count": 2,
+        "lastAttemptAt": "2026-12-26T05:49:12.337Z",
         "rejection": {
-          "stage": "audit",
-          "category": "audit",
+          "stage": "analysis",
+          "category": "personal-impact",
           "fields": []
         }
       },
@@ -210,11 +200,14 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-25T18:41:59.642Z",
-        "summaryAttempt": 1,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 2,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-length"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-length",
+        "attemptedAt": "2026-12-26T05:49:30.802Z"
       }
     }
   ],
@@ -712,7 +705,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -3986,57 +3980,81 @@
       "error": "Source has not passed registration verification"
     },
     {
-      "id": "groq-summary",
-      "name": "来源事实总结与中文整理",
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 7
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
       "status": "ok",
       "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "52a663a1b66730a717a8",
+      "selectedPublishedAt": "2026-12-25T12:00:00.000Z",
+      "selectedIsCurrent": true
+    },
+    {
+      "id": "groq-summary",
+      "name": "来源事实总结与中文整理",
+      "status": "error",
+      "itemCount": 0,
       "originalSummaries": 0,
-      "attempted": 0,
+      "attempted": 1,
       "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "requests": 5,
+      "rejectionReasons": {
+        "summary-length": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "personal-impact": 2
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 1,
-      "attempted": 0,
+      "attempted": 1,
       "succeeded": 0,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 1,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 0,
+      "successRate": 0
     },
     "analysis": {
-      "eligible": 7,
-      "attempted": 0,
+      "eligible": 3,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 7,
-      "successRate": null
+      "skipped": 1,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
