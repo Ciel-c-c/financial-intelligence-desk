@@ -1,20 +1,37 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-26T17:39:18.228Z",
-  "lastSuccessfulAt": null,
+  "attemptedAt": "2026-12-26T17:39:57.638Z",
+  "lastSuccessfulAt": "2026-12-26T17:39:57.638Z",
   "dataAsOf": "2026-12-26T17:15:53.000Z",
   "nextExpectedAt": "2026-12-27T00:17:00.000Z",
-  "status": "unavailable",
-  "freshness": "historical",
+  "status": "fresh",
+  "freshness": "delayed",
   "sourceHealth": [],
-  "fallbackReason": "没有足够的新事实生成简报",
   "edition": "morning",
-  "generatedAt": "2026-12-26T17:39:18.228Z",
+  "generatedAt": "2026-12-26T17:39:57.638Z",
   "snapshotVersions": {
     "news": "2026-12-26T17:39:18.228Z"
   },
-  "facts": [],
-  "stories": [],
+  "facts": [
+    "巴菲特的子女目前仍在伯克希尔哈撒韦保持控制权。沃伦·E·巴菲特的遗产已成为该公司股份的官方所有者，这些股份约占股东投票权的30%。",
+    "在圣诞前夕，游客在巡航途中看到一艘美国海军军舰出现在古巴附近海域，此举加剧了对可能发动袭击的担忧。美国官员正权衡包括军事行动在内的多种选项。"
+  ],
+  "stories": [
+    {
+      "id": "95ab60a7b362901cb589",
+      "title": "巴菲特的子女暂时仍掌控伯克希尔",
+      "publishedAt": "2026-12-26T13:52:10.000Z",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+    },
+    {
+      "id": "f94863eb66a45614f856",
+      "title": "美国海军军舰在古巴海域被发现，引发袭击担忧",
+      "publishedAt": "2026-12-26T17:15:53.000Z",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+    }
+  ],
   "watchItems": [],
   "invalidationConditions": []
 }

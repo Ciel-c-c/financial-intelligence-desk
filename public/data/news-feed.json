@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-26T17:39:18.228Z",
+  "attemptedAt": "2026-12-26T17:39:57.638Z",
   "lastSuccessfulAt": "2026-12-26T17:39:18.228Z",
   "nextExpectedAt": "2026-12-27T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-26T17:39:18.228Z",
   "status": "delayed",
   "latest": [
     {
@@ -52,7 +54,52 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-26T17:39:57.638Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "sourceUrl": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+        "publishedAt": "2026-12-26T17:15:53.000Z",
+        "sourceHash": "cc211c6ce5f2604a8e44c54395ad5860f8c51903e6648945a7e3e166b5ea7fb1",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-26T17:39:57.638Z",
+        "title": "美国海军军舰在古巴海域被发现，引发袭击担忧",
+        "summary": "在圣诞前夕，游客在巡航途中看到一艘美国海军军舰出现在古巴附近海域，此举加剧了对可能发动袭击的担忧。美国官员正权衡包括军事行动在内的多种选项。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "美国海军军舰在古巴海域被发现，引发对可能袭击的担忧。",
+            "quote": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
+          },
+          {
+            "text": "巡航游客在圣诞前夕看到这艘美国海军舰船，同时美国官员在考虑军事选项。",
+            "quote": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options"
+          },
+          {
+            "text": "美国官员正在权衡可能的军事选项。",
+            "quote": "as U.S. officials weighed possible military options."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "cc211c6ce5f2604a8e44c54395ad5860f8c51903e6648945a7e3e166b5ea7fb1",
+        "count": 1,
+        "lastAttemptAt": "2026-12-26T17:39:18.228Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "language",
+          "fields": [
+            "causalChain"
+          ]
+        }
       }
     },
     {
@@ -103,7 +150,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -152,7 +200,50 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-26T17:39:57.638Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Buffett's children remain in control at Berkshire... for now",
+        "sourceUrl": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+        "publishedAt": "2026-12-26T13:52:10.000Z",
+        "sourceHash": "9b17ce8d837e9a45223cee567a28eab3e14cda6c717598937e7ecb48f12d27f3",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-26T17:39:57.638Z",
+        "title": "巴菲特的子女暂时仍掌控伯克希尔",
+        "summary": "巴菲特的子女目前仍在伯克希尔哈撒韦保持控制权。沃伦·E·巴菲特的遗产已成为该公司股份的官方所有者，这些股份约占股东投票权的30%。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "巴菲特的子女目前仍在伯克希尔掌控权。",
+            "quote": "Buffett's children remain in control at Berkshire... for now"
+          },
+          {
+            "text": "沃伦·E·巴菲特的遗产已成为伯克希尔哈撒韦股份的官方所有者，持有约30%的投票权。",
+            "quote": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the"
+          },
+          {
+            "text": "这些股份约占股东投票权的30%。",
+            "quote": "Hathaway shares representing nearly 30% of the shareholders' voting power."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "9b17ce8d837e9a45223cee567a28eab3e14cda6c717598937e7ecb48f12d27f3",
+        "count": 1,
+        "lastAttemptAt": "2026-12-26T17:39:18.228Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "unsupported-attribution",
+          "fields": []
+        }
       }
     },
     {
@@ -909,7 +1000,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -3984,57 +4076,80 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 8
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "f94863eb66a45614f856",
+      "selectedPublishedAt": "2026-12-26T17:15:53.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 2,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "language": 1,
+        "unsupported-attribution": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 3,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 3,
-      "successRate": null
+      "skipped": 1,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 8,
-      "attempted": 0,
+      "eligible": 3,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 8,
-      "successRate": null
+      "skipped": 1,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
