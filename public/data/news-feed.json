@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-27T18:02:52.300Z",
+  "attemptedAt": "2026-12-27T18:03:17.978Z",
   "lastSuccessfulAt": "2026-12-27T18:02:52.300Z",
   "nextExpectedAt": "2026-12-28T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-27T18:02:52.300Z",
   "status": "delayed",
   "latest": [
     {
@@ -55,7 +57,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -105,7 +108,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -120,27 +124,35 @@
       "fetchedAt": "2026-12-27T18:02:52.300Z",
       "id": "a4c66cb91525010dd06f",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
       "analysisLevels": [
-        "行业"
+        "宏观"
       ],
-      "eventTypes": [],
-      "impactChannels": [],
+      "eventTypes": [
+        "地缘风险"
+      ],
+      "impactChannels": [
+        "汇率"
+      ],
       "regions": [
         "全球"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|iransnuclearacti|2026-12-27",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors."
+        "伊朗的核活动比以前更强劲。",
+        "伊朗原子能组织负责人表示，伊朗没有允许国际检查员进入的计划。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若伊朗继续扩大核活动且不接受检查，地区安全担忧可能上升。",
+        "若国际社会加大外交压力，伊朗可能面临更严厉的制裁或谈判压力。"
+      ],
       "article": {
         "status": "summary",
         "text": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says\nThe head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
@@ -152,11 +164,243 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-27T18:02:52.300Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-12-27T18:03:17.978Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "e7618475f903e39ce8b87c0fbe94104ae829c8136650cc6651a5be1a31e5e699",
+        "count": 1,
+        "lastAttemptAt": "2026-12-27T18:02:52.300Z"
+      },
+      "titleZh": "伊朗核活动更强，拒绝国际检查员",
+      "summaryZh": "伊朗原子能组织负责人称，伊朗的核活动比以前更强劲，并表示没有计划允许国际检查员进入。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "伊朗的核活动比以前更强劲。",
+              "evidence": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says"
+            },
+            {
+              "text": "伊朗原子能组织负责人表示，伊朗没有允许国际检查员进入的计划。",
+              "evidence": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors"
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "全球能源市场",
+            "triggerEvidence": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+            "path": [
+              "核活动加强",
+              "地区紧张升高",
+              "能源价格波动"
+            ],
+            "invalidation": "地区紧张因外交解决而下降"
+          },
+          {
+            "label": "汇率",
+            "score": 2,
+            "audience": "investors",
+            "region": "伊朗",
+            "triggerEvidence": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors",
+            "path": [
+              "拒绝国际检查",
+              "制裁预期上升",
+              "里亚尔贬值"
+            ],
+            "invalidation": "制裁解除或检查接受"
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [
+          {
+            "asset": "原油",
+            "direction": "上行",
+            "reason": "地区核紧张提升供应中断担忧",
+            "condition": "伊朗核活动继续升级且未接受检查",
+            "invalidation": "若出现地区外交降温或核协议签署",
+            "timeframe": "中期"
+          },
+          {
+            "asset": "伊朗里亚尔",
+            "direction": "下行",
+            "reason": "制裁预期加大资本外流压力",
+            "condition": "伊朗坚持不接受国际检查",
+            "invalidation": "若伊朗同意部分检查并获得制裁缓解",
+            "timeframe": "短期"
+          }
+        ],
+        "sourceBodyHash": "e7618475f903e39ce8b87c0fbe94104ae829c8136650cc6651a5be1a31e5e699",
+        "originalTitle": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+        "reviewedAt": "2026-12-27T18:02:52.300Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "a4c66cb91525010dd06f",
+          "title": "伊朗核活动更强，拒绝国际检查员",
+          "summary": "伊朗原子能组织负责人称，伊朗的核活动比以前更强劲，并表示没有计划允许国际检查员进入。",
+          "excerpt": "伊朗的核活动比以前更强劲，且伊朗没有允许国际检查员进入的计划。",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+          "publishedAt": "2026-12-27T13:42:06.000Z",
+          "region": "全球",
+          "topic": "地缘政治/核扩散",
+          "termIds": [],
+          "facts": [
+            "伊朗的核活动比以前更强劲。",
+            "伊朗原子能组织负责人表示，伊朗没有允许国际检查员进入的计划。"
+          ],
+          "consensus": [
+            "核计划升级往往伴随对外部监督的限制"
+          ],
+          "inference": [
+            "若伊朗继续扩大核活动且不接受检查，地区安全担忧可能上升。",
+            "若国际社会加大外交压力，伊朗可能面临更严厉的制裁或谈判压力。"
+          ],
+          "risks": [
+            "国际制裁力度加大可能导致伊朗经济进一步受限。",
+            "地区紧张局势升级可能影响能源市场供应预期。",
+            "内部政治变动可能改变核政策走向。"
+          ],
+          "causalChain": [
+            {
+              "title": "核活动加强",
+              "explanation": "伊朗的核技术和设施投入提升，导致活动强度上升。",
+              "condition": "伊朗持续投入资源于核项目"
+            },
+            {
+              "title": "拒绝国际检查",
+              "explanation": "伊朗官方声明不允许国际原子能机构检查员进入。",
+              "condition": "伊朗坚持不接受外部监督"
+            },
+            {
+              "title": "国际紧张升高",
+              "explanation": "外界对核活动缺乏透明度产生担忧，可能导致外交摩擦。",
+              "condition": "国际社会对核不透明保持警惕"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "家庭装修时偷偷加装未备案的电路",
+            "explanation": "就像家庭在未告知邻居的情况下自行加装电路，表面上提升了功能，但缺乏安全检查会增加火灾风险。此类类比说明技术提升伴随监管缺失的潜在危害，但不等同于所有装修都会出事。"
+          },
+          "why": {
+            "cause": "伊朗核活动强度提升且拒绝外部检查",
+            "mechanisms": [
+              "技术投入提升核能力",
+              "缺乏透明监督加大外部不确定性",
+              "外部压力可能转化为经济或外交制裁"
+            ],
+            "result": "地区安全环境紧张，可能影响能源市场和相关国家的政策取向"
+          },
+          "focus": [
+            "地区安全",
+            "能源供应",
+            "国际制裁动向"
+          ],
+          "marketBet": [
+            "能源价格可能因地区紧张而出现波动",
+            "防务相关企业的订单需求或受关注",
+            "伊朗本币可能因制裁预期承压"
+          ],
+          "expectationGap": "来源未提供任何市场对伊朗核政策的先前共识或预期，故无法比较实际与预期的差异。",
+          "counterView": "也可能出现外交斡旋成功，伊朗在未来接受部分检查，从而缓解紧张局势。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "能源类资产的波动性可能上升，投资者需关注风险敞口。",
+              "why": "地区核紧张提升能源供应不确定性，影响油气价格。",
+              "invalidation": "若国际社会通过外交渠道达成核限制协议，紧张局势缓解，能源价格波动可能下降。",
+              "condition": "若国际社会通过外交渠道达成核限制协议，紧张局势缓解，能源价格波动可能下降。"
+            },
+            {
+              "label": "汇率",
+              "impact": "伊朗里亚尔可能因制裁预期进一步贬值。",
+              "why": "外部制裁通常导致资本外流和本币需求下降。",
+              "invalidation": "若伊朗开放检查并获得部分制裁解除，里亚尔贬值压力可能减弱。",
+              "condition": "若伊朗开放检查并获得部分制裁解除，里亚尔贬值压力可能减弱。"
+            }
+          ],
+          "surface": "伊朗核活动更强，拒绝国际检查员",
+          "next": [
+            "核活动加强",
+            "拒绝国际检查",
+            "国际紧张升高"
+          ],
+          "condition": [
+            "伊朗持续投入资源于核项目",
+            "伊朗坚持不接受外部监督",
+            "国际社会对核不透明保持警惕"
+          ]
+        },
+        "watchItems": [
+          "伊朗是否公布新的核设施或技术进展",
+          "国际原子能机构（IAEA）对伊朗的官方声明或行动",
+          "美国及欧盟对伊朗的制裁政策变化"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "e7618475f903e39ce8b87c0fbe94104ae829c8136650cc6651a5be1a31e5e699",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-27T18:03:17.978Z",
+        "state": "approved"
       }
     },
     {
@@ -206,7 +450,50 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-27T18:03:17.978Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+        "sourceUrl": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+        "publishedAt": "2026-12-27T06:00:01.000Z",
+        "sourceHash": "00dd95745b4477548561538f1ed146f38dd6f72eb273e58e5cbf535617ae2ce6",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-27T18:03:17.978Z",
+        "title": "中国仿制车型逼迫西方车企双线作战",
+        "summary": "中国的仿制车型正迫使西方汽车制造商在两个方面展开竞争。比亚迪正就陆虎卫士（Land Rover Defender）的外观向英国提出设计权挑战；而奇瑞的Jaecoo 7因外形类似路虎揽胜极光（Evoque），并已登上英国新车销量榜首。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "中国的仿制车型正迫使西方汽车制造商在两个方面展开竞争。",
+            "quote": "China's lookalike cars are forcing Western automakers into a fight on two fronts"
+          },
+          {
+            "text": "比亚迪正就陆虎卫士的外观向英国提出设计权挑战，同时奇瑞的Jaecoo 7的外形类似路虎揽胜极光。",
+            "quote": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque,"
+          },
+          {
+            "text": "奇瑞的Jaecoo 7已登上英国新车销量榜首。",
+            "quote": "while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "00dd95745b4477548561538f1ed146f38dd6f72eb273e58e5cbf535617ae2ce6",
+        "count": 1,
+        "lastAttemptAt": "2026-12-27T18:02:52.300Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "unsupported-attribution",
+          "fields": []
+        }
       }
     },
     {
@@ -510,7 +797,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1588,7 +1876,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4511,57 +4800,81 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 10
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "a4c66cb91525010dd06f",
+      "selectedPublishedAt": "2026-12-27T13:42:06.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 1,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "attempted": 2,
+      "generated": 1,
+      "requests": 10,
+      "rejectionReasons": {
+        "summary-audit": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "unsupported-attribution": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 3,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 3,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 1,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 8,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 2,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 8,
-      "successRate": null
+      "skipped": 0,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
