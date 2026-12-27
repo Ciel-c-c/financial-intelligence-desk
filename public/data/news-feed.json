@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-27T05:40:30.201Z",
+  "attemptedAt": "2026-12-27T05:40:57.197Z",
   "lastSuccessfulAt": "2026-12-27T05:40:30.201Z",
   "nextExpectedAt": "2026-12-27T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-27T05:40:30.201Z",
   "status": "delayed",
   "latest": [
     {
@@ -18,25 +20,35 @@
       "fetchedAt": "2026-12-27T05:40:30.201Z",
       "id": "f94863eb66a45614f856",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
-      "eventTypes": [],
-      "impactChannels": [],
+      "analysisLevels": [
+        "宏观"
+      ],
+      "eventTypes": [
+        "地缘风险"
+      ],
+      "impactChannels": [
+        "供需"
+      ],
       "regions": [
-        "全球"
+        "美国"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|usnavywarshipspo|2026-12-26",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options."
+        "美国海军军舰在古巴海域被发现",
+        "圣诞前夜，邮轮乘客看到该舰，官员正评估军事选项"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若美国进一步部署海军力量，地区冲突风险可能上升",
+        "若双方保持克制，紧张局势可能在短期内缓解"
+      ],
       "article": {
         "status": "summary",
         "text": "U.S. Navy warship spotted off Cuba as fears of a strike grow\nCruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
@@ -49,23 +61,213 @@
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
         "sourceBodyHash": "cc211c6ce5f2604a8e44c54395ad5860f8c51903e6648945a7e3e166b5ea7fb1",
-        "count": 1,
-        "lastAttemptAt": "2026-12-26T17:39:18.228Z",
-        "rejection": {
-          "stage": "analysis",
-          "category": "language",
-          "fields": [
-            "causalChain"
-          ]
-        }
+        "count": 2,
+        "lastAttemptAt": "2026-12-27T05:40:30.201Z"
       },
       "queue": {
         "firstSeenAt": "2026-12-26T17:39:18.228Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-27T05:40:57.197Z"
+      },
+      "titleZh": "美国海军军舰在古巴海域被发现，引发地区紧张",
+      "summaryZh": "圣诞前夜，邮轮乘客目击美国海军军舰靠近古巴海岸，美国官员随后评估可能的军事选项，导致地区安全感知上升。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "美国海军军舰在古巴海域被发现",
+              "evidence": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
+            },
+            {
+              "text": "圣诞前夜，邮轮乘客看到该舰，官员正评估军事选项",
+              "evidence": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options"
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 2,
+            "audience": "households",
+            "region": "古巴",
+            "triggerEvidence": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options",
+            "path": [
+              "美国军舰在古巴海域被观察",
+              "美国官员评估军事选项",
+              "地区紧张感上升"
+            ],
+            "invalidation": "若美国撤离舰艇并发布降温声明，旅游需求可能恢复"
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "cc211c6ce5f2604a8e44c54395ad5860f8c51903e6648945a7e3e166b5ea7fb1",
+        "originalTitle": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "reviewedAt": "2026-12-27T05:40:30.201Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "f94863eb66a45614f856",
+          "title": "美国海军军舰在古巴海域被发现，引发地区紧张",
+          "summary": "圣诞前夜，邮轮乘客目击美国海军军舰靠近古巴海岸，美国官员随后评估可能的军事选项，导致地区安全感知上升。",
+          "excerpt": "美国海军军舰在古巴海域被发现，引发地区紧张",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+          "publishedAt": "2026-12-26T21:04:40.000Z",
+          "region": "美股",
+          "topic": "地缘政治军事动态",
+          "termIds": [],
+          "facts": [
+            "美国海军军舰在古巴海域被发现",
+            "圣诞前夜，邮轮乘客看到该舰，官员正评估军事选项"
+          ],
+          "consensus": [
+            "军舰出现常被视为政治信号，可能提升地区紧张感"
+          ],
+          "inference": [
+            "若美国进一步部署海军力量，地区冲突风险可能上升",
+            "若双方保持克制，紧张局势可能在短期内缓解"
+          ],
+          "risks": [
+            "误判导致意外冲突",
+            "旅游业受冲击导致当地经济下滑",
+            "美国与古巴及其盟友关系进一步恶化"
+          ],
+          "causalChain": [
+            {
+              "title": "美国军舰在古巴海域被观察",
+              "explanation": "邮轮乘客目击到美国海军舰艇靠近古巴海岸线",
+              "condition": "观察发生在圣诞前夜"
+            },
+            {
+              "title": "美国官员评估军事选项",
+              "explanation": "目击后美国官方公开讨论可能的军事行动",
+              "condition": "官员公开表态评估选项"
+            },
+            {
+              "title": "地区紧张感上升",
+              "explanation": "军舰出现与官方评估共同提升地区安全不确定性",
+              "condition": "上述两项信息被媒体广泛报道"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "邻居在自家门口停放警车",
+            "explanation": "警车的出现让邻居感到警惕，但并不一定意味着马上会有执法行动；同理，军舰的出现提升警觉但不必然导致冲突。"
+          },
+          "why": {
+            "cause": "美国军舰靠近古巴",
+            "mechanisms": [
+              "提升地区安全感知",
+              "刺激媒体与公众关注",
+              "可能促使相关方调整政策"
+            ],
+            "result": "短期内地区紧张度上升，旅游与投资情绪受抑"
+          },
+          "focus": [
+            "地区安全感知",
+            "旅游业需求",
+            "外交政策走向"
+          ],
+          "marketBet": [
+            "若紧张局势升级，古巴旅游相关服务需求可能下降",
+            "若局势缓和，短期内旅游需求可能快速恢复"
+          ],
+          "expectationGap": "源材料未提供市场对该事件的先前预期，故无法比较实际与预期差异。",
+          "counterView": "也可能是例行巡航，未必暗示任何军事行动意图。",
+          "personalImpact": [
+            {
+              "label": "消费",
+              "impact": "古巴旅游消费需求可能下降",
+              "why": "游客对安全的担忧会抑制预订和消费",
+              "invalidation": "若美国撤离舰艇并发布降温声明，旅游需求可能恢复",
+              "condition": "若美国撤离舰艇并发布降温声明，旅游需求可能恢复"
+            }
+          ],
+          "surface": "美国海军军舰在古巴海域被发现，引发地区紧张",
+          "next": [
+            "美国军舰在古巴海域被观察",
+            "美国官员评估军事选项",
+            "地区紧张感上升"
+          ],
+          "condition": [
+            "观察发生在圣诞前夜",
+            "官员公开表态评估选项",
+            "上述两项信息被媒体广泛报道"
+          ]
+        },
+        "watchItems": [
+          "美国是否发布进一步海军部署声明",
+          "古巴政府的外交回应",
+          "地区其他国家（如委内瑞拉、巴拿马）的安全警示"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "cc211c6ce5f2604a8e44c54395ad5860f8c51903e6648945a7e3e166b5ea7fb1",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-27T05:40:57.197Z",
+        "state": "approved"
       }
     },
     {
@@ -116,7 +318,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -131,25 +334,32 @@
       "fetchedAt": "2026-12-27T05:40:30.201Z",
       "id": "95ab60a7b362901cb589",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
+      "analysisLevels": [
+        "宏观",
+        "行业"
+      ],
       "eventTypes": [],
       "impactChannels": [],
       "regions": [
-        "全球"
+        "美国"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|buffettschildren|2026-12-26",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power."
+        "巴菲特的子女目前仍掌控伯克希尔哈撒韦。",
+        "沃伦·巴菲特遗产已成为官方持有者，拥有约占30%投票权的股份。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "如果遗产继续保持或增加投票权，公司的长期投资策略可能保持稳定",
+        "若投票权被稀释或转让，治理结构可能出现变动"
+      ],
       "article": {
         "status": "summary",
         "text": "Buffett's children remain in control at Berkshire... for now\nThe Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
@@ -162,13 +372,8 @@
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
         "sourceBodyHash": "9b17ce8d837e9a45223cee567a28eab3e14cda6c717598937e7ecb48f12d27f3",
-        "count": 1,
-        "lastAttemptAt": "2026-12-26T17:39:18.228Z",
-        "rejection": {
-          "stage": "analysis",
-          "category": "unsupported-attribution",
-          "fields": []
-        }
+        "count": 2,
+        "lastAttemptAt": "2026-12-27T05:40:30.201Z"
       },
       "factualSummary": {
         "language": "zh",
@@ -208,6 +413,209 @@
       },
       "chineseSummary": {
         "status": "complete"
+      },
+      "titleZh": "巴菲特子女继续掌控伯克希尔哈撒韦，遗产持有约30%投票权",
+      "summaryZh": "沃伦·巴菲特的遗产已成为伯克希尔哈撒韦的官方持股者，拥有约30%的投票权，意味着其子女在公司治理中仍保持主导地位。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "巴菲特的子女目前仍掌控伯克希尔哈撒韦。",
+              "evidence": "Buffett's children remain in control at Berkshire... for now"
+            },
+            {
+              "text": "沃伦·巴菲特遗产已成为官方持有者，拥有约占30%投票权的股份。",
+              "evidence": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the"
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "美国",
+            "triggerEvidence": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the",
+            "path": [
+              "遗产持股确认",
+              "子女控制延续",
+              "公司治理稳定"
+            ],
+            "invalidation": "若投票权被稀释或转让导致控制权下降"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [
+          {
+            "asset": "伯克希尔哈撒韦股票",
+            "direction": "中性",
+            "reason": "当前股权结构未出现明显变动，短期内对股价影响有限",
+            "condition": "投票权比例保持不变",
+            "invalidation": "若出现大规模股份转让或监管干预",
+            "timeframe": "短期至中期"
+          }
+        ],
+        "sourceBodyHash": "9b17ce8d837e9a45223cee567a28eab3e14cda6c717598937e7ecb48f12d27f3",
+        "originalTitle": "Buffett's children remain in control at Berkshire... for now",
+        "reviewedAt": "2026-12-27T05:40:30.201Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "95ab60a7b362901cb589",
+          "title": "巴菲特子女继续掌控伯克希尔哈撒韦，遗产持有约30%投票权",
+          "summary": "沃伦·巴菲特的遗产已成为伯克希尔哈撒韦的官方持股者，拥有约30%的投票权，意味着其子女在公司治理中仍保持主导地位。",
+          "excerpt": "巴菲特的子女目前仍掌控伯克希尔哈撒韦。沃伦·巴菲特遗产已成为官方持有者，拥有约占30%投票权的股份。",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+          "publishedAt": "2026-12-26T13:52:10.000Z",
+          "region": "美股",
+          "topic": "公司治理/股权结构",
+          "termIds": [],
+          "facts": [
+            "巴菲特的子女目前仍掌控伯克希尔哈撒韦。",
+            "沃伦·巴菲特遗产已成为官方持有者，拥有约占30%投票权的股份。"
+          ],
+          "consensus": [
+            "大股东持有大量投票权通常能够维持现有管理层的决策方向"
+          ],
+          "inference": [
+            "如果遗产继续保持或增加投票权，公司的长期投资策略可能保持稳定",
+            "若投票权被稀释或转让，治理结构可能出现变动"
+          ],
+          "risks": [
+            "遗产持股比例因继承人出售或捐赠而下降",
+            "监管机构对家族控制的审查加强",
+            "市场对治理不确定性的担忧导致股价波动"
+          ],
+          "causalChain": [
+            {
+              "title": "遗产持股确认",
+              "explanation": "遗产正式成为伯克希尔哈撒韦的持股实体，拥有约30%投票权",
+              "condition": "已完成遗产登记并获得监管批准"
+            },
+            {
+              "title": "子女控制延续",
+              "explanation": "凭借该投票权，巴菲特子女能够在董事会选举和重大决策中保持主导",
+              "condition": "投票权未被稀释或转让"
+            },
+            {
+              "title": "公司治理稳定",
+              "explanation": "持续的家族控制有助于维持现有的投资哲学和管理风格",
+              "condition": "核心管理层保持不变"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "家庭企业的接班人",
+            "explanation": "就像一家家族企业由子女接手，能够保持创始人的经营理念，但如果子女缺乏兴趣或能力，企业可能面临转型风险。此类类比适用于解释控制权对公司长期策略的影响，但不适用于预测短期股价波动。"
+          },
+          "why": {
+            "cause": "遗产持有的投票权规模",
+            "mechanisms": [
+              "投票权决定董事会构成",
+              "董事会影响公司投资决策",
+              "投资决策影响公司业绩和股价"
+            ],
+            "result": "公司治理的连续性可能支撑长期投资者信心"
+          },
+          "focus": [
+            "治理结构",
+            "投票权分布",
+            "长期投资策略"
+          ],
+          "marketBet": [
+            "若投票权保持，投资者对公司治理的信心可能维持或略有提升",
+            "若投票权被稀释，市场可能对治理不确定性产生担忧"
+          ],
+          "expectationGap": "源材料未提供市场对该股权变动的具体预期，故无法比较实际预期与先前预期的差异。",
+          "counterView": "部分投资者可能认为，即使家族控制，仍需关注公司业绩和行业竞争，治理结构并非唯一决定因素。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "机构和个人投资者对公司治理的信心可能影响持仓决策",
+              "why": "投票权集中在巴菲特子女手中，提供治理连续性，降低治理风险感知",
+              "invalidation": "若子女出售大量股份或出现内部争议，治理连续性下降，投资者信心受挫",
+              "condition": "若子女出售大量股份或出现内部争议，治理连续性下降，投资者信心受挫"
+            }
+          ],
+          "surface": "巴菲特子女继续掌控伯克希尔哈撒韦，遗产持有约30%投票权",
+          "next": [
+            "遗产持股确认",
+            "子女控制延续",
+            "公司治理稳定"
+          ],
+          "condition": [
+            "已完成遗产登记并获得监管批准",
+            "投票权未被稀释或转让",
+            "核心管理层保持不变"
+          ]
+        },
+        "watchItems": [
+          "伯克希尔哈撒韦后续的股权转让公告",
+          "监管部门对大股东控制的审查报告",
+          "公司董事会成员变动情况"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "9b17ce8d837e9a45223cee567a28eab3e14cda6c717598937e7ecb48f12d27f3",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-27T05:40:57.197Z",
+        "state": "approved"
       }
     },
     {
@@ -263,7 +671,43 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-27T05:40:57.197Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "sourceUrl": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+        "publishedAt": "2026-12-26T06:00:01.000Z",
+        "sourceHash": "cac87dc069ba9bfa8547f1e320bb9b80bef95e4d2f2359014d8dff72b072caba",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-27T05:40:57.197Z",
+        "title": "Syz集团2027年十项市场情景预测",
+        "summary": "Syz集团公布了2027年的十项市场情景，其中包括一次针对央行的网络攻击、瑞银（UBS）迁往迈阿密，以及减肥药导致包装食品需求下降。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "Syz集团发布了十项2027年的市场情景预测。",
+            "quote": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027"
+          },
+          {
+            "text": "这些情景之一是针对央行的网络攻击。",
+            "quote": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills"
+          },
+          {
+            "text": "另一情景是瑞银（UBS）搬迁至迈阿密。",
+            "quote": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills"
+          },
+          {
+            "text": "还有情景预测减肥药会削减包装食品的需求。",
+            "quote": "cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand"
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       }
     }
   ],
@@ -964,7 +1408,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4039,57 +4484,79 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 8
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "f94863eb66a45614f856",
+      "selectedPublishedAt": "2026-12-26T21:04:40.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 1,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "attempted": 2,
+      "generated": 1,
+      "requests": 10,
+      "rejectionReasons": {
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
+      "itemCount": 2,
+      "attempted": 2,
       "rejected": 0,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 2,
+        "audit": 2
       },
       "rejectionReasons": {}
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 2,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 2,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 0,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 8,
-      "attempted": 0,
-      "succeeded": 0,
+      "eligible": 3,
+      "attempted": 2,
+      "succeeded": 2,
       "rejected": 0,
       "failed": 0,
-      "skipped": 8,
-      "successRate": null
+      "skipped": 1,
+      "successRate": 1
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
