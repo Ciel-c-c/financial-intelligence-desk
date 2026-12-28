@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-28T06:22:12.574Z",
+  "attemptedAt": "2026-12-28T06:22:42.526Z",
   "lastSuccessfulAt": "2026-12-28T06:22:12.574Z",
   "nextExpectedAt": "2026-12-28T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-28T06:22:12.574Z",
   "status": "delayed",
   "latest": [
     {
@@ -54,7 +56,48 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-28T06:22:42.526Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+        "sourceUrl": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+        "publishedAt": "2026-12-28T06:00:01.000Z",
+        "sourceHash": "46a52c859f854dd0e029dfead9c027d03b284c53afc2cef707db034d47a2f060",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-28T06:22:42.526Z",
+        "title": "超富2027投资倾向与回避领域",
+        "summary": "2027年，全球最富有的投资者在投资选择上表现出更为审慎的态度，尤其在人工智能项目上趋向挑选，而对私人信贷的前景则出现了意见分歧。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "文章聚焦2027年全球超级富豪的投资方向及他们所规避的领域。",
+            "quote": "How the world’s super rich are investing in 2027 — and what they’re avoiding"
+          },
+          {
+            "text": "这些财富最高的投资者在2027年对人工智能的投资变得更为挑剔，同时对私人信贷的看法出现了分歧。",
+            "quote": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "46a52c859f854dd0e029dfead9c027d03b284c53afc2cef707db034d47a2f060",
+        "count": 1,
+        "lastAttemptAt": "2026-12-28T06:22:12.574Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "marketSignals"
+          ]
+        }
       }
     },
     {
@@ -100,11 +143,29 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-28T06:22:12.574Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-28T06:22:42.526Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "b2ec848f3ab8d9680f14bc60e2324990171d5f11f42e74a01ddb46e2299f19bf",
+        "count": 1,
+        "lastAttemptAt": "2026-12-28T06:22:12.574Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "title",
+            "summary",
+            "excerpt"
+          ]
+        }
       }
     },
     {
@@ -484,7 +545,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1264,7 +1326,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2342,7 +2405,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5127,57 +5191,81 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 12
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "1687a3108d14e90c768a",
+      "selectedPublishedAt": "2026-12-28T06:00:01.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 1,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "attempted": 2,
+      "generated": 1,
+      "requests": 9,
+      "rejectionReasons": {
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "numbers": 2
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 9,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 9,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 7,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 12,
-      "attempted": 0,
+      "eligible": 8,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 12,
-      "successRate": null
+      "skipped": 6,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
