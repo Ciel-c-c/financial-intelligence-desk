@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-28T22:24:32.058Z",
+  "attemptedAt": "2026-12-28T22:24:57.727Z",
   "lastSuccessfulAt": "2026-12-28T22:24:32.058Z",
   "nextExpectedAt": "2026-12-29T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-28T22:24:32.058Z",
   "status": "delayed",
   "latest": [
     {
@@ -18,27 +20,38 @@
       "fetchedAt": "2026-12-28T22:24:32.058Z",
       "id": "f4000a87edc0dcf9da5c",
       "verificationStatus": "official",
-      "titleZh": "【专题报道】人工智能让预警跑在台风前面",
-      "summaryZh": "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。但技术能否真正发挥作用，关键不仅在于预测得有多准确，更在于预警能否及时抵达最脆弱的社区，并转化为实际行动。",
+      "titleZh": "人工智能让预警跑在台风前面",
+      "summaryZh": "人工智能被用于预测台风和极端高温，并帮助数千个村庄提前做好防灾准备，但其实际效果取决于预警能否及时送达最脆弱社区并转化为行动。",
       "translationStatus": "original-zh",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
+      "analysisLevels": [
+        "宏观"
+      ],
       "eventTypes": [],
-      "impactChannels": [],
+      "impactChannels": [
+        "供需"
+      ],
       "regions": [
         "全球"
       ],
       "importanceScore": 70,
       "continuingImpactScore": 40,
       "clusterId": "undefined|专题报道人工智能让预警跑在台风前|2026-12-28",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。但技术能否真正发挥作用，关键不仅在于预测得有多准确，更在于预警能否及时抵达最脆弱的社区，并转化为实际行动。"
+        "人工智能可用于预测台风和极端高温。",
+        "人工智能帮助数千个村庄提前做好防灾准备。",
+        "人工智能为气候适应和防灾减灾开辟了新可能。",
+        "技术能否发挥作用取决于预警能否及时抵达最脆弱社区并转化为行动。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "如果预警平台与当地通讯网络对接顺畅，社区可在灾害来临前采取防护措施。",
+        "若社区缺乏应急资源，即使收到预警也难以转化为有效行动。",
+        "政策支持和资金投入提升预警系统覆盖范围，可进一步扩大受益村庄数量。"
+      ],
       "article": {
         "status": "summary",
         "text": "【专题报道】人工智能让预警跑在台风前面\n从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。但技术能否真正发挥作用，关键不仅在于预测得有多准确，更在于预警能否及时抵达最脆弱的社区，并转化为实际行动。",
@@ -66,6 +79,235 @@
         "summary": "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。但技术能否真正发挥作用，关键不仅在于预测得有多准确，更在于预警能否及时抵达最脆弱的社区，并转化为实际行动。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "8550b20af2504b97d2abcc4a5dc1abb576e9d24459336e36268fd9b50b4763b4",
+        "count": 1,
+        "lastAttemptAt": "2026-12-28T22:24:32.058Z"
+      },
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "人工智能可用于预测台风和极端高温。",
+              "evidence": "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。"
+            },
+            {
+              "text": "人工智能帮助数千个村庄提前做好防灾准备。",
+              "evidence": "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。"
+            },
+            {
+              "text": "人工智能为气候适应和防灾减灾开辟了新可能。",
+              "evidence": "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。"
+            },
+            {
+              "text": "技术能否发挥作用取决于预警能否及时抵达最脆弱社区并转化为行动。",
+              "evidence": "但技术能否真正发挥作用，关键不仅在于预测得有多准确，更在于预警能否及时抵达最脆弱的社区，并转化为实际行动。"
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "全球",
+            "triggerEvidence": "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。",
+            "path": [
+              "AI预测提升",
+              "预警生成",
+              "项目扩张",
+              "资本流入"
+            ],
+            "invalidation": "资金支持不足或技术误报导致项目停滞"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [
+          {
+            "asset": "AI防灾技术公司股票",
+            "direction": "上行",
+            "reason": "项目落地数量增加，预期收入提升",
+            "condition": "预警信息传递效率得到验证",
+            "invalidation": "若项目资金链断裂或技术误报率上升",
+            "timeframe": "中期"
+          }
+        ],
+        "sourceBodyHash": "8550b20af2504b97d2abcc4a5dc1abb576e9d24459336e36268fd9b50b4763b4",
+        "originalTitle": "【专题报道】人工智能让预警跑在台风前面",
+        "reviewedAt": "2026-12-28T22:24:32.058Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "f4000a87edc0dcf9da5c",
+          "title": "人工智能让预警跑在台风前面",
+          "summary": "人工智能被用于预测台风和极端高温，并帮助数千个村庄提前做好防灾准备，但其实际效果取决于预警能否及时送达最脆弱社区并转化为行动。",
+          "excerpt": "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。但技术能否真正发挥作用，关键不仅在于预测得有多准确，更在于预警能否及时抵达最脆弱的社区，并转化为实际行动。",
+          "sourceName": "UN News",
+          "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143361",
+          "publishedAt": "2026-12-28T12:00:00.000Z",
+          "region": "全球",
+          "topic": "气候适应与防灾减灾",
+          "termIds": [],
+          "facts": [
+            "人工智能可用于预测台风和极端高温。",
+            "人工智能帮助数千个村庄提前做好防灾准备。",
+            "人工智能为气候适应和防灾减灾开辟了新可能。",
+            "技术能否发挥作用取决于预警能否及时抵达最脆弱社区并转化为行动。"
+          ],
+          "consensus": [
+            "AI技术提升了极端天气的预测精度。",
+            "预警信息的及时传递是防灾减灾成效的关键因素。"
+          ],
+          "inference": [
+            "如果预警平台与当地通讯网络对接顺畅，社区可在灾害来临前采取防护措施。",
+            "若社区缺乏应急资源，即使收到预警也难以转化为有效行动。",
+            "政策支持和资金投入提升预警系统覆盖范围，可进一步扩大受益村庄数量。"
+          ],
+          "risks": [
+            "预警信息传输延迟或失效导致行动滞后。",
+            "数据质量不足或模型误差导致误报/漏报。",
+            "当地应急能力不足削弱预警转化为实际防护的效果。"
+          ],
+          "causalChain": [
+            {
+              "title": "AI气象模型提升预测",
+              "explanation": "机器学习算法分析历史气象数据，提升台风和极端高温的预测准确度。",
+              "condition": "模型训练数据充分且实时更新"
+            },
+            {
+              "title": "生成预警信息",
+              "explanation": "基于预测结果自动生成灾害预警，包含时间、路径和强度等要素。",
+              "condition": "预测误差在可接受范围内"
+            },
+            {
+              "title": "预警信息快速传递",
+              "explanation": "通过移动网络、广播和社区平台将预警送达最脆弱的村庄。",
+              "condition": "通讯基础设施覆盖到目标社区"
+            },
+            {
+              "title": "社区采取防灾行动",
+              "explanation": "村庄依据预警组织撤离、加固设施或启动应急预案。",
+              "condition": "社区拥有必要的防灾资源和组织能力"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "提前布置的防火墙",
+            "explanation": "就像在建筑物四周提前安装防火墙可以在火灾来临时阻止蔓延，AI预警系统若能提前到达最脆弱社区，可在灾害发生前阻止损失扩大。该类比适用于信息提前、行动提前的情形，但不适用于灾害本身不可控的自然因素。"
+          },
+          "why": {
+            "cause": "预警信息的时效性和覆盖面决定防灾效果",
+            "mechanisms": [
+              "AI提升预测准确度",
+              "数字平台加速信息传递",
+              "社区组织能力转化信息为行动"
+            ],
+            "result": "受灾风险降低，经济损失和人员伤亡可能显著下降"
+          },
+          "focus": [
+            "预测技术的可靠性",
+            "信息传递渠道的覆盖",
+            "社区应急响应能力"
+          ],
+          "marketBet": [
+            "AI防灾技术的应用规模将继续扩大",
+            "政府和国际组织对防灾预警系统的资金支持可能增加",
+            "相关硬件和软件供应链需求将出现增长趋势"
+          ],
+          "expectationGap": "来源未提供市场对AI防灾技术普及速度的具体预期，故无法对比实际与先前的共识。",
+          "counterView": "若当地通讯基础设施薄弱或社区缺乏组织能力，即使预警准确也可能难以转化为有效防护，导致技术效用受限。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "对AI防灾技术和相关平台的投资可能受益于项目扩张。",
+              "why": "随着更多村庄加入预警体系，相关软硬件需求上升，吸引资本进入。",
+              "invalidation": "若政府或国际组织的资金支持不足，项目规模增长受限，投资回报下降。",
+              "condition": "若政府或国际组织的资金支持不足，项目规模增长受限，投资回报下降。"
+            }
+          ],
+          "surface": "人工智能让预警跑在台风前面",
+          "next": [
+            "AI气象模型提升预测",
+            "生成预警信息",
+            "预警信息快速传递",
+            "社区采取防灾行动"
+          ],
+          "condition": [
+            "模型训练数据充分且实时更新",
+            "预测误差在可接受范围内",
+            "通讯基础设施覆盖到目标社区",
+            "社区拥有必要的防灾资源和组织能力"
+          ]
+        },
+        "watchItems": [
+          "AI气象模型的实际预测误差率",
+          "预警信息在农村地区的送达时效",
+          "地方政府对防灾预警系统的资金投入",
+          "社区应急资源储备和演练频率"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "8550b20af2504b97d2abcc4a5dc1abb576e9d24459336e36268fd9b50b4763b4",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-28T22:24:57.727Z",
+        "state": "approved"
       }
     },
     {
@@ -129,6 +371,19 @@
         "summary": "联合国秘书长古特雷斯周一对有关苏丹准军事组织快速支援部队从埃塞俄比亚对苏丹盖达雷夫州境内目标发动跨境地面进攻和无人机袭击的报道表示严重关切，并对交火对边境两侧社区造成的影响深感忧虑。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "d31a1caed9ed513c425b874d114ece8d59daeb55369b46fd01b0554ae0ea7746",
+        "count": 1,
+        "lastAttemptAt": "2026-12-28T22:24:32.058Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "impact-assessment",
+          "fields": [
+            "personalImpact[0].score"
+          ]
+        }
       }
     },
     {
@@ -287,7 +542,35 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-28T22:24:57.727Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+        "sourceUrl": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+        "publishedAt": "2026-12-28T16:52:31.000Z",
+        "sourceHash": "be6ee3df3a7649b7b971c5adfb95113ccdb40816c856c348f019d99aabb10815",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-28T22:24:57.727Z",
+        "title": "FAA禁止美国商业航班进入古巴领空，航班改道",
+        "summary": "美国联邦航空局因一起袭击事件禁止所有美国商业航班飞越古巴领空，相关航班被迫改道。美国航空公司在美古航线中运营的航班数量最多，领先其他美国航空公司。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "美国联邦航空局因一起袭击事件禁止所有美国商业航班飞越古巴领空，相关航班被迫改道。",
+            "quote": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted"
+          },
+          {
+            "text": "美国航空公司在美古航线中运营的航班数量最多，领先其他美国航空公司。",
+            "quote": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       }
     },
     {
@@ -337,11 +620,14 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-28T22:24:32.058Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-28T22:24:57.727Z"
       }
     },
     {
@@ -448,7 +734,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5883,57 +6170,81 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 14
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "f4000a87edc0dcf9da5c",
+      "selectedPublishedAt": "2026-12-28T12:00:00.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 3,
-      "originalSummaries": 3,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 9,
+      "rejectionReasons": {
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "impact-assessment": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 17,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 17,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 15,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 25,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 20,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 25,
-      "successRate": null
+      "skipped": 18,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"

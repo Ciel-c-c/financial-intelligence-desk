@@ -1,26 +1,29 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-28T22:24:32.058Z",
-  "lastSuccessfulAt": "2026-12-28T22:24:32.058Z",
+  "attemptedAt": "2026-12-28T22:24:57.727Z",
+  "lastSuccessfulAt": "2026-12-28T22:24:57.727Z",
   "dataAsOf": "2026-12-28T22:02:35.000Z",
   "nextExpectedAt": "2026-12-29T00:17:00.000Z",
   "status": "fresh",
   "freshness": "delayed",
   "sourceHealth": [],
   "edition": "morning",
-  "generatedAt": "2026-12-28T22:24:32.058Z",
+  "generatedAt": "2026-12-28T22:24:57.727Z",
   "snapshotVersions": {
     "news": "2026-12-28T22:24:32.058Z"
   },
   "facts": [
-    "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。但技术能否真正发挥作用，关键不仅在于预测得有多准确，更在于预警能否及时抵达最脆弱的社区，并转化为实际行动。",
+    "人工智能可用于预测台风和极端高温。",
+    "人工智能帮助数千个村庄提前做好防灾准备。",
+    "人工智能为气候适应和防灾减灾开辟了新可能。",
+    "技术能否发挥作用取决于预警能否及时抵达最脆弱社区并转化为行动。",
     "2027年，全球最富有的投资者在投资选择上表现出更为审慎的态度，尤其在人工智能项目上趋向挑选，而对私人信贷的前景则出现了意见分歧。",
-    "联合国秘书长古特雷斯周一对有关苏丹准军事组织快速支援部队从埃塞俄比亚对苏丹盖达雷夫州境内目标发动跨境地面进攻和无人机袭击的报道表示严重关切，并对交火对边境两侧社区造成的影响深感忧虑。"
+    "美国联邦航空局因一起袭击事件禁止所有美国商业航班飞越古巴领空，相关航班被迫改道。美国航空公司在美古航线中运营的航班数量最多，领先其他美国航空公司。"
   ],
   "stories": [
     {
       "id": "f4000a87edc0dcf9da5c",
-      "title": "【专题报道】人工智能让预警跑在台风前面",
+      "title": "人工智能让预警跑在台风前面",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "sourceName": "UN News",
       "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143361"
@@ -31,6 +34,13 @@
       "publishedAt": "2026-12-28T06:00:01.000Z",
       "sourceName": "CNBC",
       "sourceUrl": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html"
+    },
+    {
+      "id": "4dabfa426ef7dbbdd5ab",
+      "title": "FAA禁止美国商业航班进入古巴领空，航班改道",
+      "publishedAt": "2026-12-28T16:52:31.000Z",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
     },
     {
       "id": "7d9349c33efdd9e417ae",
@@ -47,6 +57,15 @@
       "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143419"
     }
   ],
-  "watchItems": [],
-  "invalidationConditions": []
+  "watchItems": [
+    "AI气象模型的实际预测误差率",
+    "预警信息在农村地区的送达时效",
+    "地方政府对防灾预警系统的资金投入",
+    "社区应急资源储备和演练频率"
+  ],
+  "invalidationConditions": [
+    "预警信息传输延迟或失效导致行动滞后。",
+    "数据质量不足或模型误差导致误报/漏报。",
+    "当地应急能力不足削弱预警转化为实际防护的效果。"
+  ]
 }
