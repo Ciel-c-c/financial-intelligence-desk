@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-29T19:55:27.736Z",
+  "attemptedAt": "2026-12-29T19:55:58.321Z",
   "lastSuccessfulAt": "2026-12-29T19:55:27.736Z",
   "nextExpectedAt": "2026-12-30T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-29T19:55:27.736Z",
   "status": "delayed",
   "latest": [
     {
@@ -70,6 +72,19 @@
         "summary": "联合国粮食及农业组织周二发布的《2025年全球林产品事实与数据》显示，2025年全球林产品贸易趋于稳定，结束了疫情后的下滑态势。全球木材、纸浆和纸制品国际贸易额增长0.3%，达到4890亿美元，但仍低于2022年创下的5490亿美元历史最高纪录。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "1b95aa31b4b89e702440044788d8dde8c056004804d3d2b526191318238ca378",
+        "count": 1,
+        "lastAttemptAt": "2026-12-29T19:55:27.736Z",
+        "rejection": {
+          "stage": "evidence",
+          "category": "facts",
+          "fields": [
+            "facts[1].numbers"
+          ]
+        }
       }
     },
     {
@@ -133,6 +148,19 @@
         "summary": "联合国秘书长古特雷斯周二在安理会关于古巴问题的紧急会议上发表讲话，谴责美国对古巴发动军事打击，指出这些行动违反国际法。他呼吁美国和古巴政府保持克制，充分利用外交渠道，通过对话和平解决分歧。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "9a02b913c2649b934f96d1c0d643277ba1dc9d7a1077261aabadb4e11e531e09",
+        "count": 1,
+        "lastAttemptAt": "2026-12-29T19:55:27.736Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "numbers",
+          "fields": [
+            "marketSignals"
+          ]
+        }
       }
     },
     {
@@ -188,7 +216,39 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-29T19:55:58.321Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Starbucks to test new food items in 2027 as turnaround gains steam",
+        "sourceUrl": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+        "publishedAt": "2026-12-29T14:03:05.000Z",
+        "sourceHash": "a1619492e90bae38be9ce038a4f9a1b7391a970aeb1fb32530c4d66f5308a66c",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-29T19:55:58.321Z",
+        "title": "星巴克将在2027年测试新食品",
+        "summary": "星巴克计划于2027年开展新食品试点，重点包括受披萨启发的小吃、烘焙类产品以及早餐三明治的改版，以推动业务复苏。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "星巴克将在2027年测试新食品。",
+            "quote": "Starbucks to test new food items in 2027 as turnaround gains steam"
+          },
+          {
+            "text": "试点的食品包括受披萨启发的小吃、烘焙产品和早餐三明治的更新。",
+            "quote": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the"
+          },
+          {
+            "text": "其中烘焙产品和早餐三明治的更新列入计划。",
+            "quote": "bakery items and breakfast sandwich updates on the list."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       }
     },
     {
@@ -236,11 +296,14 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-29T19:55:27.736Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-29T19:55:58.321Z"
       }
     },
     {
@@ -291,7 +354,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -549,7 +613,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5892,57 +5957,82 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 14
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "e3d4082888215c9b1cf0",
+      "selectedPublishedAt": "2026-12-29T12:00:00.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 2,
-      "originalSummaries": 2,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 7,
+      "rejectionReasons": {
+        "translation-unavailable": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 1,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "facts": 1,
+        "numbers": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 17,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 17,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 15,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 25,
-      "attempted": 0,
+      "eligible": 19,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 25,
-      "successRate": null
+      "skipped": 17,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
