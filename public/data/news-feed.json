@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-29T07:01:22.462Z",
+  "attemptedAt": "2026-12-29T07:01:48.299Z",
   "lastSuccessfulAt": "2026-12-29T07:01:22.462Z",
   "nextExpectedAt": "2026-12-29T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-29T07:01:22.462Z",
   "status": "delayed",
   "latest": [
     {
@@ -54,7 +56,52 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-29T07:01:48.299Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+        "sourceUrl": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+        "publishedAt": "2026-12-29T06:20:47.000Z",
+        "sourceHash": "adc4fac400f902e4ac8bfb303c6dbc92edcb23f1be1f4bcd10c39da1e722b045",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-29T07:01:48.299Z",
+        "title": "八张图解2026年全球市场：从燃油危机到AI热潮",
+        "summary": "该报道通过八张图表展示了2026年全球市场的主要变化，内容涉及石油、航空燃油、英伟达、黄金和政府债券等板块，并指出伊朗战争和人工智能热潮是推动这些变化的关键因素。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "文章标题为《From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets》。",
+            "quote": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets"
+          },
+          {
+            "text": "八张图表涵盖石油、航空燃油、英伟达、黄金和政府债券等领域，展示伊朗战争和AI热潮对市场的影响。",
+            "quote": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped"
+          },
+          {
+            "text": "这些图表显示的市场重塑发生在2026年。",
+            "quote": "charts show how the Iran war and the AI boom reshaped global markets in 2026."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "adc4fac400f902e4ac8bfb303c6dbc92edcb23f1be1f4bcd10c39da1e722b045",
+        "count": 1,
+        "lastAttemptAt": "2026-12-29T07:01:22.462Z",
+        "rejection": {
+          "stage": "evidence",
+          "category": "facts",
+          "fields": [
+            "facts[0].numbers"
+          ]
+        }
       }
     },
     {
@@ -100,11 +147,27 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-29T07:01:22.462Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "paired-evidence"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "paired-evidence",
+        "attemptedAt": "2026-12-29T07:01:48.299Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "ec78991c0aae6468b3b7c02d46713b7939d20d6b8f77756bd820ff09243e7d52",
+        "count": 1,
+        "lastAttemptAt": "2026-12-29T07:01:22.462Z",
+        "rejection": {
+          "stage": "evidence",
+          "category": "facts",
+          "fields": [
+            "facts[1].numbers"
+          ]
+        }
       }
     },
     {
@@ -1043,7 +1106,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5854,57 +5918,81 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 15
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "7f7bfae1f1edaec2af38",
+      "selectedPublishedAt": "2026-12-29T06:20:47.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 1,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "attempted": 2,
+      "generated": 1,
+      "requests": 5,
+      "rejectionReasons": {
+        "paired-evidence": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
         "evidence": 0,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "facts": 2
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 17,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 17,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 15,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 23,
-      "attempted": 0,
+      "eligible": 18,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 23,
-      "successRate": null
+      "skipped": 16,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
