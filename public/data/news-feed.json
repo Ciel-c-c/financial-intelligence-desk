@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-30T23:40:58.095Z",
+  "attemptedAt": "2026-12-30T23:41:30.211Z",
   "lastSuccessfulAt": "2026-12-30T23:40:58.095Z",
   "nextExpectedAt": "2026-12-31T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-30T23:40:58.095Z",
   "status": "delayed",
   "latest": [
     {
@@ -19,26 +21,35 @@
       "id": "de3cc399abec168703f5",
       "verificationStatus": "official",
       "titleZh": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员",
-      "summaryZh": "联合国秘书长古特雷斯周三发表声明，呼吁也门胡塞事实上的当局立即无条件释放所有被任意拘留的联合国和人道主义人员，并允许对所有被拘留人员进行无障碍探视，提供适当的医疗护理，确保他们定期与家人联系。",
+      "summaryZh": "联合国秘书长古特雷斯要求也门胡塞当局立即释放所有被任意拘留的联合国及人道主义工作人员，并保障探视、医疗和与家属联系。",
       "translationStatus": "original-zh",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
-      "eventTypes": [],
-      "impactChannels": [],
+      "analysisLevels": [
+        "宏观"
+      ],
+      "eventTypes": [
+        "地缘风险"
+      ],
+      "impactChannels": [
+        "供需"
+      ],
       "regions": [
         "全球"
       ],
       "importanceScore": 70,
       "continuingImpactScore": 40,
       "clusterId": "undefined|古特雷斯呼吁立即无条件释放被胡塞|2026-12-30",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "联合国秘书长古特雷斯周三发表声明，呼吁也门胡塞事实上的当局立即无条件释放所有被任意拘留的联合国和人道主义人员，并允许对所有被拘留人员进行无障碍探视，提供适当的医疗护理，确保他们定期与家人联系。"
+        "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若胡塞当局同意释放，联合国人道援助可恢复正常运作",
+        "若拘留继续，可能导致国际援助渠道受阻，危机加深"
+      ],
       "article": {
         "status": "summary",
         "text": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员\n联合国秘书长古特雷斯周三发表声明，呼吁也门胡塞事实上的当局立即无条件释放所有被任意拘留的联合国和人道主义人员，并允许对所有被拘留人员进行无障碍探视，提供适当的医疗护理，确保他们定期与家人联系。",
@@ -66,6 +77,199 @@
         "summary": "联合国秘书长古特雷斯周三发表声明，呼吁也门胡塞事实上的当局立即无条件释放所有被任意拘留的联合国和人道主义人员，并允许对所有被拘留人员进行无障碍探视，提供适当的医疗护理，确保他们定期与家人联系。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "ec33bf79711aa4da475c13f5a90a79e0fe0c1c9df8b5ede2d3b0ce2eae3e2412",
+        "count": 1,
+        "lastAttemptAt": "2026-12-30T23:40:58.095Z"
+      },
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员",
+              "evidence": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员"
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "也门",
+            "triggerEvidence": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员",
+            "path": [
+              "任意拘留",
+              "人道行动受阻",
+              "项目延期"
+            ],
+            "invalidation": "若全部释放并确保安全"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "ec33bf79711aa4da475c13f5a90a79e0fe0c1c9df8b5ede2d3b0ce2eae3e2412",
+        "originalTitle": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员",
+        "reviewedAt": "2026-12-30T23:40:58.095Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "de3cc399abec168703f5",
+          "title": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员",
+          "summary": "联合国秘书长古特雷斯要求也门胡塞当局立即释放所有被任意拘留的联合国及人道主义工作人员，并保障探视、医疗和与家属联系。",
+          "excerpt": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员，并允许对所有被拘留人员进行无障碍探视，提供适当的医疗护理，确保他们定期与家人联系。",
+          "sourceName": "UN News",
+          "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143425",
+          "publishedAt": "2026-12-30T12:00:00.000Z",
+          "region": "全球",
+          "topic": "人道主义/国际关系",
+          "termIds": [],
+          "facts": [
+            "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员"
+          ],
+          "consensus": [
+            "任意拘留削弱人道主义行动的有效性"
+          ],
+          "inference": [
+            "若胡塞当局同意释放，联合国人道援助可恢复正常运作",
+            "若拘留继续，可能导致国际援助渠道受阻，危机加深"
+          ],
+          "risks": [
+            "胡塞当局拒绝释放导致人道危机恶化",
+            "国际社会对也门局势的关注度下降",
+            "人道援助人员安全风险上升"
+          ],
+          "causalChain": [
+            {
+              "title": "任意拘留",
+              "explanation": "胡塞武装对联合国及人道工作人员进行任意拘留",
+              "condition": "胡塞当局未改变拘留政策"
+            },
+            {
+              "title": "人道行动受阻",
+              "explanation": "被拘留导致现场救援、物资分发受限",
+              "condition": "拘留人员未获释放"
+            },
+            {
+              "title": "危机加深",
+              "explanation": "援助不足使平民生活条件恶化，冲突风险上升",
+              "condition": "人道援助持续受限"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "医院的急诊室被锁门",
+            "explanation": "如果急诊室被锁，病人无法及时得到救治，整体健康危机会扩大；同理，联合国工作人员被拘留会阻碍紧急人道救援。该类比不适用于非紧急项目的长期发展计划。"
+          },
+          "why": {
+            "cause": "联合国工作人员被任意拘留",
+            "mechanisms": [
+              "现场救援能力下降",
+              "物资分发受阻",
+              "国际援助信心受挫"
+            ],
+            "result": "也门人道危机可能进一步恶化，影响地区稳定"
+          },
+          "focus": [
+            "人道援助的可及性",
+            "国际组织的操作安全",
+            "地区安全环境"
+          ],
+          "marketBet": [
+            "若释放顺利，国际援助项目将恢复，相关人道基金需求上升",
+            "若拘留持续，援助机构可能重新评估在也门的投入，导致资金流出"
+          ],
+          "expectationGap": "来源未提供任何市场对该事件的预期或共识，故无法比较实际与先前预期的差异。",
+          "counterView": "也可能出现胡塞当局在未公开声明的情况下，逐步放宽对部分工作人员的限制，从而部分恢复人道行动。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "国际援助项目延期可能导致对也门重建相关的外部投资计划推迟或缩减。",
+              "why": "被拘留的联合国人员限制了现场评估和项目启动，投资者对项目可行性持观望。",
+              "invalidation": "若胡塞当局全部释放并保证安全，项目可恢复，投资延迟效应消失。",
+              "condition": "若胡塞当局全部释放并保证安全，项目可恢复，投资延迟效应消失。"
+            }
+          ],
+          "surface": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员",
+          "next": [
+            "任意拘留",
+            "人道行动受阻",
+            "危机加深"
+          ],
+          "condition": [
+            "胡塞当局未改变拘留政策",
+            "拘留人员未获释放",
+            "人道援助持续受限"
+          ]
+        },
+        "watchItems": [
+          "胡塞当局是否发布释放声明",
+          "联合国是否组织实地探视",
+          "国际媒体对拘留情况的后续报道"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "ec33bf79711aa4da475c13f5a90a79e0fe0c1c9df8b5ede2d3b0ce2eae3e2412",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-30T23:41:30.211Z",
+        "state": "approved"
       }
     },
     {
@@ -121,7 +325,49 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-30T23:41:30.211Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Restaurant bankruptcies hit record high in 2026",
+        "sourceUrl": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+        "publishedAt": "2026-12-30T17:39:28.000Z",
+        "sourceHash": "b14617c0a5ba69132f526c358a0178c9131dba376cd5a665f8eb69a918bdbc7e",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-30T23:41:30.211Z",
+        "title": "餐厅破产案件创纪录高位",
+        "summary": "2026年餐厅破产案件数量创下历史新高，至少有790起登记，数据来源于BankruptcyData。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "2026年餐厅破产案件创下历史新高。",
+            "quote": "Restaurant bankruptcies hit record high in 2026"
+          },
+          {
+            "text": "2026年餐厅破产案件至少有790起，数据来源于BankruptcyData。",
+            "quote": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "b14617c0a5ba69132f526c358a0178c9131dba376cd5a665f8eb69a918bdbc7e",
+        "count": 1,
+        "lastAttemptAt": "2026-12-30T23:40:58.095Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "language",
+          "fields": [
+            "title",
+            "excerpt"
+          ]
+        }
       }
     },
     {
@@ -175,7 +421,39 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-30T23:41:30.211Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+        "sourceUrl": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+        "publishedAt": "2026-12-30T23:13:14.000Z",
+        "sourceHash": "6e3d414241ba66e7e5a345751011d131291ae622990ac7e70e39a7ba25900194",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-30T23:41:30.211Z",
+        "title": "斯里兰卡将首度开展游客空中出租车服务",
+        "summary": "斯里兰卡将成为首个让游客乘坐空中出租车的国家。中国的空中出租车公司亿航于本周三获斯里兰卡颁发航空运营证书，这是该公司首次在中国境外取得此类证书。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "斯里兰卡将成为首个让游客乘坐空中出租车的国家。",
+            "quote": "This tiny Asian country is set to be the first to fly tourists in air taxis"
+          },
+          {
+            "text": "中国空中出租车公司亿航本周三获得了斯里兰卡颁发的航空运营证书。",
+            "quote": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of"
+          },
+          {
+            "text": "该航空运营证书是亿航首次在中国以外获得的。",
+            "quote": "certificate from Sri Lanka, the first outside of China."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       }
     },
     {
@@ -375,7 +653,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -477,7 +756,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1535,7 +1815,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5555,57 +5836,79 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 14
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "de3cc399abec168703f5",
+      "selectedPublishedAt": "2026-12-30T12:00:00.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 1,
-      "originalSummaries": 1,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "language": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 17,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 17,
-      "successRate": null
+      "skipped": 15,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 23,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 17,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 23,
-      "successRate": null
+      "skipped": 15,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
