@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-30T06:17:45.787Z",
+  "attemptedAt": "2026-12-30T06:18:16.232Z",
   "lastSuccessfulAt": "2026-12-30T06:17:45.787Z",
   "nextExpectedAt": "2026-12-30T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-30T06:17:45.787Z",
   "status": "delayed",
   "latest": [
     {
@@ -52,7 +54,67 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-30T06:18:16.232Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+        "sourceUrl": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+        "publishedAt": "2026-12-30T06:07:04.000Z",
+        "sourceHash": "7e9c89243e5e27f799e6279226ff7b1c5cc672fb19fac6847b92046ba192477b",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-30T06:18:16.232Z",
+        "title": "特朗普称对“古巴独裁”耐心有限，联合国秘书长谴责美军空袭",
+        "summary": "特朗普在谈及古巴局势时表示，对“古巴独裁”的耐心并非无限，并指出美国对古巴的空袭受到联合国秘书长的谴责。他强调美国希望看到古巴实现自由，并相信这一目标终将实现，无论进程快慢。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "特朗普称对“古巴独裁”的耐心并非无限，同时联合国秘书长谴责了美国对古巴的空袭。",
+            "quote": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes"
+          },
+          {
+            "text": "特朗普表示：“我们希望看到一个自由的古巴，我认为它会实现。希望能快点实现。”",
+            "quote": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter."
+          },
+          {
+            "text": "特朗普补充说：“如果实现得不快也没关系，它终将实现。”",
+            "quote": "Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "7e9c89243e5e27f799e6279226ff7b1c5cc672fb19fac6847b92046ba192477b",
+        "count": 1,
+        "lastAttemptAt": "2026-12-30T06:17:45.787Z",
+        "auditFindings": [
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 0
+          },
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 1
+          },
+          {
+            "category": "impact-scope",
+            "section": "personalImpacts",
+            "index": 0
+          }
+        ],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -102,7 +164,50 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-30T06:18:16.232Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000",
+        "sourceUrl": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+        "publishedAt": "2026-12-30T06:06:23.000Z",
+        "sourceHash": "74dd9daaa74977d55be2c552f3c559a3ef9f56c8516a4f14fb5f3de3013a17a2",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-30T06:18:16.232Z",
+        "title": "2026年比特币预测：价格区间为25,000至150,000美元",
+        "summary": "多位评论员曾预期比特币在2026年将创出新高，预测价格区间在25,000至150,000美元之间。但实际情况并未实现，原因是安全问题和宏观因素对市场产生了压力。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "预测显示2026年比特币价格将在25,000美元至150,000美元之间。",
+            "quote": "The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000"
+          },
+          {
+            "text": "许多评论员曾认为比特币将在2026年突破新高。",
+            "quote": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro"
+          },
+          {
+            "text": "由于安全担忧和宏观因素的影响，这一预期未能实现。",
+            "quote": "not materialize due to security concerns and macro factors weighing on the market."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "74dd9daaa74977d55be2c552f3c559a3ef9f56c8516a4f14fb5f3de3013a17a2",
+        "count": 1,
+        "lastAttemptAt": "2026-12-30T06:17:45.787Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "unsupported-attribution",
+          "fields": []
+        }
       }
     },
     {
@@ -702,7 +807,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -908,7 +1014,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -5863,57 +5970,80 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 13
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "a9ae9f348c636ee127a9",
+      "selectedPublishedAt": "2026-12-30T06:07:04.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 2,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
+        "evidence": 2,
+        "analysis": 1,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "audit": 1,
+        "unsupported-attribution": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 18,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 18,
-      "successRate": null
+      "skipped": 16,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 27,
-      "attempted": 0,
+      "eligible": 21,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 27,
-      "successRate": null
+      "skipped": 19,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
