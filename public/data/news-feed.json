@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-31T19:48:47.329Z",
+  "attemptedAt": "2026-12-31T19:49:06.493Z",
   "lastSuccessfulAt": "2026-12-31T19:48:47.329Z",
   "nextExpectedAt": "2027-01-01T00:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-31T19:48:47.329Z",
   "status": "delayed",
   "latest": [
     {
@@ -106,6 +108,19 @@
         "summary": "联合国人权事务高级专员蒂尔克周四警告，苏丹杰达雷夫州及埃塞俄比亚边境地区敌对行动迅速升级，标志着冲突正在扩大。他呼吁各方采取行动，防止冲突向地区蔓延，以免造成严重的人权后果。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "1e623120e890dc6ddfa2a4a6e3955c7e56b882dc1f2d1201e77d18ffb6419b82",
+        "count": 1,
+        "lastAttemptAt": "2026-12-31T19:48:47.329Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "language",
+          "fields": [
+            "causalChain"
+          ]
+        }
       }
     },
     {
@@ -253,6 +268,17 @@
         "summary": "在持续推进改革和面临财政限制的背景下，联合国大会于周三深夜通过了一项33.9亿美元的2027年精简预算，此前其预算委员会经过多次通宵达旦的“艰苦谈判”后达成了共识。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "ab43944e8f87e5a3c59da1d87fc1d64b1c76c41b7a12b462312c290779e332b1",
+        "count": 1,
+        "lastAttemptAt": "2026-12-31T19:48:47.329Z",
+        "rejection": {
+          "stage": "analysis",
+          "category": "personal-impact",
+          "fields": []
+        }
       }
     },
     {
@@ -366,7 +392,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -411,11 +438,14 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-31T19:48:47.329Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "translation-unavailable"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "translation-unavailable",
+        "attemptedAt": "2026-12-31T19:49:06.493Z"
       }
     },
     {
@@ -465,11 +495,14 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-31T19:48:47.329Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "summary-audit"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "summary-audit",
+        "attemptedAt": "2026-12-31T19:49:06.493Z"
       }
     },
     {
@@ -1481,7 +1514,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4844,57 +4878,83 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 9
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "0389e26e5f21ba152d84",
+      "selectedPublishedAt": "2026-12-31T12:00:00.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
-      "status": "ok",
-      "itemCount": 3,
-      "originalSummaries": 3,
-      "attempted": 0,
+      "status": "error",
+      "itemCount": 0,
+      "originalSummaries": 0,
+      "attempted": 2,
       "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "requests": 8,
+      "rejectionReasons": {
+        "translation-unavailable": 1,
+        "summary-audit": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
-      "status": "ok",
+      "status": "error",
       "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "attempted": 2,
+      "rejected": 2,
       "failures": 0,
       "stages": {
-        "evidence": 0,
+        "evidence": 2,
         "analysis": 0,
         "audit": 0
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "language": 1,
+        "personal-impact": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 15,
-      "attempted": 0,
+      "attempted": 2,
       "succeeded": 0,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 15,
-      "successRate": null
+      "rejected": 2,
+      "skipped": 13,
+      "successRate": 0
     },
     "analysis": {
-      "eligible": 22,
-      "attempted": 0,
+      "eligible": 17,
+      "attempted": 2,
       "succeeded": 0,
-      "rejected": 0,
+      "rejected": 2,
       "failed": 0,
-      "skipped": 22,
-      "successRate": null
+      "skipped": 15,
+      "successRate": 0
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
