@@ -1,16 +1,8 @@
 {
   "schemaVersion": 1,
   "reviewVersion": "edge-audit-v4",
-  "attemptedAt": "2026-12-31T06:15:13.456Z",
+  "attemptedAt": "2026-12-31T19:48:47.329Z",
   "scheduledCycles": [
-    {
-      "attemptedAt": "2026-12-30T06:17:45.787Z",
-      "passed": false,
-      "publisher": 2,
-      "translated": 1,
-      "deep": 0,
-      "requests": 0
-    },
     {
       "attemptedAt": "2026-12-30T23:40:58.095Z",
       "passed": false,
@@ -26,16 +18,24 @@
       "translated": 2,
       "deep": 1,
       "requests": 0
+    },
+    {
+      "attemptedAt": "2026-12-31T19:48:47.329Z",
+      "passed": false,
+      "publisher": 3,
+      "translated": 1,
+      "deep": 0,
+      "requests": 0
     }
   ],
   "status": "pending",
   "current": {
-    "publisher": 4,
-    "translated": 3,
-    "deep": 2,
-    "requests": 7,
+    "publisher": 3,
+    "translated": 1,
+    "deep": 0,
+    "requests": 0,
     "bounded": true,
-    "passed": true
+    "passed": false
   },
   "limitations": [
     "自动检查验证结构、版本、来源绑定和运行状态，不证明所有语义判断正确。",
