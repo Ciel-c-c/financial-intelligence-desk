@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-31T06:14:49.918Z",
+  "attemptedAt": "2026-12-31T06:15:13.456Z",
   "lastSuccessfulAt": "2026-12-31T06:14:49.918Z",
   "nextExpectedAt": "2026-12-31T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2026-12-31T06:14:49.918Z",
   "status": "delayed",
   "latest": [
     {
@@ -48,11 +50,27 @@
       },
       "queue": {
         "firstSeenAt": "2026-12-31T06:14:49.918Z",
-        "summaryAttempt": 0,
-        "summaryAttemptVersion": "chinese-first-v2"
+        "summaryAttempt": 1,
+        "summaryAttemptVersion": "chinese-first-v2",
+        "summaryRejection": "paired-evidence"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "rejected",
+        "reason": "paired-evidence",
+        "attemptedAt": "2026-12-31T06:15:13.456Z"
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "4aa84d3751b9a94afe3994042e0e55a90a410df27635abc3d371e47f68b69414",
+        "count": 1,
+        "lastAttemptAt": "2026-12-31T06:14:49.918Z",
+        "rejection": {
+          "stage": "evidence",
+          "category": "facts",
+          "fields": [
+            "facts[0].numbers"
+          ]
+        }
       }
     },
     {
@@ -68,25 +86,38 @@
       "fetchedAt": "2026-12-31T06:14:49.918Z",
       "id": "2ab34c289ca543c9f22a",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
-      "eventTypes": [],
-      "impactChannels": [],
+      "analysisLevels": [
+        "宏观"
+      ],
+      "eventTypes": [
+        "地缘风险"
+      ],
+      "impactChannels": [
+        "供需"
+      ],
       "regions": [
+        "中国",
+        "美国",
         "全球"
       ],
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|chinarehearsedke|2026-12-31",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon."
+        "中国演练阻止美军介入台海冲突。",
+        "中国演练包括打击、封锁或夺取台湾的选项。",
+        "五角大楼称中国扩大了对台的打击、封锁和夺取选项。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "如果美国继续在台海保持军事存在，中国可能进一步扩大演练规模。",
+        "若中美通过外交渠道降低紧张局势，中国的演练频率可能下降。"
+      ],
       "article": {
         "status": "summary",
         "text": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says\nChina rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
@@ -102,7 +133,246 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2026-12-31T06:15:13.456Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "sourceUrl": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+        "publishedAt": "2026-12-31T05:39:43.000Z",
+        "sourceHash": "536ac9213204cdfea4511a55e46f1512923eec984a660d72d534448caf12017f",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2026-12-31T06:15:13.456Z",
+        "title": "美国五角大楼称中国演练阻止美军介入台海冲突",
+        "summary": "美国国防部表示，中国进行演练，旨在阻止美国军队卷入台海冲突，并在此过程中扩大了对该岛的打击、封锁或占领等选项。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "美国五角大楼称，中国演练了阻止美国部队介入台海冲突的方案。",
+            "quote": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
+          },
+          {
+            "text": "演练内容包括在扩大对台湾的打击、封锁或占领选项的同时，寻找阻止美军介入的方式。",
+            "quote": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize"
+          },
+          {
+            "text": "五角大楼指出，中国已扩展了对该岛的打击、封锁或占领的作战选项。",
+            "quote": "it expanded options to strike, blockade or seize the island, according to the Pentagon."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "536ac9213204cdfea4511a55e46f1512923eec984a660d72d534448caf12017f",
+        "count": 1,
+        "lastAttemptAt": "2026-12-31T06:14:49.918Z"
+      },
+      "titleZh": "中国演练阻止美军介入台海冲突",
+      "summaryZh": "五角大楼称，中国正在演练多种方式，包括打击、封锁或夺取台湾，以阻止美国军队介入可能的台海冲突。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "中国演练阻止美军介入台海冲突。",
+              "evidence": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
+            },
+            {
+              "text": "中国演练包括打击、封锁或夺取台湾的选项。",
+              "evidence": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize"
+            },
+            {
+              "text": "五角大楼称中国扩大了对台的打击、封锁和夺取选项。",
+              "evidence": "it expanded options to strike, blockade or seize the island, according to the Pentagon."
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "中国",
+            "triggerEvidence": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+            "path": [
+              "中国演练阻止美军介入",
+              "扩大打击、封锁、夺取选项",
+              "提升对美遏制能力"
+            ],
+            "invalidation": "若中美通过外交渠道显著降低紧张局势，演练力度下降，防务股受关注程度可能减弱"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [],
+        "sourceBodyHash": "536ac9213204cdfea4511a55e46f1512923eec984a660d72d534448caf12017f",
+        "originalTitle": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "reviewedAt": "2026-12-31T06:14:49.918Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "2ab34c289ca543c9f22a",
+          "title": "中国演练阻止美军介入台海冲突",
+          "summary": "五角大楼称，中国正在演练多种方式，包括打击、封锁或夺取台湾，以阻止美国军队介入可能的台海冲突。",
+          "excerpt": "中国演练阻止美军介入台海冲突，扩大了对台的打击、封锁和夺取选项。",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+          "publishedAt": "2026-12-31T05:39:43.000Z",
+          "region": "A股",
+          "topic": "台海安全",
+          "termIds": [],
+          "facts": [
+            "中国演练阻止美军介入台海冲突。",
+            "中国演练包括打击、封锁或夺取台湾的选项。",
+            "五角大楼称中国扩大了对台的打击、封锁和夺取选项。"
+          ],
+          "consensus": [
+            "暂无公开的市场或政策共识"
+          ],
+          "inference": [
+            "如果美国继续在台海保持军事存在，中国可能进一步扩大演练规模。",
+            "若中美通过外交渠道降低紧张局势，中国的演练频率可能下降。"
+          ],
+          "risks": [
+            "演练升级导致误判和意外冲突",
+            "地区安全环境恶化引发资本外流",
+            "美国可能加强在该地区的军事部署"
+          ],
+          "causalChain": [
+            {
+              "title": "中国演练阻止美军介入",
+              "explanation": "中国通过军事演练模拟阻止美国力量介入台海冲突的情形。",
+              "condition": "演练已被五角大楼确认"
+            },
+            {
+              "title": "扩大打击、封锁、夺取选项",
+              "explanation": "演练内容包括对台湾的打击、海上封锁以及夺取行动的方案。",
+              "condition": "演练中展示了多种作战模式"
+            },
+            {
+              "title": "提升对美遏制能力",
+              "explanation": "通过展示多样化选项，中国意在提升对美国介入的遏制效果。",
+              "condition": "演练旨在检验并强化作战方案"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "邻居在自家院子里竖起高墙防止陌生人进入",
+            "explanation": "就像邻居通过建墙来阻止外来访客，中国的军事演练是为了在台海形成一道‘防线’，但墙高不一定能永远阻止所有人，且建墙本身可能引发邻里矛盾。"
+          },
+          "why": {
+            "cause": "中国希望通过演练展示对台海的控制能力，降低美国干预的可能性。",
+            "mechanisms": [
+              "军事演练模拟多种作战方案",
+              "扩大打击、封锁和夺取选项的演练内容",
+              "向美国传递遏制信号"
+            ],
+            "result": "地区紧张局势升温，相关防务市场关注度提升。"
+          },
+          "focus": [
+            "军事准备",
+            "地缘政治风险",
+            "市场情绪"
+          ],
+          "marketBet": [
+            "防务相关股票可能受到关注",
+            "避险资产需求或上升",
+            "区域供应链重新评估的可能性"
+          ],
+          "expectationGap": "源材料未提供任何先前的市场预期，因而不存在可比的预期差距。",
+          "counterView": "部分分析人士认为，此类演练属于常规训练，并不必然预示冲突升级。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "防务相关股票可能受关注",
+              "why": "中国演练显示台海冲突风险上升，提升防务行业需求预期",
+              "invalidation": "若中美通过外交渠道显著降低紧张局势，演练力度下降，防务股受关注程度可能减弱",
+              "condition": "若中美通过外交渠道显著降低紧张局势，演练力度下降，防务股受关注程度可能减弱"
+            }
+          ],
+          "surface": "中国演练阻止美军介入台海冲突",
+          "next": [
+            "中国演练阻止美军介入",
+            "扩大打击、封锁、夺取选项",
+            "提升对美遏制能力"
+          ],
+          "condition": [
+            "演练已被五角大楼确认",
+            "演练中展示了多种作战模式",
+            "演练旨在检验并强化作战方案"
+          ]
+        },
+        "watchItems": [
+          "美国在西太平洋的舰艇部署动向",
+          "中国解放军后续台海相关演练公告",
+          "中美高层外交会谈进展",
+          "地区盟国防务预算调整"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "536ac9213204cdfea4511a55e46f1512923eec984a660d72d534448caf12017f",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2026-12-31T06:15:13.456Z",
+        "state": "approved"
       }
     },
     {
@@ -1245,7 +1515,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1347,7 +1618,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -6276,57 +6548,81 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 13
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "de02237ade0cd8e4bbb0",
+      "selectedPublishedAt": "2026-12-31T06:00:01.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 3,
-      "originalSummaries": 3,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "itemCount": 1,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 1,
+      "requests": 7,
+      "rejectionReasons": {
+        "paired-evidence": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 1,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "facts": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 19,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 19,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 17,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 29,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 23,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 29,
-      "successRate": null
+      "skipped": 21,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
