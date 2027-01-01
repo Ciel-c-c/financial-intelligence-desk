@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2027-01-01T06:49:01.737Z",
+  "attemptedAt": "2027-01-01T06:49:44.046Z",
   "lastSuccessfulAt": "2027-01-01T06:49:01.737Z",
   "nextExpectedAt": "2027-01-01T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2027-01-01T06:49:01.737Z",
   "status": "delayed",
   "latest": [
     {
@@ -60,7 +62,57 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2027-01-01T06:49:44.046Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+        "sourceUrl": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+        "publishedAt": "2026-12-31T21:18:13.000Z",
+        "sourceHash": "3239be993d31481de23357c796c2f96340a254646f27401eab769e2303fd23e7",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2027-01-01T06:49:44.046Z",
+        "title": "美国联邦航空局与航空人工智能公司达成潜在股权协议",
+        "summary": "美国联邦航空局（FAA）于本周四宣布，已与一家航空人工智能公司达成协议，计划通过潜在的股权投资来提升航空旅行体验并升级现有基础设施。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "美国联邦航空局宣布与航空人工智能公司达成潜在股权协议。",
+            "quote": "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
+          },
+          {
+            "text": "该协议于本周四公布，旨在通过合作提升航空旅行。",
+            "quote": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize"
+          },
+          {
+            "text": "合作目标包括现代化当前航空基础设施。",
+            "quote": "AI firm to improve air travel and modernize current infrastructure."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "3239be993d31481de23357c796c2f96340a254646f27401eab769e2303fd23e7",
+        "count": 1,
+        "lastAttemptAt": "2027-01-01T06:49:01.737Z",
+        "auditFindings": [
+          {
+            "category": "causal-gap",
+            "section": "causalEdges",
+            "index": 0
+          }
+        ],
+        "rejection": {
+          "stage": "audit",
+          "category": "audit",
+          "fields": []
+        }
       }
     },
     {
@@ -76,27 +128,40 @@
       "fetchedAt": "2027-01-01T06:49:01.737Z",
       "id": "c49bd0a8f7282ec9e61f",
       "verificationStatus": "official",
-      "titleZh": "【世界进行时】2026年12月31日",
-      "summaryZh": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。",
+      "titleZh": "联合国安理会审议美国对古巴军事行动，古特雷斯离任，乌克兰与苏丹冲突持续",
+      "summaryZh": "本期要点概述了联合国安理会紧急审议美国对古巴的军事打击、古特雷斯秘书长结束十年任期并告别联合国，以及乌克兰、苏丹等地区冲突持续，联合国对平民保护、人道主义危机和全球公共卫生发出警告。",
       "translationStatus": "original-zh",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
-      "analysisLevels": [],
-      "eventTypes": [],
+      "analysisLevels": [
+        "宏观"
+      ],
+      "eventTypes": [
+        "地缘风险"
+      ],
       "impactChannels": [],
       "regions": [
+        "美国",
         "全球"
       ],
       "importanceScore": 70,
       "continuingImpactScore": 40,
       "clusterId": "undefined|世界进行时2026年12月31日|2026-12-31",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。"
+        "联合国安理会紧急审议美国对古巴的军事打击。",
+        "古特雷斯秘书长结束十年任期，正式告别联合国。",
+        "乌克兰和苏丹等地区的冲突仍在持续。",
+        "联合国对平民保护发出警告。",
+        "联合国警示人道主义危机和全球公共卫生问题。"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若美国对古巴的军事行动升级，安理会进一步讨论可能导致制裁或外交压力加大。",
+        "古特雷斯离任后，新任秘书长的政策取向将影响联合国对冲突地区的调解力度。",
+        "持续的乌克兰和苏丹冲突将继续推动人道主义援助需求上升。"
+      ],
       "article": {
         "status": "summary",
         "text": "【世界进行时】2026年12月31日\n本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。",
@@ -124,6 +189,239 @@
         "summary": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。",
         "origin": "publisher-zh",
         "evidence": []
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "fbf2455c406c1222eae658d3380f959069ed832cae42af0620f0e7890f51aef8",
+        "count": 1,
+        "lastAttemptAt": "2027-01-01T06:49:01.737Z"
+      },
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "联合国安理会紧急审议美国对古巴的军事打击。",
+              "evidence": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。"
+            },
+            {
+              "text": "古特雷斯秘书长结束十年任期，正式告别联合国。",
+              "evidence": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。"
+            },
+            {
+              "text": "乌克兰和苏丹等地区的冲突仍在持续。",
+              "evidence": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。"
+            },
+            {
+              "text": "联合国对平民保护发出警告。",
+              "evidence": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。"
+            },
+            {
+              "text": "联合国警示人道主义危机和全球公共卫生问题。",
+              "evidence": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。"
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "美国/古巴",
+            "triggerEvidence": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。",
+            "path": [
+              "美国军事行动",
+              "安理会审议",
+              "可能的制裁",
+              "防务企业订单波动"
+            ],
+            "invalidation": "安理会未通过制裁决议或美国撤回行动"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [
+          {
+            "asset": "防务类股票",
+            "direction": "分化",
+            "reason": "安理会可能的制裁导致部分企业订单受限，另一些企业受益于军备需求上升",
+            "condition": "安理会通过针对美国的制裁决议",
+            "invalidation": "若安理会未通过制裁或美国自行撤军",
+            "timeframe": "短期至中期"
+          },
+          {
+            "asset": "避险资产（黄金、美元）",
+            "direction": "上行",
+            "reason": "地区紧张升级提升避险需求",
+            "condition": "美国对古巴的军事行动持续或升级",
+            "invalidation": "若冲突迅速降温或美国撤军",
+            "timeframe": "短期"
+          }
+        ],
+        "sourceBodyHash": "fbf2455c406c1222eae658d3380f959069ed832cae42af0620f0e7890f51aef8",
+        "originalTitle": "【世界进行时】2026年12月31日",
+        "reviewedAt": "2027-01-01T06:49:01.737Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "c49bd0a8f7282ec9e61f",
+          "title": "联合国安理会审议美国对古巴军事行动，古特雷斯离任，乌克兰与苏丹冲突持续",
+          "summary": "本期要点概述了联合国安理会紧急审议美国对古巴的军事打击、古特雷斯秘书长结束十年任期并告别联合国，以及乌克兰、苏丹等地区冲突持续，联合国对平民保护、人道主义危机和全球公共卫生发出警告。",
+          "excerpt": "联合国安理会紧急审议美国对古巴的军事打击；古特雷斯秘书长结束十年任期；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。",
+          "sourceName": "UN News",
+          "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143441",
+          "publishedAt": "2026-12-31T12:00:00.000Z",
+          "region": "美股",
+          "topic": "国际政治与安全",
+          "termIds": [],
+          "facts": [
+            "联合国安理会紧急审议美国对古巴的军事打击。",
+            "古特雷斯秘书长结束十年任期，正式告别联合国。",
+            "乌克兰和苏丹等地区的冲突仍在持续。",
+            "联合国对平民保护发出警告。",
+            "联合国警示人道主义危机和全球公共卫生问题。"
+          ],
+          "consensus": [
+            "未提供任何市场或政策共识"
+          ],
+          "inference": [
+            "若美国对古巴的军事行动升级，安理会进一步讨论可能导致制裁或外交压力加大。",
+            "古特雷斯离任后，新任秘书长的政策取向将影响联合国对冲突地区的调解力度。",
+            "持续的乌克兰和苏丹冲突将继续推动人道主义援助需求上升。"
+          ],
+          "risks": [
+            "美国对古巴的军事行动若被限制或撤回，安理会议题可能降温。",
+            "新任联合国秘书长若改变对冲突的立场，可能削弱现有调解机制。",
+            "若冲突地区出现大规模停火，联合国对人道主义危机的警示力度将下降。"
+          ],
+          "causalChain": [
+            {
+              "title": "美国对古巴发动军事打击",
+              "explanation": "美国采取军事行动，引发地区安全担忧。",
+              "condition": "美国实际执行了军事行动"
+            },
+            {
+              "title": "安理会紧急审议",
+              "explanation": "安理会依据《宪章》第七章对威胁和平的行为进行审议。",
+              "condition": "安理会成员同意将此议题列入紧急议程"
+            },
+            {
+              "title": "可能的国际制裁或外交压力",
+              "explanation": "审议结果可能导致对美国的制裁或要求撤军。",
+              "condition": "安理会通过相关决议"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "家庭争执升级后，邻居介入调解",
+            "explanation": "当家庭成员之间的冲突升级时，邻居（相当于安理会）会介入调停，若调停成功，冲突可能缓和；若调停失败，矛盾可能进一步激化。此类调解的效果取决于各方的合作意愿。"
+          },
+          "why": {
+            "cause": "美国对古巴的军事行动触发了安理会的安全关切",
+            "mechanisms": [
+              "安理会审议可能导致国际制裁",
+              "制裁会增加美国在该地区的政治与经济成本",
+              "成本上升可能迫使美国重新评估军事策略"
+            ],
+            "result": "地区紧张局势可能出现降温或进一步升级，取决于后续外交行动"
+          },
+          "focus": [
+            "地缘政治风险",
+            "国际制裁动向",
+            "联合国调解力度"
+          ],
+          "marketBet": [
+            "安理会是否通过制裁决议将影响相关防务企业的订单",
+            "冲突升级可能推高避险资产需求",
+            "新秘书长的政策倾向将影响人道主义援助机构的资金流入"
+          ],
+          "expectationGap": "来源未提供任何市场或政策共识，故无法比较实际与先前预期；依据缺乏共识的原则，本文不作预期差异说明。",
+          "counterView": "若美国的军事行动被快速撤回，安理会的审议可能仅是形式，实际制裁风险有限。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "防务相关企业的订单可能因制裁风险而波动",
+              "why": "安理会若通过制裁，相关企业面临出口限制或市场不确定性",
+              "invalidation": "若安理会未通过制裁决议，订单波动风险消失",
+              "condition": "若安理会未通过制裁决议，订单波动风险消失"
+            }
+          ],
+          "surface": "联合国安理会审议美国对古巴军事行动，古特雷斯离任，乌克兰与苏丹冲突持续",
+          "next": [
+            "美国对古巴发动军事打击",
+            "安理会紧急审议",
+            "可能的国际制裁或外交压力"
+          ],
+          "condition": [
+            "美国实际执行了军事行动",
+            "安理会成员同意将此议题列入紧急议程",
+            "安理会通过相关决议"
+          ]
+        },
+        "watchItems": [
+          "美国是否继续或扩大对古巴的军事行动",
+          "安理会是否通过制裁或谴责决议",
+          "新任联合国秘书长的首次公开声明"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "fbf2455c406c1222eae658d3380f959069ed832cae42af0620f0e7890f51aef8",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2027-01-01T06:49:44.046Z",
+        "state": "approved"
       }
     },
     {
@@ -510,7 +808,39 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2027-01-01T06:49:44.046Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Trump hikes Canada auto tariffs to 35%",
+        "sourceUrl": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "publishedAt": "2026-12-31T23:22:08.000Z",
+        "sourceHash": "9dcb4eca0554fd140f297aa7bdddf6b6c85241eda8c4e2c6f75159f9b3dbbbf9",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2027-01-01T06:49:44.046Z",
+        "title": "特朗普将加拿大汽车关税提高至35%",
+        "summary": "白宫表示，特朗普将加拿大汽车关税提升至35%，此举是针对加拿大被指削弱美国国家安全的行为而采取的最新关税措施。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "特朗普将加拿大汽车关税提高至35%。",
+            "quote": "Trump hikes Canada auto tariffs to 35%"
+          },
+          {
+            "text": "白宫称此举是因加拿大的行为。",
+            "quote": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that"
+          },
+          {
+            "text": "这些加拿大行为被认为削弱美国国家安全。",
+            "quote": "taken in response to Canadian actions that undermine U.S. national security."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
       }
     },
     {
@@ -611,7 +941,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -1776,7 +2107,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4764,57 +5096,79 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 8
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "d3a703c020d9e502d2e9",
+      "selectedPublishedAt": "2026-12-31T21:18:13.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 1,
-      "originalSummaries": 1,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
+      "itemCount": 2,
+      "originalSummaries": 0,
+      "attempted": 2,
+      "generated": 2,
+      "requests": 10,
       "rejectionReasons": {}
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 2,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "audit": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 13,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "rejected": 0,
-      "skipped": 13,
-      "successRate": null
+      "skipped": 11,
+      "successRate": 1
     },
     "analysis": {
-      "eligible": 21,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 16,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 21,
-      "successRate": null
+      "skipped": 14,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
