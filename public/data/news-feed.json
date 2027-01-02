@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2027-01-02T06:05:10.942Z",
+  "attemptedAt": "2027-01-02T06:05:31.135Z",
   "lastSuccessfulAt": "2027-01-02T06:05:10.942Z",
   "nextExpectedAt": "2027-01-02T12:17:00.000Z",
+  "processingMode": "published",
+  "sourceSnapshotAt": "2027-01-02T06:05:10.942Z",
   "status": "delayed",
   "latest": [
     {
@@ -18,14 +20,16 @@
       "fetchedAt": "2027-01-02T06:05:10.942Z",
       "id": "95b3bcd12a598cb5257e",
       "verificationStatus": "verified",
-      "translationStatus": "unavailable",
+      "translationStatus": "generated",
       "relatedSources": [],
       "keyTerms": [],
       "causalSignals": [],
       "analysisLevels": [
-        "行业"
+        "宏观"
       ],
-      "eventTypes": [],
+      "eventTypes": [
+        "地缘风险"
+      ],
       "impactChannels": [],
       "regions": [
         "全球"
@@ -33,12 +37,16 @@
       "importanceScore": 55,
       "continuingImpactScore": 40,
       "clusterId": "undefined|trumpsaystheusha|2027-01-02",
-      "detailStatus": "brief",
+      "detailStatus": "so-what",
       "facts": [
-        "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets."
+        "特朗普称美国已对伊朗发动空袭",
+        "特朗普警告德黑兰，如果伊朗报复并针对地区能源资产，美国将摧毁其基础设施"
       ],
       "expectations": [],
-      "inferences": [],
+      "inferences": [
+        "若伊朗对美国空袭进行报复，地区冲突可能升级并波及能源供应。",
+        "美国可能依据威慑原则进一步加大军事行动，以防止能源资产被攻击。"
+      ],
       "article": {
         "status": "summary",
         "text": "Trump says the U.S. has launched airstrikes against Iran\nPresident Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
@@ -54,7 +62,258 @@
         "summaryAttemptVersion": "chinese-first-v2"
       },
       "chineseSummary": {
-        "status": "pending"
+        "status": "complete",
+        "attemptedAt": "2027-01-02T06:05:31.135Z"
+      },
+      "factualSummary": {
+        "language": "zh",
+        "originalTitle": "Trump says the U.S. has launched airstrikes against Iran",
+        "sourceUrl": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+        "publishedAt": "2027-01-02T01:47:44.000Z",
+        "sourceHash": "3dd2314ac5cc26152ae07f3372c4ffb5230a08957183c7cdda2324a01305e379",
+        "evidenceScope": "summary",
+        "reviewVersion": "factual-v1",
+        "checkedAt": "2027-01-02T06:05:31.135Z",
+        "title": "特朗普称美国已对伊朗发动空袭",
+        "summary": "特朗普表示美国已对伊朗进行空袭，并警告德黑兰若以针对地区能源设施的方式报复，美国将摧毁其基础设施。",
+        "origin": "model",
+        "evidence": [
+          {
+            "text": "特朗普称美国已对伊朗发动空袭。",
+            "quote": "Trump says the U.S. has launched airstrikes against Iran"
+          },
+          {
+            "text": "美国总统唐纳德·特朗普警告德黑兰，如果伊朗以针对地区能源设施的方式报复，美国将摧毁其基础设施。",
+            "quote": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting"
+          },
+          {
+            "text": "该警告特别提到若伊朗针对地区能源资产进行报复，美国将毁坏其基础设施。",
+            "quote": "infrastructure if the regime retaliates by targeting regional energy assets."
+          }
+        ],
+        "review": {
+          "approved": true,
+          "model": "openai/gpt-oss-20b"
+        }
+      },
+      "analysisAttempt": {
+        "reviewVersion": "edge-audit-v4",
+        "sourceBodyHash": "3dd2314ac5cc26152ae07f3372c4ffb5230a08957183c7cdda2324a01305e379",
+        "count": 1,
+        "lastAttemptAt": "2027-01-02T06:05:10.942Z"
+      },
+      "titleZh": "特朗普称美国已对伊朗发动空袭",
+      "summaryZh": "特朗普称美国已对伊朗发动空袭，并警告若伊朗报复针对地区能源资产，美国将摧毁其基础设施。",
+      "editorial": {
+        "language": "zh",
+        "evidence": {
+          "facts": [
+            {
+              "text": "特朗普称美国已对伊朗发动空袭",
+              "evidence": "Trump says the U.S. has launched airstrikes against Iran"
+            },
+            {
+              "text": "特朗普警告德黑兰，如果伊朗报复并针对地区能源资产，美国将摧毁其基础设施",
+              "evidence": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting"
+            }
+          ],
+          "background": [],
+          "expectations": [],
+          "uncertainties": []
+        },
+        "impactAssessment": [
+          {
+            "label": "投资",
+            "score": 2,
+            "audience": "investors",
+            "region": "全球",
+            "triggerEvidence": "Trump says the U.S. has launched airstrikes against Iran",
+            "path": [
+              "美国空袭伊朗",
+              "伊朗可能报复",
+              "能源资产受威胁",
+              "美国进一步回应"
+            ],
+            "invalidation": "若冲突在短期内得到外交降温，投资风险将减弱。"
+          },
+          {
+            "label": "汇率",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "住房",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "工作",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "消费",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          },
+          {
+            "label": "企业经营",
+            "score": 0,
+            "audience": "none",
+            "region": "",
+            "triggerEvidence": null,
+            "path": [],
+            "invalidation": ""
+          }
+        ],
+        "evidenceScope": "summary",
+        "marketSignals": [
+          {
+            "asset": "原油",
+            "direction": "上行",
+            "reason": "地区冲突升级可能扰乱供应",
+            "condition": "伊朗进行报复性攻击",
+            "invalidation": "伊朗未采取报复行动",
+            "timeframe": "短期"
+          }
+        ],
+        "sourceBodyHash": "3dd2314ac5cc26152ae07f3372c4ffb5230a08957183c7cdda2324a01305e379",
+        "originalTitle": "Trump says the U.S. has launched airstrikes against Iran",
+        "reviewedAt": "2027-01-02T06:05:10.942Z",
+        "generator": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "review": "edge-audit-v4",
+          "auditModel": "openai/gpt-oss-20b"
+        },
+        "item": {
+          "id": "95b3bcd12a598cb5257e",
+          "title": "特朗普称美国已对伊朗发动空袭",
+          "summary": "特朗普称美国已对伊朗发动空袭，并警告若伊朗报复针对地区能源资产，美国将摧毁其基础设施。",
+          "excerpt": "特朗普称美国已对伊朗发动空袭，警告德黑兰若报复将摧毁其基础设施。",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+          "publishedAt": "2027-01-02T01:47:44.000Z",
+          "region": "全球",
+          "topic": "地缘政治冲突",
+          "termIds": [],
+          "facts": [
+            "特朗普称美国已对伊朗发动空袭",
+            "特朗普警告德黑兰，如果伊朗报复并针对地区能源资产，美国将摧毁其基础设施"
+          ],
+          "consensus": [
+            "暂无明确共识"
+          ],
+          "inference": [
+            "若伊朗对美国空袭进行报复，地区冲突可能升级并波及能源供应。",
+            "美国可能依据威慑原则进一步加大军事行动，以防止能源资产被攻击。"
+          ],
+          "risks": [
+            "地区冲突升级导致能源供应中断",
+            "油价剧烈波动影响全球通胀",
+            "美国与伊朗的直接军事对抗引发更广泛安全风险"
+          ],
+          "causalChain": [
+            {
+              "title": "美国空袭伊朗",
+              "explanation": "美国对伊朗目标实施空中打击。",
+              "condition": "已确认空袭行动"
+            },
+            {
+              "title": "伊朗可能报复",
+              "explanation": "伊朗若针对地区能源资产进行报复行动。",
+              "condition": "伊朗决定实施报复"
+            },
+            {
+              "title": "能源资产受威胁",
+              "explanation": "报复行动可能针对油气设施，导致供应受扰。",
+              "condition": "报复目标为能源设施"
+            },
+            {
+              "title": "美国进一步回应",
+              "explanation": "美国可能扩大军事行动以削弱伊朗报复能力。",
+              "condition": "美国评估报复威胁后决定加大打击"
+            }
+          ],
+          "mode": "今日快照"
+        },
+        "soWhat": {
+          "analogy": {
+            "image": "邻里争执围栏",
+            "explanation": "就像邻居因围栏争执而升级冲突，若不及时调解，可能导致双方进一步对抗，影响整个社区的安全与和谐。此类类比适用于解释冲突升级的连锁效应，但不涵盖所有政治、军事因素。"
+          },
+          "why": {
+            "cause": "美国对伊朗实施空袭",
+            "mechanisms": [
+              "威慑意图",
+              "可能引发伊朗报复",
+              "能源供应受扰导致市场波动"
+            ],
+            "result": "地区紧张局势上升，全球能源市场和金融情绪受影响"
+          },
+          "focus": [
+            "能源供应",
+            "地区安全",
+            "金融市场情绪"
+          ],
+          "marketBet": [
+            "中东局势可能导致油价波动",
+            "地区冲突升级或降级取决于伊朗回应",
+            "美国军事行动可能影响美元避险需求"
+          ],
+          "expectationGap": "源材料未提供任何市场共识或先前预期，故无法比较实际情况与先前预期的差异。",
+          "counterView": "也可能通过外交渠道快速降温，避免大规模军事升级。",
+          "personalImpact": [
+            {
+              "label": "投资",
+              "impact": "投资者可能面临油价波动带来的资产价值不确定性。",
+              "why": "地区冲突升级会推高油价，影响能源类及相关行业的估值。",
+              "invalidation": "若冲突在短期内得到有效降温，油价波动幅度将受限。",
+              "condition": "若冲突在短期内得到有效降温，油价波动幅度将受限。"
+            }
+          ],
+          "surface": "特朗普称美国已对伊朗发动空袭",
+          "next": [
+            "美国空袭伊朗",
+            "伊朗可能报复",
+            "能源资产受威胁",
+            "美国进一步回应"
+          ],
+          "condition": [
+            "已确认空袭行动",
+            "伊朗决定实施报复",
+            "报复目标为能源设施",
+            "美国评估报复威胁后决定加大打击"
+          ]
+        },
+        "watchItems": [
+          "美国官方后续声明",
+          "伊朗是否实施报复性攻击",
+          "中东地区油气供应动态",
+          "国际外交斡旋进展"
+        ]
+      },
+      "reviewMigration": {
+        "sourceHash": "3dd2314ac5cc26152ae07f3372c4ffb5230a08957183c7cdda2324a01305e379",
+        "reviewVersion": "edge-audit-v4",
+        "lastAttemptAt": "2027-01-02T06:05:31.135Z",
+        "state": "approved"
       }
     },
     {
@@ -105,15 +364,12 @@
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
         "sourceBodyHash": "4ed39711c35e25653ebb2bcf0170abb0b864e54d5c966705894f75a19dd7939f",
-        "count": 1,
-        "lastAttemptAt": "2027-01-01T19:48:49.058Z",
+        "count": 2,
+        "lastAttemptAt": "2027-01-02T06:05:10.942Z",
         "rejection": {
           "stage": "analysis",
-          "category": "numbers",
-          "fields": [
-            "summary",
-            "causalChain"
-          ]
+          "category": "unsupported-attribution",
+          "fields": []
         }
       },
       "factualSummary": {
@@ -203,14 +459,14 @@
       },
       "queue": {
         "firstSeenAt": "2027-01-01T19:48:49.058Z",
-        "summaryAttempt": 1,
+        "summaryAttempt": 2,
         "summaryAttemptVersion": "chinese-first-v2",
-        "summaryRejection": "translation-unavailable"
+        "summaryRejection": "paired-evidence"
       },
       "chineseSummary": {
         "status": "rejected",
-        "reason": "translation-unavailable",
-        "attemptedAt": "2027-01-01T19:49:07.043Z"
+        "reason": "paired-evidence",
+        "attemptedAt": "2027-01-02T06:05:31.135Z"
       },
       "analysisAttempt": {
         "reviewVersion": "edge-audit-v4",
@@ -667,7 +923,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -2462,7 +2719,8 @@
       },
       "chineseSummary": {
         "status": "pending"
-      }
+      },
+      "invalidationReason": "source-policy-expired"
     },
     {
       "sourceId": "cnbc-markets",
@@ -4111,57 +4369,81 @@
       "error": "Source has not passed registration verification"
     },
     {
+      "id": "published-evidence",
+      "name": "Published evidence recheck",
+      "status": "error",
+      "itemCount": 0,
+      "attempted": 0,
+      "unavailable": 0,
+      "invalidated": 4
+    },
+    {
+      "id": "review-queue",
+      "name": "复审队列诊断",
+      "status": "ok",
+      "itemCount": 0,
+      "withBody": 0,
+      "withoutBody": 0,
+      "selectedId": "95b3bcd12a598cb5257e",
+      "selectedPublishedAt": "2027-01-02T01:47:44.000Z",
+      "selectedIsCurrent": true
+    },
+    {
       "id": "groq-summary",
       "name": "来源事实总结与中文整理",
       "status": "ok",
-      "itemCount": 0,
+      "itemCount": 1,
       "originalSummaries": 0,
-      "attempted": 0,
-      "generated": 0,
-      "requests": 0,
-      "rejectionReasons": {}
+      "attempted": 2,
+      "generated": 1,
+      "requests": 9,
+      "rejectionReasons": {
+        "paired-evidence": 1
+      }
     },
     {
       "id": "groq-editorial",
       "name": "Groq 新闻摘要与机制解读",
       "status": "ok",
-      "itemCount": 0,
-      "attempted": 0,
-      "rejected": 0,
+      "itemCount": 1,
+      "attempted": 2,
+      "rejected": 1,
       "failures": 0,
       "stages": {
-        "evidence": 0,
-        "analysis": 0,
-        "audit": 0
+        "evidence": 2,
+        "analysis": 1,
+        "audit": 1
       },
-      "rejectionReasons": {}
+      "rejectionReasons": {
+        "unsupported-attribution": 1
+      }
     }
   ],
-  "publicationPhase": "source",
+  "publicationPhase": "analysis",
   "runMetrics": {
     "fetch": {
-      "attempted": 13,
-      "succeeded": 3,
-      "failed": 10,
-      "successRate": 0.23076923076923078
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "successRate": null
     },
     "translation": {
       "eligible": 2,
-      "attempted": 0,
-      "succeeded": 0,
+      "attempted": 2,
+      "succeeded": 1,
       "failed": 0,
-      "rejected": 0,
-      "skipped": 2,
-      "successRate": null
+      "rejected": 1,
+      "skipped": 0,
+      "successRate": 0.5
     },
     "analysis": {
-      "eligible": 7,
-      "attempted": 0,
-      "succeeded": 0,
-      "rejected": 0,
+      "eligible": 3,
+      "attempted": 2,
+      "succeeded": 1,
+      "rejected": 1,
       "failed": 0,
-      "skipped": 7,
-      "successRate": null
+      "skipped": 1,
+      "successRate": 0.5
     }
   },
   "message": "部分新闻来源暂时异常，已发布其余可靠来源。"
